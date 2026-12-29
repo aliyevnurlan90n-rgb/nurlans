@@ -1,0 +1,40 @@
+0.5 o:w2< Investigations 0 c
+o:@rv+.4 o:n4< Exotic Battle -2 c
+o:nv1 o:n11< Digya 0 f o:nch o:c2
+o:n11 p:m1< Faceoff 0 f o:a1
+p:m1 p:fr0< Sneaky Snitch 0 f p:mh p:vg3
+p:fr0 p:pl1< Investigations 0 f p:fb2
+p:pl1 p:h1< The Chamber 0 f
+p:h1 p:h4< I Knew a Guy 0 f p:jf
+p:h4 p:fb4< Covert Affair 0 f p:tr1
+r:a1 r:a6< Accralate 0 f r:a4
+r:a6 r:a11< Marty Gots a Plan 0 c r:a8
+r:a12 r:a13< Constance 0 c
+r:b1 r:b3< Invariance 0 f
+r:b3 r:b15< Hard Boiled 0 f r:b6 r:b13
+r:b15 r:c4< Infados 0 f r:c2
+r:c4 r:c11< Fast Talkin 0 f r:c8
+r:c11 r:d1< Lightless Dawn 0 f
+r:d1 r:d6< Americana 0 f r:d2
+r:d6 r:d11< Minima 0 f r:d10
+r:d11 r:@stare Outfoxing the Fox 0 c r:d12
+r:e5 r:e11< Investigations 0 f r:e10
+r:e11 r:e19< Kool Kats 0 f r:e13
+r:e19 r:g1< Expeditionary 0 f r:e23
+r:g1 r:g8< Dances and Dames 0 f r:g6
+r:g8 r:g17< Bumbly March 0 f r:g16
+r:g17 r:g19< Aftermath 0 c
+r:h1 r:h3< Dark Times 0 f
+r:i1 r:i4< Fife and Drum 0 c
+r:i5 r:i8<-.8 The Descent 0 f
+r:i10 r:j1< Investigations 0 f r:i17
+r:j3 r:j11n< Marty Gots a Plan 0 f r:j7
+r:j12 r:j13< Faceoff 0 f
+r:j13 r:j23< I Knew a Guy -1 f r:j15 r:j19
+r:k1 r:k3< Constance 0 c
+r:k4 r:k8< Earth Prelude 0 c
+r:l1 r:l3< The Chamber -1 f
+r:l6b r:l9< Digya 0 c r:l8
+r:@years r:l14< Night Cave 0 c r:t2
+r:t3 r:@cta-.1 Night Cave 0 f r:l16
+r:@cta+.45 1221.1 Who Likes to Party -1 f

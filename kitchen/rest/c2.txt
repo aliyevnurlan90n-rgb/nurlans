@@ -1,0 +1,13 @@
+CLIP "Good bread. Bad valley." | over 134 px | size 44 | t 923.8 - 923.8 n 5
+CLIP "Lunch was cold. Left on time!" | over 8 px | size 70 | t 925 - 926.2 n 3
+CLIP "No food. MORE STICKS." | over 140 px | size 44 | t 923.8 - 923.8 n 5
+CLIP "Said not long. Stayed 8 years." | over 134 px | size 75 | t 886.6 - 888.4 n 8
+CLIP "Shorter visit. We won." | over 0 px | size 75 | t 887.2 - 888.4 n 3
+CLIP "Where did the river go?" | over 130 px | size 44 | t 923.8 - 923.8 n 5
+CLIP 1 | over 10 px | size 148 | t 889 - 889 n 1
+CLIP 1258 - 1288 | over 66 px | size 70 | t 886.6 - 888.4 n 8
+CLIP 1954 | over 45 px | size 70 | t 886.6 - 888.4 n 8
+CLIP America | over 0 px | size 84 | t 886.6 - 888.4 n 7
+CLIP The Chinese Navy | over 79 px | size 49 | t 923.8 - 923.8 n 5
+CLIP The Mongols (3 visits) | over 121 px | size 49 | t 923.8 - 923.8 n 5
+frames 118 errors []

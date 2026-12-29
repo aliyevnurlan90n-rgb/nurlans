@@ -1,0 +1,3 @@
+cd /home/user/nurlans/kitchen/long && python3 mk.py && { echo "export const LOGO64='data:image/png;base64,$(base64 -w0 /root/.claude/uploads/801924d1-5c9f-59c3-83f5-65af31a3a788/499f7363-image.png)';" > src/logo.js; sed -i "1i import {LOGO64} from './logo.js';" src/main.js; } && npx esbuild src/main.js --bundle --minify --format=iife --outfile=out/app.js --log-level=error
+f(){ base64 -w0 node_modules/@fontsource/montserrat/files/montserrat-latin-$1-normal.woff2; }
+echo "<!doctype html><meta charset=utf-8><style>@font-face{font-family:Montserrat;font-weight:800;src:url(data:font/woff2;base64,$(f 800))}@font-face{font-family:Montserrat;font-weight:900;src:url(data:font/woff2;base64,$(f 900))}body{margin:0}</style><body><script src=app.js></script>" > out/index.html

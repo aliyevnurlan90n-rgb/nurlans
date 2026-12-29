@@ -1,0 +1,1 @@
+const{chromium}=require('playwright');(async()=>{const b=await chromium.launch(),p=await b.newPage();await p.goto('file:///home/user/nurlans/kitchen/script/s.html');await p.pdf({path:'Vietnam_script_v3.pdf',preferCSSPageSize:true,printBackground:true});await b.close()})()

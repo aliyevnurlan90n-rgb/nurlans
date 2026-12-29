@@ -1,0 +1,5 @@
+<!doctype html><meta charset=utf8><style>@font-face{font-family:Talk;font-weight:700;src:url(talk.woff2)}</style><canvas id=c></canvas><script src=kit.js></script><script src=chars.js></script><script src=scene.js></script><script>
+const cv=document.getElementById('c');const st=(w,h,z)=>{cv.width=w*z;cv.height=h*z;c=cv.getContext('2d');c.scale(z,z);SC=z};
+window.pic=n=>{if(n===0){st(1920,1080,1.5);field();gi(1480,790,1.02,{l:1,sk:'d',t:-.05,br:5});gi(1690,700,.94,{l:1,sk:'c',t:-.14,br:19});gi(1790,930,1.16,{l:1,sk:'b',t:.03,br:9,card:1});farmer(560,985,1.42,{f:'flat',t:-.13});general(1130,985,1.42,{l:1,f:'smile',gl:1,wave:1,t:-.1,rot:-.025});say('Hello! We are|here to help.',860,372,[930,440],[972,498],50)}
+ else{st(1920,1020,1.5);c.fillStyle='#fff';c.fillRect(0,0,1920,1020);['smile','flat','angry','shock'].forEach((f,i)=>{farmer(255+i*470,490,1,{f,ns:1,up:i===0,t:[-.12,.08,.1,-.16][i]});general(235+i*470,985,1,{f:['smile','laugh','angry','worry'][i],ns:1,wave:i===1,hip:i===2||i===0,gl:i===0,t:[-.1,-.2,.1,.05][i]})})}};
+</script>

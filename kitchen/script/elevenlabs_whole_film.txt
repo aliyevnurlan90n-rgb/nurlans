@@ -1,0 +1,575 @@
+BAD IDEA MUSEUM - "SOMEBODY'S AT THE DOOR"
+ElevenLabs text for the WHOLE film (this replaces the older file)
+
+HOW TO USE
+1. Model: Eleven v3. It understands the words in [brackets] as emotions and does not read them out.
+2. Make ONE mp3 for each voice below (14 files). Small parts share a voice, so you need fewer files.
+3. Paste only the lines under the dotted line. Lines are in film order, so please keep the order.
+4. Name each mp3 like its title, for example 02_farmer. Then send them to me and I will fit them to the picture.
+5. Speed: 1.1 for the narrator, 1.0 for everybody else. Fast and dry is funnier than loud.
+6. The narrator is long, so it is split into parts. Make one mp3 for each part.
+7. Leave a short pause between lines. An empty line is enough.
+
+==============================================================
+01_narrator_part1
+Voice: Max (the same narrator as before). Calm, quick, a little sarcastic. Scene 11 and the sad lines: slow and serious.
+..............................................................
+In 1965, America sent three and a half thousand Marines to Vietnam, to guard one airport.
+
+Four years later, there were more than half a million American troops.
+
+[serious] And ten years after that quick job, the most powerful country on Earth was leaving by helicopter.
+
+[curious] So, how did that happen?
+
+[dry] You see, America wasn't the first country to think this would be a quick visit.
+
+[deadpan] That's not a joke. China ruled Vietnam, on and off, for about a thousand years.
+
+Until 938, when a man named Ngo Quyen had an idea.
+
+He hid giant spikes in a river, let the Chinese fleet sail in at high tide,
+
+[slow] and then, the tide went out.
+
+[happily] Vietnam was free!
+
+The farmer could finally eat his lunch.
+
+[impressed] The Mongols. Largest land empire in history.
+
+They'd invaded Russia in the winter, on purpose, and won.
+
+[dramatic] They rode into the capital, ready for a fight, and found nobody.
+
+Hungry, hot, and covered in mosquitoes, they went home.
+
+[tired] Then they came back, and went home. Then a third time, up a very familiar river.
+
+China tried again.
+
+[sighs] And again.
+
+[suspicious] And then, in 1858, somebody new.
+
+France took the land, the rubber, and yes, really, the salt.
+
+In return, Vietnam got bread.
+
+[proud] Which Vietnam immediately fixed.
+
+In 1911, a young man left Vietnam in the kitchen of a French ship, and ended up in Paris.
+
+And when the First World War finished, all the world leaders came to town to talk about freedom.
+
+[quietly] You may know him as Ho Chi Minh. And yes, this was probably a bad day to ignore him.
+
+In World War Two, Japan moved in. So Ho went into the jungle to fight them, and somebody jumped out of the sky to help him.
+
+[slow] Hold on to this picture.
+
+[serious] In 1945, America was helping the very man it would spend billions trying to defeat.
+
+Japan lost, Ho declared independence, and he opened his big speech with this.
+
+[dry] He wrote to President Truman, asking for help. Then he wrote again. And again.
+
+[dry] So now France is fighting Ho Chi Minh, and America has to choose. The man who quotes Thomas Jefferson, or France, who would like some money.
+
+But Ho was a communist. And America had a theory.
+
+So America paid for most of France's war. And with that money, France made a plan. They'd build a giant base in a place called Dien Bien Phu, and dare the enemy to attack it.
+
+[serious] After fifty-six days, the French base fell. Almost a hundred years of empire, beaten by ropes, bicycles, and a lot of very tired people.
+
+==============================================================
+01_narrator_part2
+Voice: Max (the same narrator as before). Calm, quick, a little sarcastic. Scene 11 and the sad lines: slow and serious.
+..............................................................
+[quick] Everybody met in Switzerland and cut Vietnam in half. Communist North. Not-communist South. But don't worry. It was only temporary.
+
+[dry] In two years there'd be an election, and the country would join back together. Meanwhile, almost a million people moved south, and in the North, thousands were executed in a campaign against landowners.
+
+The South got this man, Ngo Dinh Diem. America liked him because he hated communism, and because he was the only person who applied.
+
+[dry] In 1955, he held a vote on whether he should be in charge.
+
+[dry] And the big election? The one to join the country back together?
+
+[serious] So fighters in the South, the Viet Cong, started a rebellion, with the North sending help down a secret jungle path. And President Kennedy sent the South some advisers. Not soldiers! Advisers.
+
+[dry] By 1963 there were sixteen thousand of them. That's a lot of advice.
+
+[curious] They built fenced villages, to keep the communists out. And the man in charge was so fast.
+
+[amused] He was a communist spy.
+
+[amused] So was the guy from Time magazine.
+
+[serious] Meanwhile, Diem was attacking Buddhists, in a country full of Buddhists. By November 1963, his own generals had had enough. And America quietly told them it wouldn't get in the way.
+
+[quiet, serious] Diem was killed the next day. Three weeks later, so was Kennedy. And the war landed on the desk of a man who hadn't started it.
+
+[amused] Lyndon B. Johnson. Loud, brilliant, and very, very tall. And you need to know one thing about him. He had a favourite joke. He'd put a guest in his car, drive downhill towards a lake, and scream...
+
+[amused] Completely true. The car could swim. Remember this car.
+
+[serious] In August 1964, North Vietnamese boats attacked an American ship. Two days later, on a dark and stormy night, they attacked again! Probably. Maybe.
+
+[dry] We now know the second attack never happened. A few days later, Johnson reportedly said the sailors were probably shooting at flying fish.
+
+[serious] But by then, Congress had already voted. Five hundred and four, to two. The president could now do whatever he wanted.
+
+[quick] So that was the quick job. One airport. But then, somebody had to guard the guards.
+
+[slow, serious] Oh, and remember this picture?
+
+[amused] America had the most advanced army in the world. So naturally, it tried science. It built a machine that could smell people hiding in the jungle.
+
+==============================================================
+01_narrator_part3
+Voice: Max (the same narrator as before). Calm, quick, a little sarcastic. Scene 11 and the sad lines: slow and serious.
+..............................................................
+[dry] They tried to blow up one bridge. It took more than eight hundred flights, and seven years.
+
+[cheerful] And at Cu Chi, they built a huge army base in a lovely flat spot, with one tiny problem.
+
+[curious] So, with all that power, why wasn't America winning? Well, here was the plan. America wouldn't invade the North, in case China joined in. And nobody wanted China to join in.
+
+[serious] So instead of taking land, the plan was to wear the enemy down. Beat them faster than they could replace their soldiers, until they gave up. And to know if it was working, they counted. Everything.
+
+[impressed] Because the North just kept sending more. More people, more rice, more bullets, down a secret network of jungle roads called the Ho Chi Minh Trail. America bombed it for years. And by morning, there was a road around the hole.
+
+[amused] So America tried to control the weather. Really. For five years, planes made it rain on the Trail, to turn it into mud.
+
+[dry] And down in the South, it went like this.
+
+[serious] And that was the whole problem. America could win almost every battle, and still not be finished. America had to win. The North just had to not give up. And it paid a terrible price for that.
+
+[quiet, serious] But look at who was actually in this war. The average American soldier was in his early twenties. Many had been drafted. They'd been sent to find an enemy who looked exactly like the people they were supposed to protect.
+
+[quiet, serious] South Vietnamese soldiers were dying in even bigger numbers, for a country that kept changing its government. And from the North, a whole generation walked down that path, knowing many of them would never walk back.
+
+[quiet, very serious] And in the middle were the villagers. Bombed from the air. Punished by one side for helping the other. In 1968, in a village called My Lai, American soldiers killed hundreds of unarmed people. The army hid it for more than a year.
+
+[dry] Back home, people were asking questions. So in November 1967, the general flew to Washington with some good news.
+
+[serious] The Tet Offensive. The North and the Viet Cong attacked more than a hundred towns and cities at almost the same time. A small team even broke through the wall of the American embassy, though they never got inside the main building. And here's the strange part. It failed. They lost nearly every battle.
+
+==============================================================
+01_narrator_part4
+Voice: Max (the same narrator as before). Calm, quick, a little sarcastic. Scene 11 and the sad lines: slow and serious.
+..............................................................
+[serious] Because Americans had just been told it was nearly over. They'd been losing faith for a while. Now they'd seen it with their own eyes, on their own sofas. By that summer, for the first time, most of them said sending troops had been a mistake.
+
+[hopeful] Johnson told the country he wouldn't run for president again. And both sides agreed to sit down in Paris and talk peace. Which was wonderful, until they saw the table.
+
+[amused] That argument lasted about ten weeks. The doughnut was a real suggestion.
+
+[quiet, serious] The war didn't stop while they argued.
+
+[dry] Said Nixon. In 1968.
+
+[quiet] Ho Chi Minh died in 1969. He never saw how it ended.
+
+[dry] Nixon's plan was called Vietnamization. American soldiers would go home, and South Vietnamese soldiers would take over the fighting.
+
+[dry] And the Americans really did go home. But to buy time, Nixon secretly bombed Cambodia, the country next door. Then he invaded it.
+
+[quiet, serious] Back home, students filled the streets. At Kent State University, soldiers opened fire on a protest, and four students were killed.
+
+[serious] Then came the test. In 1971, the South went into Laos without American ground troops, to finally cut the Trail. It went badly. In 1972, the North attacked with tanks. The South held, with a lot of help from American planes. Everyone noticed that last part.
+
+[serious] Finally, in January 1973, there was a deal. America leaves, the prisoners come home, and the shooting stops.
+
+[serious] Nixon promised that if the North broke the deal, America would come back. And the two men who made it, Henry Kissinger and Le Duc Tho, won the Nobel Peace Prize.
+
+[calm] In March, the last American combat troops flew out. The farmer walked them to the door.
+
+[serious] And that promise to come back? Nixon had to resign, over a completely different disaster. Congress was tired of the war, and cut the money. So when the North came south in 1975, with everything it had, the South picked up the phone.
+
+[amused] By the end of April, the North was at the edge of Saigon. The Americans still there had a secret signal. When it was time to run, the radio would say it was 105 degrees and rising, and then play "White Christmas."
+
+[quiet] Helicopters flew people out to the ships, all day and all night. There wasn't room for everyone. And then, over the sea, an American aircraft carrier saw something very small.
+
+==============================================================
+01_narrator_part5
+Voice: Max (the same narrator as before). Calm, quick, a little sarcastic. Scene 11 and the sad lines: slow and serious.
+..............................................................
+[quiet, slow] A South Vietnamese major, named Buang. In a two-seat plane. With his wife, and their five children. He'd never landed on a ship in his life. His radio couldn't reach them. So he wrote a note, and dropped it on the deck.
+
+[very quiet] "Please rescue me."
+
+[serious] On the 30th of April, 1975, the war was over. America still had plenty of bombs. What it didn't have any more, was a country that wanted to use them.
+
+[quiet, serious] Vietnam was one country again. It wasn't a happy ending for everybody. Hundreds of thousands were sent to re-education camps, which were prisons. And many more escaped by sea, in tiny boats.
+
+[very quiet, slow] More than fifty-eight thousand Americans had died. And Vietnamese, from both sides, soldiers and families, as many as three million.
+
+[deadpan] 1979.
+
+[dry] China invaded, left after four weeks, and both sides announced that they'd won.
+
+==============================================================
+02_farmer
+Voice: Old, tired, patient man. Never shouts. The most important voice in the film.
+Who is talking, in order: Farmer, Old fighter, Farmer
+..............................................................
+[tired] How long have you got?
+
+[flat] Oh.
+
+[flat] How long are you staying?
+
+[very tired, old] Any day now.
+
+[flat] We've had a university since 1076.
+
+[flat] That's older than yours.
+
+[hopeful] Is it free?
+
+[annoyed] Oh, come ON.
+
+[suspicious] What things?
+
+[tired, firm] Don't.
+
+[flat] How long are you staying?
+
+[calm] You taught me to shoot.
+
+[polite, careful] Which of you is here tonight?
+
+[flat] No.
+
+[tired] How long are you staying?
+
+[impressed] ...That's actually quite good.
+
+[very suspicious] How long are you staying?
+
+[long pause, warm] ...Sit down.
+
+[disappointed] It's cold.
+
+==============================================================
+03_general
+Voice: Callum. Loud, overconfident American general.
+..............................................................
+[confident] Quick job. In and out.
+
+[nervous] Slight change of plans.
+
+[dramatic, getting faster] If Vietnam falls, then Laos falls. Then Thailand. Then India. Then Australia. Then my house.
+
+[worried] I've drawn it. Look how small it is.
+
+[confident] Mr. President, I need more men.
+
+[proud] No, sir, we're winning.
+
+[as if it is obvious] To keep winning.
+
+[proud] Nearly every battle, sir.
+
+[ashamed] No, sir. Bigger.
+
+[proud, shouting] Great news, sir! We've captured the hill!
+
+[flat] We leave the hill.
+
+[flat] They come back to the hill.
+
+[desperate] Sir. Do you like the hill?
+
+[confident speech] The end begins to come into view!
+
+==============================================================
+04_johnson
+Voice: Big, loud Texan man. An ordinary actor voice, not a copy of the real president.
+..............................................................
+[screaming] THE BRAKES DON'T WORK! WE'RE GOING IN!
+
+[laughing] It's a boat!
+
+[laughing hard] Your FACE!
+
+[screaming, joking] THE BRAKES DON'T WORK! WE'RE GOING IN!
+
+[quiet, scared] ...No.
+
+[worried] Are we losing?
+
+[annoyed] Then why do you need more men?
+
+[hopeful] So we're winning?
+
+[hopeful] And the enemy's smaller?
+
+[excited] Wonderful! What happens now?
+
+[worried] ...And then?
+
+[angry, slow] ...And then?
+
+[very tired] I know.
+
+==============================================================
+05_nixon
+Voice: Deep, serious, slightly nervous man. An ordinary voice, not a copy of the real president.
+Who is talking, in order: Truman, Nixon, Kissinger
+..............................................................
+[busy] Who?
+
+[not interested] Oh. Put it with the others.
+
+[confident politician] I'm going to end this war!
+
+[very sure] We're leaving through Cambodia.
+
+[embarrassed] Ah. No. They're staying.
+
+[quietly, smiling] Just in some of the rooms.
+
+[very quickly, happy] I'll take it!
+
+==============================================================
+06_american_man
+Voice: Friendly, slightly awkward American office man.
+Who is talking, in order: American, Office worker, President, American, Adviser, American, Dad, Adviser, American, Carpenter, American, Reporter, Ship officer, Backpacker
+..............................................................
+[excited] Hi! America! We're gonna be best friends!
+
+[impressed] Hey, that's a good line. Who wrote that?
+
+[whispering] Sir, it's Ho Chi Minh.
+
+[whispering] The one who keeps quoting us.
+
+[confused] Your house?
+
+[friendly] Good luck! Just a tip. Aim for sixty, maybe seventy percent. Looks natural.
+
+[awkward] Okay. Little high.
+
+[confused] In Saigon you got six hundred thousand votes. There are four hundred and fifty thousand voters.
+
+[curious] Would we win it?
+
+[quickly] Then I feel this isn't the right time for democracy.
+
+[impressed] How do you build so many?
+
+[happily] This guy's great.
+
+[relieved] Okay. Well, at least we can trust the journalists.
+
+[laughing] Ha! Good one, sir. This is the one that floats, right?
+
+[awkward] ...You look well.
+
+[embarrassed] Yeah. I'm hearing that.
+
+[happy] See, honey? It's nearly over.
+
+[flat] Sir. The brakes.
+
+[helpful] What about round?
+
+[tired] Nobody. It's round.
+
+[shy] I could do a doughnut.
+
+[cheerful] Congratulations. The war's all yours!
+
+[cheerful] Yep! It's in English.
+
+[suspicious] Sir, how is that leaving?
+
+[worried] Sir, there's no room. Those helicopters are worth millions.
+
+[shocked] Sir, you could go to prison for that.
+
+[very cheerful] Two weeks!
+
+[hopeful] Do you do lunch?
+
+==============================================================
+07_american_soldier
+Voice: Young American soldier.
+Who is talking, in order: Sonar man, Marine, Pilot, Soldier, Marine, Soldier
+..............................................................
+[panicking] Torpedo! Torpedo! Twenty torpedoes!
+
+[panicking] Every time we turn, sir!
+
+[shouting] GO GO GO! SECURE THE BEACH!
+
+[confused] ...Is this the right war?
+
+[cheerful] Oh, not long.
+
+[excited, shouting] I'm getting hundreds of them!
+
+[curious] What's in the bucket?
+
+[nervous] Do you hear knocking?
+
+[flat] We don't have pipes.
+
+[suspicious] Whose side are you on?
+
+[old, tired, proud] Told you. Not long.
+
+[whispering, scared] Act natural.
+
+==============================================================
+08_second_soldier
+Voice: Another young American, relaxed and deep.
+Who is talking, in order: Big adviser, Ship captain, Second soldier, Carrier captain
+..............................................................
+[deep, calm] I advise you to duck.
+
+[angry] From where?
+
+[slowly realising] Son... is that us?
+
+[disgusted] That's not water.
+
+[relaxed] It's just the pipes.
+
+[calm] ...Push them in the sea.
+
+[calm] Then push quickly.
+
+==============================================================
+09_chinese_and_mongol_general
+Voice: Polite, cheerful, deep voice. Normal English.
+Who is talking, in order: Chinese general, Admiral, Mongol general, Chinese general
+..............................................................
+[cheerful] Hello.
+
+[cheerful] We own this now.
+
+[smiling] Not long.
+
+[confused] Where did the river go?
+
+[bored, confident] This one will take an afternoon.
+
+[shocked] ALL the food?
+
+[cheerful] Hello again!
+
+[cheerful] A month.
+
+==============================================================
+10_vietnamese_man
+Voice: Calm, clever man. Normal English, no funny accent.
+Who is talking, in order: Ngo Quyen, Vietnamese general, Diem, Viet Cong officer, South soldier, South president
+..............................................................
+[proud] Sticks.
+
+[very proud] Big sticks.
+
+[calm] Yes.
+
+[calm] Yes.
+
+[proud] No, no. New sticks.
+
+[proud] Ninety-eight point two.
+
+[smug] I was being modest.
+
+[calm, smug] Very enthusiastic people.
+
+[flat] No.
+
+[exhausted] We held nothing. We lost thousands. And nobody joined us.
+
+[tired, cold] It was always ours.
+
+[worried] Is there a manual?
+
+[hopeful] And the North's army goes home too?
+
+[shocked] In my country?
+
+==============================================================
+11_vietnamese_man_2
+Voice: Softer, older, polite man. Normal English, no funny accent.
+Who is talking, in order: Young Ho, Ho Chi Minh, Officer Thao, North man, South man, Le Duc Tho
+..............................................................
+[hopeful] Hello! I heard you're giving out freedom.
+
+[serious] All men are created equal...
+
+[calm] You did.
+
+[laughing, proud] I don't check anything!
+
+[angry] It should be square. Four sides, four equal teams.
+
+[angrier] They are not a team! Two sides!
+
+[suspicious] Then who's at the head?
+
+[confused, loud] So we're ALL at the head?
+
+[calm] Is there peace?
+
+[polite] Then no, thank you.
+
+==============================================================
+12_french
+Voice: Cheerful man, light French accent.
+Who is talking, in order: French officer, French general, French officer, French general, French officer
+..............................................................
+[cheerful, French accent] Bonjour! We are here to civilise you.
+
+[embarrassed, French accent] We have cheese.
+
+[polite, French accent] No. And from today, neither is your salt.
+
+[cheerful, French accent] Bonjour! We forgot some things.
+
+[smiling, French accent] The country.
+
+[worried, French accent] Sir, we're at the bottom of a valley.
+
+[proud, French accent] Correct.
+
+[worried, French accent] What if they put cannons on the mountains?
+
+[laughs] There are no roads. What will they do? Carry them?
+
+[nervous, French accent] Did you hear a bicycle?
+
+==============================================================
+13_nervous_man
+Voice: Thin, nervous or very serious voice.
+Who is talking, in order: Young officer, Mongol soldier, Mongol admiral, Doorman, Lawyer, Nobel man
+..............................................................
+[doubtful] That's the whole idea?
+
+[reading slowly] It says, "Gone out. Took the food."
+
+[thinking] Wait. Hasn't somebody done this trick before?
+
+[worried] In this river?
+
+[scared] With these sticks?
+
+[cold] That's for the other countries.
+
+[very serious lawyer] My client was asleep.
+
+[embarrassed] ...Not really, no.
+
+==============================================================
+14_mum
+Voice: Ordinary American woman, dry.
+..............................................................
+[dry] Which part is nearly over?

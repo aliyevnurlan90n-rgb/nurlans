@@ -1,0 +1,34 @@
+CLIP 1 | over 33 px | size 152 | t 734.7 - 734.7 n 5
+CLIP ADVISERS | over 284 px | size 184 | t 124.2 - 126.2 n 5
+CLIP CHINA | over 4 px | size 164 | t 300.7 - 303.2 n 6
+CLIP NGO DINH DIEM | over 18 px | size 112 | t 78.2 - 78.7 n 2
+CLIP SPLASH | over 37 px | size 196 | t 668.7 - 668.7 n 1
+CLIP tok | over 77 px | size 74 | t 290.2 - 292.7 n 4
+small (TEMPORARY) | over 0 px | size 0 | t 62.2 - 63.2 n 3
+small ...No. | over 0 px | size 18 | t 231.7 - 231.7 n 1
+small 0 | over 0 px | size 0 | t 129.2 - 129.2 n 1
+small 0 WEEKS | over 0 px | size 0 | t 488.7 - 488.7 n 1
+small 1. Diem | over 0 px | size 0 | t 81.7 - 81.7 n 1
+small 105°F AND RISING | over 0 px | size 0 | t 620.2 - 621.2 n 3
+small 1968 | over 0 px | size 0 | t 499.2 - 499.2 n 1
+small 2. - | over 0 px | size 0 | t 81.7 - 81.7 n 1
+small 3. - | over 0 px | size 0 | t 81.7 - 81.7 n 1
+small APPLICANTS | over 0 px | size 0 | t 81.7 - 81.7 n 1
+small HENRY KISSINGER | over 0 px | size 0 | t 579.2 - 580.2 n 3
+small HOW LONG? | over 0 px | size 0 | t 416.7 - 417.2 n 2
+small LE DUC THO | over 0 px | size 0 | t 579.2 - 581.2 n 5
+small LOVELY FLAT SPOT | over 0 px | size 0 | t 283.7 - 286.2 n 10
+small MAJOR BUANG LY | over 0 px | size 0 | t 640.7 - 641.7 n 7
+small NGO DINH DIEM | over 0 px | size 0 | t 76.7 - 77.7 n 7
+small NO, WE WON! | over 0 px | size 0 | t 732.2 - 733.2 n 3
+small See, | over 0 px | size 15 | t 426.7 - 426.7 n 1
+small THE TET OFFENSIVE | over 0 px | size 0 | t 431.7 - 431.7 n 5
+small WE WON! | over 0 px | size 0 | t 732.2 - 732.2 n 1
+small WHY? | over 0 px | size 0 | t 416.7 - 417.2 n 3
+small We | over 0 px | size 18 | t 447.2 - 447.2 n 1
+small advisers (still not soldiers) | over 0 px | size 0 | t 129.2 - 129.2 n 1
+small drawn | over 0 px | size 1 | t 18.7 - 18.7 n 1
+small goes | over 0 px | size 12 | t 569.2 - 569.2 n 1
+small roads. | over 0 px | size 13 | t 37.2 - 37.2 n 1
+small trust | over 0 px | size 11 | t 146.2 - 146.2 n 1
+frames 1526 errors []

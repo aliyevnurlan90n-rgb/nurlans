@@ -1,0 +1,8 @@
+const {chromium}=require('playwright'),fs=require('fs');(async()=>{const S=process.argv[2]+'/kt/',b=await chromium.launch();const f=fs.readFileSync('node_modules/@fontsource/montserrat/files/montserrat-latin-900-normal.woff2').toString('base64'),I=n=>'url(data:image/jpeg;base64,'+fs.readFileSync(S+n).toString('base64')+')';
+const p=await b.newPage({viewport:{width:1080,height:1920}});await p.setContent(`<style>@font-face{font-family:M;font-weight:900;src:url(data:font/woff2;base64,${f})}body{margin:0;width:1080px;height:1920px;overflow:hidden;position:relative;background:#7a3a20;font:900 178px/1 M;text-align:center;color:#fff}
+.a,.b{position:absolute;left:0;width:1080px;height:1920px;background-size:1080px 1920px}
+.b{top:0;background-image:${I('f0127.jpg')};background-position:0 215px;background-repeat:no-repeat;filter:saturate(1.1) contrast(1.05)}
+.a{top:0;background-image:${I('f0140.jpg')};background-position:0 -290px;background-repeat:no-repeat;-webkit-mask:linear-gradient(#000 535px,transparent 600px);filter:saturate(1.15) contrast(1.06)}
+div.t{position:absolute;left:0;right:0;-webkit-text-stroke:34px #0a0a0c;paint-order:stroke fill;filter:drop-shadow(0 10px 0 rgba(0,0,0,.55));transform:rotate(-3deg);letter-spacing:-3px}
+.v{position:absolute;inset:0;background:radial-gradient(ellipse at 45% 62%,transparent 45%,rgba(20,5,10,.55))}</style><div class=b></div><div class=a></div><div class=v></div><div class=t style="top:565px">SMOKE =</div><div class=t style="top:742px;color:#ff4a30;font-size:215px">DEATH</div>`);
+await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:'thumbnail.jpg',type:'jpeg',quality:93});await b.close()})()

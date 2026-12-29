@@ -1,0 +1,4 @@
+left dark-edge frames: 0 [] []
+right dark-edge frames: 0 [] []
+top dark-edge frames: 2 [ 6.07 23.3 ] [ 6.07 23.3 ]
+bottom dark-edge frames: 1 [23.33] [23.33]

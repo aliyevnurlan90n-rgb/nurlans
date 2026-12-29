@@ -1,0 +1,42 @@
+THE KITCHEN WITH NO SMOKE - ElevenLabs script
+Use the same narrator as the balloon video. Words in [brackets] are emotions.
+"Coo Chee" is written that way so the voice says Cu Chi correctly.
+
+=== 1. NARRATOR (paste all of this) ===
+
+[urgent] If this smoke reaches the sky, everyone down here is DEAD.
+
+[tense] A spotter plane is right above them. [mischievously] And they're cooking breakfast.
+
+[calm] This is Coo Chee, in the Vietnam War. Whole villages are living underground.
+
+[serious] They have to eat. But fire makes smoke, and smoke brings bombs.
+
+[curious] But years earlier, an army cook had invented a kitchen that hides its own smoke.
+
+[confident] First, bury the fire, so no light gets out.
+
+[confident] Next, send the smoke down long tunnels, where it cools and spreads out.
+
+[confident] Then cover them with branches and wet earth, so only a little escapes.
+
+[quietly] Far from the kitchen, it comes up looking like morning mist.
+
+[tense] The plane flies straight over.
+
+[relieved] And underground, breakfast is ready.
+
+
+=== 2. PILOT (American man, bored, talking on a radio) ===
+
+[bored] Nothing here. Just fog.
+
+
+=== 3. CHILD (young, excited) ===
+
+[excited] What are we having?
+
+
+=== 4. COOK (older man, tired) ===
+
+[deadpan] Cassava. [sighs] Again.

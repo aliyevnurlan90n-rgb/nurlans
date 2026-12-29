@@ -1,0 +1,108 @@
+# Channel style: funny history videos (agreed with the user)
+## Story
+- Start on the MAP. Tell one story: this happened, SO that happened. Not a list of strange facts.
+- Leaders talk like normal, petty people. Quick back-and-forth dialogue. Normal spoken English, about 205 words a minute, few pauses.
+- One running joke that keeps coming back, and one main character who is in the whole video.
+- Natural jokes that come out of true facts. No clever-sounding AI one-liners. No jokes where people suffer: slow down and be serious there.
+- Check every fact and date before it goes in.
+## Picture
+- Flat 2D cartoon only, no 3D. One map style: bright countries, white borders, blue sea; land changes colour when it is conquered; armies, arrows, big year.
+- New picture about every 2 seconds. Hops, slides, snap zooms, screen shake, sudden face changes, words popping up next to the speaker.
+- Memes: own drawn versions (freeze-frame, health bar, error message, sunglasses). No famous photos, clips or music.
+## Characters (user's choice: same drawing style as the reference picture they sent; code in style/v2/c.html)
+- Big round head turned 3/4, plain block body with no legs, thin black line arms without hands.
+- Medium black outline, flat muted colours, one darker shadow along the back and bottom edge.
+- Small black dot eyes, thick eyebrows, drawn nose, thin wrinkle lines, small mouth. Wide white eyes only for shock.
+- They hop, lean and slide; the head tilts while talking. Words appear next to the head with a line to the speaker.
+- Our own people, jokes and scenes: never his characters, logo, exact jokes or footage.
+- Vietnam video: the farmer with the cone hat and rice bowl, and the American general with the cap and medals.
+## Sound and delivery
+- The user adds the music. Deliver one version with voices and one with sound effects only.
+- Voice: the user's own voice or ElevenLabs preferred.
+- Steps: script and character picture first, the user approves, then the full video.
+
+## Measured from the user's reference trailer (2 min, studied cut by cut and in 7 frame-by-frame passages)
+Pace: teaser cuts about every 1 s (median 0.9 s, mean 1.3 s); dialogue scenes hold 4-5 s. Music stops / black pause / silence before or after a punchline.
+Movement:
+- Pose to pose: character holds STILL, snaps to a new pose in 0.15-0.3 s with strong motion blur, then holds again. No constant wobble.
+- Mouths do not lip-sync: the mouth stays in one shape or barely changes; the voice and the text beside the head do the talking.
+- Camera: very slow push-in while they talk; quick 0.3-0.4 s blurred move/zoom following action; hard cut to extreme close-up for the joke.
+- Loose parts (plume, hat, hair) settle a few frames later than the body. Turning around = the drawing flips.
+- Bodies tilt, jump, spin and fall as one stiff block.
+Characters: extras = 2 dots for eyes, often no mouth. Leads = detailed grumpy face. For big reactions swap in a special ugly/detailed face.
+  Crowds of 5-30 copies with small differences.
+Picture: detailed painted backgrounds with soft shading (houses, trees, sea, sky). Maps: real relief land texture, dark navy sea, white glowing borders,
+  bright countries, fat arrows with words, flag tokens moving, slow zoom.
+Text: small white rounded letters, thin dark edge, short line to the speaker; appears word by word with the voice.
+Jokes: (1) serious line + silly picture, (2) obvious thing explained seriously, (3) long confident speech + deadpan two-word reply,
+  (4) same disaster repeats, (5) body jokes, tiny and quick, (6) modern things in history, (7) epic movie moment ruined by something small,
+  (8) real stock clips / photo head flashed under 1 s, (9) one last silly joke after the end title.
+Sound: every action has its own effect; loud epic part against sudden silence.
+Limits: no gore or death jokes about real Vietnam War victims; stock clips only with a free licence.
+
+## CURRENT LOOK: style/v4 (v1, v2 and v3 were rejected; v3 had far too much detail)
+- Simple people: round head r=100, narrow block body, skin/shoe strip at the bottom, thin dark arms, two dot eyes low and to the front, no nose, no wrinkles.
+- Thin outline, flat muted colour, ONE soft airbrushed dark edge, one soft highlight. Extras = dots only, no mouth.
+- Background: horizon high (about 20-30% from the top), big almost empty muted ground, detail only far away and at the sides, streaky painted sky.
+- Always compare our frame with a frame of the reference side by side before showing the user.
+
+## CURRENT LOOK: style/v5 (replaces v4, which was too clean and computer-perfect)
+- Ink lines drawn by hand: slightly wobbly, thicker and thinner; heads and hats have the thickest line.
+- Heads always tilted a little. Skin completely flat. Hats and clothes matte with uneven brushwork and dirty edges, no shiny spots.
+- Clothes: collar, pockets, wavy hem, a few folds, one signature item each (farmer: checked scarf and bowl; general: sunglasses, cigar, medals).
+- Trees without outline, 3 flat greens in scalloped layers, brown trunk with streaks. Far mountains soft and hazy, no outline.
+
+## STORY TARGETS (user's list): similarity to the reference
+story structure 95, character style 95, comedy timing / maps / simple animation / dialogue 90, faces 85, narrator personality 60, branding 0, scripts and jokes 0 (all our own).
+How he builds a story: short cold open, name + one flaw for each leader, dialogue of 3-6 very short lines after each fact, a true absurd fact as punchline, things planted early that pay off later, small people reappearing between big events, one serious stretch with no jokes, ending that returns to the start.
+Script: /home/user/nurlans/kitchen/script/vietnam_script_v3.txt (final text)
+
+## MOVING FILM: /home/user/nurlans/kitchen/open (scene 0 + 1, 70 s)
+vo.py (voices + timeline) -> r.js stills/film (4 pages) -> mix.py (effects) -> join p.txt + final.wav. film.js = shots, more.js = extra characters/props/room/cards, chars.js split in body+head layers.
+Movement: pose() snaps + small settle, head tilts/bobs while talking, words pop one by one, cam() slow push + blurred snap zooms.
+Facts kept in pictures: China ruled only the north (red stops at ~16 N).
+v2 (after review): opening-test-v2.mp4. `node r.js film 53.4` re-renders only from a time (q0-3.mp4). Never call blur() around a loop of small rects (each is blurred alone): paint once with lay() at low z.
+Rules: big number held >=0.8 s; serious scenes (evacuation) = no jokes, faces + wide crowd; every shot has some life (blink, steam, slow push).
+
+## SCENES 2-4: /home/user/nurlans/kitchen/part2 (147.6 s)
+vo.py (lines+pauses; `vo.py id` remakes one line) -> new.js (mongol, french, suit = Ho/Truman/aide/doorman, props, gate/paris/office) -> film.js (2,3) + film_b.js (4) -> mix.py -> r.js film -> p.txt + final.wav. join.txt/join.wav = opening + these. base.js/tail.js = shared helpers taken from open/film.js.
+ElevenLabs text: script/elevenlabs_opening_to_scene4.txt. Speech text must never cover a face, hat or the sign: put it in empty wall/sky. The 1945 photo (photo()) returns later in the film.
+Next: scenes 5-15.
+
+## Full film pipeline (scenes 5-15, folder rest/)
+- vo.py -> voice.wav + tl.json (lines and markers); s5.js ... s15.js = one file per scene; man.js = cast table WHO + scene engine scn(); art3.js = places and props.
+- bash mkf.sh (builds f.html) ; bash sh.sh name cols t1 t2 ... (still sheet) ; node r.js film (p0-3.mp4) ; mkmix.py -> mix.py (final.wav with voices, fx.wav effects only).
+- Join: open/ + part2/ + rest/ -> rest/out/.
+- "TRUE STORY" yellow stamp = documented fact; everything the characters say is comedy fiction. No jokes, text gags or effects on: evacuation crowd, scene 11, My Lai, Kent State, the death counts.
+- Speech text goes above the heads when two people stand close. Never over a face.
+
+## Added in revision 2 (keep for every later film)
+- `life.js`: every person blinks, looks around, breathes, and has live arms (`gest`): talking hands, pointing, shrugging, crossed arms, hand on chin, nervous hands. Extra faces: huh, gog, grit.
+- `scn`: the speaker leans in, listeners lean away from shouting, nod, raise an eyebrow at questions; punchlines get the closest camera.
+- `buf.js`: background company (buffalo, hen with big eyes, a child looking round the hut, the portrait that copies its owner's face).
+- `sfx/`: real CC0 recordings (`sfx.py`), near/middle/far explosions, muffled underground knocks, room sound everywhere, `hush()` = silence before a punchline.
+- Checks before delivery: `sfx/clip.js` (cut-off words), `edge.js` (unpainted edges), `sfx/jump.py` (single-frame glitches), loudness, speech check.
+- Serious scenes: no cartoon sounds, no hand jokes; fade to dark before returning to comedy.
+
+## Added in revision 3
+- `sfx/mouth.py` -> mo.js: mouth shapes from the loudness of every recorded line (run after vo.py; new voices = run again). `mlev()` in life.js decides who is speaking.
+- `mb.js`: MISSION board (tent0, board0 with b1/b2 ticks, mess, old). Opening, then 1973 (`tick2`).
+- `rest/rev3.js`: siege, desk joke, paper map cut, calendar, Tonkin small print, bridge cyclist + May 1972, Tet two results, fuel gauge, page transitions (TRN).
+- At most three extra visual jokes; none in the serious scenes.
+- `sfx.py` rev 3: bird band turned down, three kinds of countryside in rotation, fewer ticks and chirps. `sfx/bird.py` measures it.
+- Cards need 1.5 s, a punchline needs about 1 s of reaction, a number needs a full stop.
+
+## Added in version 4 (after studying the long reference film)
+- What was measured: the reference changes picture about 16 times a minute, holds a completely still frame 29 % of the time, then moves very fast. We take the rhythm, never its jokes, characters or pictures.
+- `sfx/map4.js` = our map look: dark ink sea with shallow-water rings, painted land, mountain ranges, rivers, saturated countries with a cream border. `brd` border, `fac` country fill, `lbl` label with red arrow.
+- `cface(t,x,y,size,{h,f,l,m,t0,arm})` = a living country: h hat (vn cn mg fr us), f face, l where it looks, m mouth, arm it can poke with. Never on serious scenes. Vietnam = tired neighbour, China = big neighbour who keeps visiting. No face for Cambodia or Laos. **NOT USED ANY MORE (user, version 5): maps never have eyes, mouths or moving country shapes.**
+- `sfx/cam4.js` = hold, then snap: no drifting camera; a cut inside the same place becomes a .3 s blurred whip (never two within 1.4 s; `W4.no` = list of serious time ranges with plain cuts). `sfx/whips.js` lists them.
+- `sfx/book4.js` = the farmer's GUEST BOOK (`GB` entries, `book4(a,b,index)`), loading bar `bar4`, achievement slip `slip4`, `over4` puts something over a shot.
+- `life.js`: every face change has crouch, hop and landing; a speaker gives a small push when the line starts; the head bounces with the mouth.
+- sfx/p4.py, p5.py, p6.py were one-time edit scripts. Do not run again.
+
+## Version 5 rules (from the user's final revision list)
+- Maps: light sea, thin outlines, soft land, NO faces. Vietnam golden yellow, North red, South yellow, China dark muted crimson, US blue, Laos muted green, Cambodia muted brown, France muted blue. Solid arrow = advance, dots = supplies, round badge = guerrillas. Humour comes from real characters standing on or beside the map.
+- First appearance of a leader = name + job card (`who5`). Date card = `date5`. Helpers live in `sfx/v5.js` (copied to each part as v5a.js), scenes in each part's `v5.js`.
+- No achievement pop-ups. Clarity before speed. Serious scenes: no jokes, real silence.
+- New sentences are silent until the user records them: `(id, who, text, 0)` in vo.py. Never generate voices.

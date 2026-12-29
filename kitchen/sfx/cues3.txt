@@ -1,0 +1,64 @@
+0.5 o:w2< Investigations 0 c
+o:@rv+.4 o:n4< Exotic Battle -2 c
+o:nv1 o:c3> Digya 0 f o:nch o:c2
+o:n9 o:n11< Marty Gots a Plan 0 f o:q1
+o:n11 o:a1< Faceoff 0 c
+o:@atk+.3 p:m1< Fife and Drum 0 f
+p:m1 p:mh< Exotic Battle 0 c
+p:m3 p:vg3< Sneaky Snitch 0 c p:mg2
+p:fr0 p:pl1< Investigations 0 f p:fb0 p:fb2
+p:pl1 p:h1< The Chamber 0 f
+p:h1 p:jf< I Knew a Guy 0 c p:d1
+p:h4 p:h7< Covert Affair 0 f p:ho2
+p:h7 p:tr2>+.4 Investigations 0 f p:tr1
+p:fb4 p:fb5< Sneaky Snitch 0 c
+r:a1 r:a6< Accralate 0 f r:a4
+r:a6 r:a11< Marty Gots a Plan 0 c r:a8
+r:a12 r:a13< Constance 0 c
+r:b1 r:b2l< Invariance 0 f
+r:b2l r:b3< Lightless Dawn 0 f
+r:b3 r:b5< I Knew a Guy 0 f
+r:b5 r:b15< Investigations 0 f r:b6 r:b13
+r:b15 r:c1< Infados 0 f
+r:c1 r:c4< Covert Affair 0 f r:c2
+r:c4 r:c10< Fast Talkin 0 c r:c8
+r:c11 r:sv1< Lightless Dawn 0 f
+r:sv1 r:d1< Sneaky Snitch 0 f
+r:d1 r:d6< Americana 0 f r:d2
+r:d6 r:d7< Faceoff 0 c
+r:d8 r:d10< Investigations 0 c
+r:d11 r:@car1 Covert Affair 0 f r:d12
+r:@car1 r:@stare Faster Does It 1 c
+r:e1 r:@lei Exotic Battle 1 c
+r:e3 r:e4< Investigations 0 c
+r:e5 r:n2< Investigations 0 f r:e10
+r:n2 r:e11< Digya 0 f
+r:e11 r:e18< Kool Kats 0 c r:e13
+r:e19 r:e23< Expeditionary 0 c r:e21
+r:tn1 r:g1< Invariance 0 f
+r:g1 r:g3< Accralate 0 f
+r:g3 r:g6< Investigations 0 c
+r:su1 r:g8< Infados 0 f
+r:g8 r:g16< Outfoxing the Fox 0 c
+r:g17 r:g19< Minima 0 c
+r:h1 r:h3< The Chamber -1 f
+r:i1 r:i4< Fife and Drum 0 c
+r:i5 r:i6< Faceoff 0 f
+r:i6 r:i8<-.8 Lightless Dawn 0 f
+r:i10 r:i19< Investigations 0 c r:i17
+r:j1 r:j2< Hard Boiled 0 c
+r:j3 r:j10< Covert Affair 0 c r:j5 r:j7
+r:j12 r:j13< Faceoff 0 f
+r:j13 r:j21< Dances and Dames 0 c r:j15 r:j19
+r:j23 r:j24< The Chamber 0 c
+r:k1 r:k2< Infados 0 f
+r:k2 r:k3< Constance 0 c
+r:k4 r:k5< Invariance 0 f
+r:k5 r:k7< Earth Prelude 0 f
+r:k7 r:k10< Covert Affair 0 c r:k8
+r:l1 r:l3< Lightless Dawn -1 f
+r:l6b r:l9< Digya 0 c r:l8
+r:@years r:@kn3 Night Cave 0 c
+r:t1 r:l14< Investigations 0 c r:t2
+r:t3 r:@cta-.1 Night Cave 0 f r:l16 r:l15
+r:@cta 1220.9 Who Likes to Party 0 f

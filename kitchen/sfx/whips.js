@@ -1,0 +1,3 @@
+// lists whip cuts; node ../sfx/whips.js (in a part folder)
+const{chromium}=require('playwright');(async()=>{const b=await chromium.launch(),p=await b.newPage();p.on('pageerror',e=>console.log('ERR',e.message));await p.goto('file://'+process.cwd()+'/f.html');
+const r=await p.evaluate(()=>{S4=[...S].sort((a,b)=>a[0]-b[0]);const o=[];for(const s of S4){let g;try{g=whip(s)}catch(e){o.push([s[0],String(e)]);continue}if(g)o.push([+s[0].toFixed(2),Math.round(g.big),probe(s,s[0]+.3).key])}return{n:S4.length,o}});console.log(process.cwd().split('/').pop(),r.n,r.o.length,JSON.stringify(r.o));await b.close()})()

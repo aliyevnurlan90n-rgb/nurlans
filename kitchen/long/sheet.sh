@@ -1,0 +1,2 @@
+# sheet.sh <dir> <cols> <out> [w]
+cd $1; n=$(ls *.jpg|wc -l); i=0; rm -f /tmp/claude-0/s/548149178568/scratchpad/_l/*; mkdir -p /tmp/claude-0/s/548149178568/scratchpad/_l; for f in *.jpg; do ln -s $PWD/$f /tmp/claude-0/s/548149178568/scratchpad/_l/$(printf %04d $i).jpg; i=$((i+1)); done; ffmpeg -v error -y -i /tmp/claude-0/s/548149178568/scratchpad/_l/%04d.jpg -vf "scale=${4:-480}:-1,tile=$2x$(( (n+$2-1)/$2 ))" -frames:v 1 $3

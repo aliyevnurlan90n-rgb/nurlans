@@ -1,0 +1,16 @@
+node_modules/
+__pycache__/
+*.pyc
+*.log
+.env*
+# rendered files: made again by the scripts
+*.mp4
+frames/
+st/
+kitchen/**/vo.wav
+kitchen/**/mix*.wav
+kitchen/**/voice.wav
+kitchen/**/fx.wav
+kitchen/**/final*.wav
+kitchen/shorts/s1/thumbs*/
+kitchen/shorts/s1/v?bak/

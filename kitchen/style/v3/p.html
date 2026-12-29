@@ -1,0 +1,7 @@
+<!doctype html><meta charset=utf8><link rel=stylesheet href=font.css><body style="margin:0"><canvas id=c></canvas><script src=kit.js></script><script src=chars.js></script><script src=scene.js></script><script>
+const cv=document.getElementById('c');const start=(w,h,z)=>{cv.width=w*z;cv.height=h*z;c=cv.getContext('2d');c.scale(z,z);SC=z;LX=1};
+const T=(t,x,y,s,col='#fff')=>{c.font=`900 ${s}px Montserrat`;c.textAlign='center';c.lineJoin='round';c.lineWidth=s*.22;c.strokeStyle=K;c.strokeText(t,x,y);c.fillStyle=col;c.fillText(t,x,y)};
+const FX=[['Eating',{m:'smirk',rice:1,ly:.6,b:[-.05,-6]}],['"Again?"',{lid:.55,lx:.9,m:'flat',b:[0,5]}],['Angry',{m:'sad',b:[.34,10],angry:1,lid:.3}],['Shocked',{wide:1,m:'open',b:[-.25,-16]}]],GX=[['Confident',{m:'smirk',lid:.35,b:[.02,2,-7]}],['Big smile',{m:'grin',b:[-.08,-6]}],['Angry',{m:'sad',b:[.3,8],angry:1,lid:.2}],['Uh oh',{wide:1,m:'open',b:[-.3,-16]}]];
+window.pic=n=>{if(n===0){start(1920,1080,2);scene();shadow(640,1000,1.42);farmer(640,1000-330*1.42,1.42,{ex:FX[1][1],tilt:.03});shadow(1200,1000,1.42);general(1200,1000-330*1.42,1.42,{flip:1,wave:1,ex:GX[0][1],tilt:-.03})}
+ if(n===1){start(1920,1180,1.5);c.fillStyle='#f3ead8';c.fillRect(0,0,1920,1180);for(const[r,A,D]of[[0,FX,farmer],[1,GX,general]])A.forEach(([t,ex],i)=>{const x=250+i*474,y=340+r*590;D(x-10,y,1.26,{head:1,ex});T(t,x+10,y+206,40)})}};
+</script>

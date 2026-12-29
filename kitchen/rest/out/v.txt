@@ -1,0 +1,12 @@
+file /home/user/nurlans/kitchen/open/p0.mp4
+file /home/user/nurlans/kitchen/open/p1.mp4
+file /home/user/nurlans/kitchen/open/p2.mp4
+file /home/user/nurlans/kitchen/open/p3.mp4
+file /home/user/nurlans/kitchen/part2/p0.mp4
+file /home/user/nurlans/kitchen/part2/p1.mp4
+file /home/user/nurlans/kitchen/part2/p2.mp4
+file /home/user/nurlans/kitchen/part2/p3.mp4
+file /home/user/nurlans/kitchen/rest/p0.mp4
+file /home/user/nurlans/kitchen/rest/p1.mp4
+file /home/user/nurlans/kitchen/rest/p2.mp4
+file /home/user/nurlans/kitchen/rest/p3.mp4

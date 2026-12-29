@@ -1,0 +1,5 @@
+const{chromium}=require('playwright'),fs=require('fs');(async()=>{const b=await chromium.launch(),p=await b.newPage();p.on('pageerror',e=>console.log('ERR',e.message));await p.goto('file:///home/user/nurlans/kitchen/rest/f.html');await p.evaluate(()=>document.fonts.load('700 50px Talk'));
+const d=await p.evaluate(()=>{c=main;c.setTransform(1,0,0,1,0,0);c.fillStyle='#c9b98c';c.fillRect(0,0,1920,1080);const F=['','smile','smug','flat','worry','sad','angry','shock','laugh','huh','gog','grit'];CALM=1;const lm=TL.L.find(l=>l.s==='US');const od=MO[lm.id];TT=lm.a+.02;
+for(let r=0;r<4;r++){MO[lm.id]=''+r+r+r;F.forEach((f,i)=>act(...[WHO.US[0],90+i*160,300+r*175],{k:.82,...WHO.US[1],f,ns:1}))}
+const g=(s,x,r)=>{const l=TL.L.find(l=>l.s===s);TT=l.a+.02;MO[l.id]=''+r+r+r;act(WHO[s][0],x,1060,{k:.82,...WHO[s][1],f:s==='G'?'smug':'',ns:1})};let x=90;for(const s of['G','FR','F','LJ','MR'])for(const r of[2,3]){g(s,x,r);x+=180}
+return cv.toDataURL('image/jpeg',.9)});fs.writeFileSync(process.argv[2],Buffer.from(d.split(',')[1],'base64'));await b.close()})()

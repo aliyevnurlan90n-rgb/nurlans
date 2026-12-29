@@ -1,0 +1,41 @@
+SOMEBODY'S AT THE DOOR - VERSION 6 - what changed and where to see it
+Length about 20:21, 1080p. Times are minutes:seconds in the new film.
+
+1. NEW FIRST 35 SECONDS (no map, no title)
+ 0:00  The farmer eats. The Marine is at the door. "Hi! We're here to protect the airport."
+ 0:04  "How long are you staying?" "Not long." A long suspicious look.
+ 0:07  FOUR YEARS LATER. 0:09 One soldier, then the camera pulls back: APRIL 1969, 543,000 AMERICAN TROOPS IN VIETNAM.
+ 0:16  "Must be a pretty important airport."
+ 0:19  The general and his checklist under a pile of orders. GO HOME is not ticked. "There have been some complications."
+ 0:23  April 1975, the evacuation, short. "So... how did we get here?" "How long have you got?"
+ 0:32  Fast rewind, 2,000 YEARS EARLIER.
+
+2. VIETNAM AND CHINA
+ 0:35  New opening map. The camera moves north, waits, and shows CHINA.
+ 0:44  111 BC, the army marches.
+ 0:48  The same door again: same camera, same places, same timing and same friendly face as the Marine.
+ 0:56  1,000 YEARS LATER. NEW BEARD, completely redrawn. The commander is old too: "Any day now." The farmer looks at us.
+
+3. THE JOKE COMES BACK
+ 1:58  Mongols: "Hello! We're just here to--" and the door shuts.
+ 2:41  France: "We're here to stay." "Well... at least you're honest."
+ 9:53  1965: the Marine again. "Not long." The farmer remembers the Chinese commander.
+10:01  One airport on the map of Vietnam, with the 23,000 Americans who were already there. Then the numbers grow year by year.
+
+4. CHINA, 1979
+19:17  The reasons come first. Then a knock, "Hello again.", the chopsticks go down. "Don't worry. We won't be--" "Don't."
+
+5. TOURISTS
+19:39  "Not long. Just a week." Four fast memories, a terrified face.
+20:02  ONE WEEK LATER. "Bye! Thanks for having us!" 20:07 "They actually left."
+20:15  "It's cold."
+
+6. KEPT
+ The maps, Viet Cong introduction, elections, river battle, guest book, carrier rescue and all serious moments are the same.
+ No door joke in the scenes about civilians, My Lai, Kent State, the dead or the refugees.
+
+VOICES
+ New sentences have temporary voices. The text for ElevenLabs is in elevenlabs_whole_film_v6.txt (Part A = only new sentences).
+
+CHANNEL NAME
+20:19  The subscribe button at the end now shows the new HistoryLite logo.

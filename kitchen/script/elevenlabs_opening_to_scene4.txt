@@ -1,0 +1,220 @@
+OLD FILE - use elevenlabs_whole_film.txt instead
+BAD IDEA MUSEUM - "SOMEBODY'S AT THE DOOR"
+ElevenLabs text for the opening + scenes 2, 3 and 4
+
+HOW TO USE
+1. Choose the model Eleven v3 (it understands the words in [brackets] - they are emotions, it does not read them out).
+2. Make ONE mp3 for each person below. Paste only the lines, not the title.
+3. Name the files like the title: narrator_opening, general, farmer, and so on. Send them all to me.
+4. Fast and dry is funnier than loud. If a line sounds slow, make it again.
+5. If you see a speed setting: 1.1 for the narrator, 1.0 for everybody else.
+
+============================================================
+narrator_opening
+Voice: Max (the same narrator as before). Calm, quick, a little sarcastic.
+------------------------------------------------------------
+In 1965, America sent three and a half thousand Marines to Vietnam, to guard one airport.
+
+Four years later, there were more than half a million American troops.
+
+[serious] And ten years after that quick job, the most powerful country on Earth was leaving by helicopter.
+
+[curious] So, how did that happen?
+
+[dry] You see, America wasn't the first country to think this would be a quick visit.
+
+[deadpan] That's not a joke. China ruled Vietnam, on and off, for about a thousand years.
+
+Until 938, when a man named Ngo Quyen had an idea.
+
+He hid giant spikes in a river, let the Chinese fleet sail in at high tide,
+
+[slow] and then, the tide went out.
+
+[happily] Vietnam was free!
+
+The farmer could finally eat his lunch.
+
+============================================================
+narrator_part2
+Voice: Max (the same narrator as before). Calm, quick, a little sarcastic.
+------------------------------------------------------------
+[impressed] The Mongols. The largest land empire in history.
+
+They'd invaded Russia in the winter, on purpose, and won.
+
+[dramatic] They rode into the capital, ready for the fight of their lives, and found nobody.
+
+Hungry, hot, and covered in mosquitoes, the Mongols went home.
+
+[tired] Then they came back, and went home. Then they came back a third time, with a big fleet, up a very familiar river.
+
+China tried again.
+
+[sighs] And again.
+
+[suspicious] And then, in 1858, somebody new.
+
+France took the land, the rubber, and yes, really, the salt.
+
+In return, Vietnam got bread.
+
+[proud] Which Vietnam immediately fixed.
+
+In 1911, a young man left Vietnam in the kitchen of a French ship, and ended up in Paris.
+
+And when the First World War finished, all the world leaders came to town to talk about freedom.
+
+[quietly] You may know him as Ho Chi Minh. And yes, this was probably a bad day to ignore him.
+
+In World War Two, Japan moved in. So Ho went into the jungle to fight them, and somebody jumped out of the sky to help him.
+
+[slow] Hold on to this picture.
+
+Japan lost, Ho declared independence, and he opened his big speech with this.
+
+[dry] He wrote to President Truman, asking for help. Then he wrote again. And again.
+
+============================================================
+general
+Voice: Callum. Overconfident American general.
+------------------------------------------------------------
+[confident] Quick job. In and out.
+
+[nervous] Slight change of plans.
+
+============================================================
+farmer
+Voice: An older, tired, patient man. Never shouts. This voice is used in the whole film, so choose it carefully.
+------------------------------------------------------------
+[tired] How long have you got?
+
+Oh.
+
+[flat] How long are you staying?
+
+[very tired, old] Any day now.
+
+[flat] We've had a university since ten seventy-six.
+
+[flat] That's older than yours.
+
+[hopeful] Is it free?
+
+[annoyed] Oh, come ON!
+
+[suspicious] What things?
+
+============================================================
+chinese_general
+Voice: A polite, cheerful, deep voice. Normal English.
+------------------------------------------------------------
+[cheerful] Hello.
+
+[cheerful] We own this now.
+
+[smiling] Not long.
+
+[confused] Where did the river go?
+
+============================================================
+ngo_quyen
+Voice: A calm, clever man.
+------------------------------------------------------------
+[proud] Sticks.
+
+[very proud] Big sticks.
+
+============================================================
+officer
+Voice: A young, doubtful man.
+------------------------------------------------------------
+[doubtful] That's the whole idea?
+
+============================================================
+mongol_general
+Voice: A big, deep, confident voice.
+------------------------------------------------------------
+[bored, confident] This one will take an afternoon.
+
+[shocked] ALL the food?
+
+============================================================
+mongol_soldier
+Voice: A young, nervous voice.
+------------------------------------------------------------
+[reading slowly] It says... "Gone out. Took the food."
+
+============================================================
+mongol_admiral
+Voice: A worried man who slowly understands.
+------------------------------------------------------------
+[thinking] Wait. Hasn't somebody done this trick before?
+
+[worried] In this river?
+
+[scared] With these sticks?
+
+============================================================
+vietnamese_general
+Voice: Very calm. Friendly.
+------------------------------------------------------------
+[calm] Yes.
+
+[calm] Yes.
+
+[proud] No, no. New sticks.
+
+============================================================
+french_officer
+Voice: A cheerful man with a light French accent.
+------------------------------------------------------------
+[cheerful, French accent] Bonjour! We are here to civilise you.
+
+[embarrassed, French accent] We have cheese.
+
+[polite, French accent] No. And from today, neither is your salt.
+
+[cheerful, French accent] Bonjour! We forgot some things.
+
+[smiling, French accent] The country.
+
+============================================================
+ho_chi_minh
+Voice: A soft, polite, clever voice. Normal English, no funny accent.
+------------------------------------------------------------
+[hopeful] Hello! I heard you're giving out freedom.
+
+[serious] All men are created equal...
+
+[calm] You did.
+
+============================================================
+doorman
+Voice: A cold, posh man.
+------------------------------------------------------------
+[cold] That's for the other countries.
+
+============================================================
+american_soldier
+Voice: Young, very happy, loud.
+------------------------------------------------------------
+[excited] Hi! America! We're gonna be best friends!
+
+[impressed] Hey, that's a good line. Who wrote that?
+
+============================================================
+aide
+Voice: A polite young office worker.
+------------------------------------------------------------
+Sir, it's Ho Chi Minh.
+
+[whispering] The one who keeps quoting us.
+
+============================================================
+truman
+Voice: An older, busy American man. Just an ordinary voice, not a copy of the real president.
+------------------------------------------------------------
+[busy] Who?
+
+[not interested] Oh. Put it with the others.

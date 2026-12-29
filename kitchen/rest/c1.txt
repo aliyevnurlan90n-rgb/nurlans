@@ -1,0 +1,7 @@
+CLIP 1. GUARD ONE AIRPORT | over 132 px | size 57 | t 337.5 - 339.5 n 9
+CLIP 2. GUARD THE HILLS AROUND IT | over 253 px | size 57 | t 339 - 339.5 n 2
+small DA NANG | over 0 px | size 0 | t 315 - 315 n 5
+small Mr. | over 0 px | size 3 | t 320.5 - 320.5 n 2
+small do | over 0 px | size 16 | t 325 - 325 n 1
+small war? | over 0 px | size 5 | t 306.5 - 306.5 n 1
+frames 70 errors []

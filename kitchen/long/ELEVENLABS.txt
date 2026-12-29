@@ -1,0 +1,388 @@
+ELEVENLABS TEXT
+
+Copy one block = make one recording. Use the same voices as last time: Max, Callum, Joe.
+Model: Eleven v3. Words in [brackets] are emotions, v3 does not read them out loud (older models may).
+Keep the lines in the same order and leave a clear pause between them.
+
+Total: about 11649 characters.
+
+==================================================
+FILE 01-narrator (hook)   VOICE: Max   (471 characters)
+==================================================
+
+[tense] April, 1975. A tiny plane is over the ocean, and it's almost out of fuel.
+
+It was built for two people. So, naturally, there are seven inside.
+
+[dry] He had never done that before. Also, the runway was full of helicopters.
+
+We'll come back to them. First, how does a family end up here? For that, I need to explain the entire Vietnam War. In ten minutes.
+
+[playful] Every story sounds made up. But only one of them is. And that's the one that took America to war.
+
+
+==================================================
+FILE 02-narrator (the borrowed speech)   VOICE: Max   (815 characters)
+==================================================
+
+This is Vietnam. And everybody wants it.
+
+China ruled it for about a thousand years.
+
+Then the French turned up.
+
+Then, World War Two. Japan.
+
+Nobody did. But in 1945, Japan lost the war. And for a moment, nobody was standing on Vietnam.
+
+So in Hanoi, a man called Ho Chi Minh steps up to a microphone. He's a communist, he wants independence, and he opens with... "All men are created equal."
+
+It was. He'd even asked an American officer to help check the wording. So he copied America's homework, and then asked America to mark it.
+
+He also wrote to America's president, asking for help. Again. And again. And again.
+
+There's no record of a reply. The founding father of Vietnam... was left on read.
+
+Because France wanted Vietnam back. And America was terrified of communism. So guess who helped pay for the war?
+
+
+==================================================
+FILE 03-narrator (the bicycles)   VOICE: Max   (428 characters)
+==================================================
+
+By 1954, the French have built a giant base. At the bottom of a valley. Surrounded by mountains.
+
+[dry] They had seen the hills. Thousands of people dragged the big guns up there. By hand.
+
+And their food? Much of it came by bicycle. One bike could carry more than two hundred kilos of rice.
+
+After about eight weeks, the French base fell. And the peace deal cut Vietnam in two. A communist North, and a South backed by America.
+
+
+==================================================
+FILE 04-narrator (the very popular election)   VOICE: Max   (623 characters)
+==================================================
+
+There was supposed to be one big vote, to join the country back together. The South's leader, Diem, said no. He preferred his own kind of vote.
+
+He got ninety-eight percent. In Saigon, he got over six hundred thousand votes. Saigon had four hundred and fifty thousand voters.
+
+So why was America backing this? One word. Dominoes. The idea was, if one country turns communist, the next one falls. Then the next. Then the next.
+
+So America sent advisers. Just advisers. First a few hundred. Then sixteen thousand.
+
+So now the Soviet Union and China were sending weapons to the North. America was sending weapons to the South.
+
+
+==================================================
+FILE 05-narrator (the battle that wasn't there)   VOICE: Max   (532 characters)
+==================================================
+
+Then, August 1964. A dark night, a stormy sea, and two American warships think they're under attack.
+
+The North's entire fleet couldn't fire twenty-six. The ships shot into the dark for hours anyway. There had been a real attack two days before. But this time?
+
+Decades later, a historian inside America's own spy agency checked the evidence. Nobody was there. The title of his report actually includes the words "flying fish".
+
+[serious] So that's your fake one. But within days, Congress gave the president the power to go to war.
+
+
+==================================================
+FILE 06-narrator (the scariest beach)   VOICE: Max   (320 characters)
+==================================================
+
+March, 1965. America's first big combat force storms a beach. Full gear. Ready for anything.
+
+They were met by girls, with flowers. And a welcome sign.
+
+[serious] That was the easy part. Four years later, more than half a million Americans were in Vietnam.
+
+But the map had a problem. In most wars, there's a front line.
+
+
+==================================================
+FILE 07-narrator (the underground city)   VOICE: Max   (508 characters)
+==================================================
+
+So how do you fight an army with jets, tanks and helicopters? In Cu Chi, the answer was... you go downstairs.
+
+Tunnels. Around two hundred and fifty kilometres of them. With bedrooms, hospitals, and kitchens that hid their own smoke.
+
+Then America built a huge base in Cu Chi. Parts of it were right on top of them.
+
+[serious] It sounds like a cartoon. It wasn't. It was dark, and hot, and hard to breathe, and bombs fell above. And some soldiers had to crawl in after them. Alone, with a torch and a pistol.
+
+
+==================================================
+FILE 08-narrator (meanwhile, over the ocean)   VOICE: Max   (40 characters)
+==================================================
+
+[playful] Quick check on our tiny plane.
+
+
+==================================================
+FILE 09-narrator (the war of weird ideas)   VOICE: Max   (888 characters)
+==================================================
+
+Back to the war. The North was sending supplies down a secret network of jungle roads. The Ho Chi Minh Trail. America really wanted it closed.
+
+Small detail. Most of it wasn't even in Vietnam. It went through Laos, and Cambodia. Who were, officially, neutral.
+
+This is real. For five years, planes secretly dropped chemicals into the clouds, to flood the trail. The squadron's slogan was, "Make mud, not war."
+
+It rained. The trail stayed open.
+
+Idea two. A machine that smells people. It flew over the jungle, sniffing for sweat and pee.
+
+So, the story goes, the other side hung buckets of pee in the trees. And walked away.
+
+Idea three. The North's jets avoided America's best fighters, and hunted the slow bombers instead. So the fighters dressed up as bombers. Same route. Same speed. Same radio names.
+
+The North's jets came up to hunt. And lost seven planes in about twelve minutes.
+
+
+==================================================
+FILE 10-narrator (the new year that changed everything)   VOICE: Max   (733 characters)
+==================================================
+
+By the end of 1967, Americans were being told the war was going well.
+
+[serious] Then came Tet, the lunar new year. Many soldiers had gone home for the holiday. And about eighty thousand communist troops attacked more than a hundred cities and towns.
+
+As a battle, it failed. They lost huge numbers of people, and almost everything they captured. But at home, Americans watched fighting on the grounds of their own embassy. On the evening news.
+
+[quietly] And ordinary people paid the most. That year, communist forces killed large numbers of civilians in the city of Hue. And American soldiers killed hundreds of villagers in My Lai. There's no joke here.
+
+After 1968, the question changed. Not, how do we win. But, how do we leave?
+
+
+==================================================
+FILE 11-narrator (the worst lottery ever)   VOICE: Max   (191 characters)
+==================================================
+
+In 1969, America held a lottery, live on TV, to choose which young men would be called up to fight. They pulled birthdays out of a big glass jar.
+
+The first date was September the fourteenth.
+
+
+==================================================
+FILE 12-narrator (the table problem)   VOICE: Max   (636 characters)
+==================================================
+
+Meanwhile, in Paris, everyone finally sat down to talk about peace. Except they couldn't sit down. Because they couldn't agree on the shape of the table.
+
+That was a real suggestion. And then they really argued about whether you could cut the doughnut in half.
+
+It took about ten weeks. And the great breakthrough was... a round table. [serious] It mattered, because where you sat showed who counted. But while they argued about furniture, people were still dying.
+
+A deal came in 1973, and the American troops went home. The two men who made it won the Nobel Peace Prize. One of them said, no thank you. Because there wasn't any peace.
+
+
+==================================================
+FILE 13-narrator (the last day)   VOICE: Max   (591 characters)
+==================================================
+
+He was right. The deal said, everybody stop, and stay where you are.
+
+[tense] In April 1975, the North reached Saigon. For some, that day was victory, after a very long war. For others, it was the loss of their country.
+
+Americans in the city had a secret signal to leave. The radio would say, it's a hundred and five degrees, and rising. And then it would play... "White Christmas".
+
+About seven thousand people were flown out by helicopter, in about a day. So many landed on the ships, that crews pushed empty helicopters into the sea to make space.
+
+And that's when a tiny plane appeared.
+
+
+==================================================
+FILE 14-narrator (the landing)   VOICE: Max   (610 characters)
+==================================================
+
+Major Buang-Ly had escaped with his wife and five children. He circled the carrier Midway, and dropped a note onto the deck. Can you move the helicopters? I can fly for one more hour. Please rescue me.
+
+They could have told him to land in the water. But with five children inside, the captain knew how that would end. So he gave an order. Clear the deck.
+
+Splash. Splash. Splash. Millions of dollars, into the sea.
+
+The ship turned into the wind. And a man who had never landed on a carrier came in. With no hook. And no second chance.
+
+[slowly] The wheels touched. They bounced. They rolled. And they stopped.
+
+
+==================================================
+FILE 15-narrator (after)   VOICE: Max   (671 characters)
+==================================================
+
+[quietly] All seven lived. Millions of others did not. More than fifty-eight thousand Americans died. For the Vietnamese, soldiers and civilians, estimates run from about one million to three million. Laos and Cambodia were torn apart too.
+
+Twenty years later, the two enemies became official friends. Today, tourists crawl through those same tunnels. Some parts had to be made wider.
+
+[warm] And that little plane? It's in a museum in Florida. Built for two people. It carried seven. Because one captain decided that five children were worth more than his helicopters.
+
+If you learned something, subscribe. And tell me in the comments, which story sounded the most fake?
+
+
+==================================================
+FILE 16-men   VOICE: Callum   (3253 characters)
+==================================================
+
+[fake calm] That's an aircraft carrier. We're going to land on it.
+
+[quietly panicking] ...Nobody touch anything.
+
+[proud, Chinese official] Mine.
+
+[cheerful, French officer] Mine! You're welcome!
+
+[flat, Vietnamese man] We didn't say thank you.
+
+[stern, Japanese officer] Mine.
+
+[polite, Vietnamese man] Does anybody want to ask me?
+
+[confused, American officer] Hey. That's ours.
+
+[big sigh, American officer] ...Put it on my card.
+
+[worried, young French soldier] Sir? What if they put big guns on the mountains?
+
+[smug, French officer] Impossible. Have you seen those hills?
+
+[nervous] Sir, there's a gun on that hill.
+
+[bored] That's a tree.
+
+[very quiet] Sir... the tree is pointing at us.
+
+[straining] No.
+
+[careful, American adviser] Sir, be realistic. Sixty percent would look great.
+
+[smiling, Diem] Ninety-eight.
+
+[innocent, Diem] They were very excited.
+
+[helpful, young soldier] Sir? What if we just... don't stand them so close together?
+
+[long stare, general] ...Get out.
+
+[suspicious, Diem] That is a lot of advice.
+
+[cheerful, American adviser] You looked like you had a lot of questions.
+
+[tired, Vietnamese man] Could anybody send... furniture?
+
+[shouting, sonar operator] Torpedo! Another torpedo! They're everywhere!
+
+[serious, captain] How many?
+
+[counting] ...Twenty-six.
+
+[slowly, captain] Has anybody... actually seen a boat?
+
+[small voice, sonar operator] ...I saw a fish.
+
+[shouting, sergeant] Go, go, go!
+
+[panicking, young soldier] Sir! They've got me surrounded! What do I do?
+
+[whispering, sergeant] Say thank you, private.
+
+[shouting like a soldier] Thank you, ma'am!
+
+[serious, general] So where is the front line?
+
+[looking around, young soldier] ...Yes.
+
+[flat, cook] You know what's for breakfast.
+
+[whispering, soldier] Sir? The floor is snoring.
+
+[tired, sergeant] Floors don't snore, private.
+
+[tense, pilot] Can you hold it?
+
+[staring ahead] ...Depends on the boat.
+
+[polite, man from Laos] Excuse me. Could you go around?
+
+[flat, truck driver] This is around.
+
+[tired, general] Ideas. Anybody. There are no bad ideas.
+
+[raising hand, young soldier] We could make it rain?
+
+[impressed, general] Write that down.
+
+[proud, general] We attacked them... with weather.
+
+[covered in mud, general] Next!
+
+[whispering, deadly serious] Sir. There are... thousands of them.
+
+[whispering, general] What are they doing?
+
+[confused] Just... hanging around, sir.
+
+[cheerful, fake voice, fighter pilot] Just us slow, heavy bombers. Nothing to see here.
+
+[shocked, general] Wait. One of them worked?
+
+[confident, TV voice] The end is coming into view.
+
+[nervous, young man] What do you win?
+
+[flat, second young man] You don't want to win.
+
+[eyes shut] Please not September. Please not September.
+
+[very serious] Square.
+
+[even more serious] Round.
+
+[thoughtful] ...Doughnut.
+
+[annoyed] Who invited the baker?
+
+[whispering, northern soldier] We're not moving.
+
+[suspicious, southern soldier] You're closer.
+
+[sweating, confused, radio man] It's April.
+
+[stunned, sailor] Sir... those are very expensive helicopters.
+
+[calm, captain] Then push hard.
+
+[doing the maths, sailor] Sir, do you want to know what that cost?
+
+[not looking, captain] I really don't.
+
+[exhausted, pilot] No.
+
+[strained, tourist] I'm fine. Go on without me.
+
+
+==================================================
+FILE 17-child   VOICE: Joe   (339 characters)
+==================================================
+
+[nervous] Dad? Is that a boat... with a road on it?
+
+Have you ever done that before?
+
+[impressed] Can it still turn?
+
+[hopeful] What's for breakfast?
+
+[whispering] Grandpa. Shhh.
+
+[whispering] Dad? I need to pee.
+
+For how long?
+
+[small voice] Dad? Can we do that again?
+
+[quietly] ...I still need to pee.
+
+[whispering] It was the doughnut.
+

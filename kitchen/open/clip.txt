@@ -1,0 +1,5 @@
+CLIP SAIGON, APRIL 1975 | over 179 px | size 51 | t 23.1 - 23.1 n 1
+CLIP VIETNAM | over 29 px | size 97 | t 40.6 - 40.6 n 1
+frames 95 errors [
+  '32.899999999999984 page.evaluate: Target page, context or browser has been closed'
+]

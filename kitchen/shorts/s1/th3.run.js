@@ -1,0 +1,2 @@
+const{chromium}=require('playwright'),fs=require('fs');(async()=>{const b=await chromium.launch(),p=await b.newPage();p.on('pageerror',e=>console.log('ERR',e.message));await p.goto('file://'+__dirname+'/f_th.html');await p.evaluate(()=>Promise.all([document.fonts.load('700 50px Talk'),TIMG.decode()]));
+for(const[n,k]of[[4,'A_Three_Guys'],[5,'B_Army_With_Sticks'],[6,'C_Ship_On_Sticks'],[7,'D_Commander_Giant_Stick']])fs.writeFileSync(`${__dirname}/thumbs3/${k}.jpg`,Buffer.from((await p.evaluate(n=>thumb(n),n)).split(',')[1],'base64'));await b.close()})()

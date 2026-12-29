@@ -1,0 +1,2 @@
+// how long one frame takes at given times (after the first one): node ms.js t t t
+const{chromium}=require('playwright');(async()=>{const b=await chromium.launch(),p=await b.newPage();await p.goto('file://'+process.cwd()+'/f.html');for(const t of process.argv.slice(2).map(Number)){const r=await p.evaluate(t=>{const o=[];for(let i=0;i<4;i++){const a=performance.now();frame(t+i/30);cv.getContext('2d').getImageData(0,0,1,1);o.push(Math.round(performance.now()-a))}return o},t);console.log(t,r.join(' '))}await b.close()})()

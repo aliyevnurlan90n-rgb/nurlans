@@ -1,0 +1,4 @@
+Sound sources used in the film (bank/): all CC0 1.0 / public domain sound recordings, no credit required.
+g_*  npm package "game-sound-effects" (sounds CC0 from Kenney, OpenGameArt and Freesound; package code MIT)
+f_*  npm package "@fastmotion/sfx" (see LICENSE_fastmotion-sfx.txt)
+m_*  npm package "media-cut-workbench-sounds-sfx" (CC0-1.0)

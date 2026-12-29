@@ -1,0 +1,6 @@
+const {chromium}=require('playwright'),fs=require('fs');(async()=>{const S=process.argv[2],b=await chromium.launch();const f=w=>fs.readFileSync(`node_modules/@fontsource/montserrat/files/montserrat-latin-${w}-normal.woff2`).toString('base64');
+for(const n of process.argv.slice(3)){const p=await b.newPage({viewport:{width:1080,height:1920}});
+await p.setContent(`<style>@font-face{font-family:M;font-weight:900;src:url(data:font/woff2;base64,${f(900)})}body{margin:0;width:1080px;height:1920px;background:url(data:image/jpeg;base64,${fs.readFileSync(`${S}/t/f00${n}.jpg`).toString('base64')});background-size:cover;font:900 190px/1 M;text-align:center;color:#fff}
+.g{position:absolute;inset:0;background:linear-gradient(transparent 62%,rgba(6,8,20,.72) 80%)}
+div.t{position:absolute;left:0;right:0;-webkit-text-stroke:34px #0a0a0c;paint-order:stroke fill;filter:drop-shadow(0 10px 0 rgba(0,0,0,.55));transform:rotate(-3deg);letter-spacing:-3px}</style><div class=g></div><div class=t style="top:1335px">LAND =</div><div class=t style="top:1520px;color:#ff4a30;font-size:215px">PRISON</div>`);
+await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:`${S}/th${n}.png`})}await b.close()})()

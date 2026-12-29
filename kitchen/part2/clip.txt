@@ -1,0 +1,7 @@
+CLIP "No food. MORE STICKS." | over 232 px | size 75 | t 39.5 - 40.5 n 3
+CLIP "Where did the river go?" | over 215 px | size 75 | t 38.5 - 40.5 n 13
+CLIP 938 | over 2 px | size 70 | t 39 - 40.5 n 8
+CLIP The Chinese Navy | over 128 px | size 84 | t 38.5 - 40.5 n 13
+CLIP The Mongols (3 visits) | over 201 px | size 84 | t 38.5 - 40.5 n 13
+small VISIT No. 2 | over 0 px | size 0 | t 25 - 25 n 5
+frames 104 errors []

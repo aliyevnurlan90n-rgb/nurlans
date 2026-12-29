@@ -1,0 +1,11 @@
+  same@103.5 civ30x3 civ28x3 civ27x3 civ31x3
+  same@312.3 china12x3 china13x3 china14x3
+  441.7 farmer 681 53 39 0.2916000008583069
+  same@769.0 civ19x3
+  same@873.0 china43x3 china44x3 china45x3
+  same@873.5 china43x3 china44x3 china45x3
+  same@874.6 china43x3 china44x3 china45x3
+  same@875.9 china43x3 china44x3 china45x3
+  same@877.2 china43x3 china44x3 china45x3
+  same@878.0 china43x3 china44x3 china45x3
+  same@901.0 china43x3 china44x3 china45x3

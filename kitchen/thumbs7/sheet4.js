@@ -1,0 +1,6 @@
+const{chromium}=require('playwright'),fs=require('fs');(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1920,height:1080}});const D=__dirname+'/final4/',src={};
+const N=['Simply_Explained','No_Text'].flatMap(t=>['A_Jungle','B_Map','C_Farmer'].map(k=>k+'_'+t));for(const n of N)src[n]='data:image/jpeg;base64,'+fs.readFileSync(D+n+'.jpg','base64');
+const g=(w,bd)=>`<div style="display:grid;grid-template-columns:repeat(3,${w}px);gap:${w>1000?40:16}px">${N.map(n=>`<div style="position:relative;height:${w*9/16}px"><img src="${src[n]}" style="width:${w}px;height:${w*9/16}px;border-radius:${bd?8:0}px">${bd?'<b style="position:absolute;right:5px;bottom:5px;background:rgba(0,0,0,.82);color:#fff;font:600 12px Arial;padding:2px 4px;border-radius:4px">20:21</b>':''}</div>`).join('')}</div>`;
+const go=async(o,h,q)=>{await p.setContent(`<body style="margin:0;background:#141414;color:#ddd;font:600 34px Inter"><div id=x style="display:inline-block;padding:40px">${h}</div>`);await p.waitForTimeout(500);await(await p.$('#x')).screenshot({path:o,...q})};
+await go(D+'Comparison_all_6.jpg',`${g(1920)}<div style="display:flex;gap:120px;margin-top:60px"><div><p>320 × 180</p>${g(320,1)}</div><div><p>160 × 90</p>${g(160,1)}</div></div>`,{type:'jpeg',quality:88});
+await go('m.png',`${g(320,1)}<br>${g(160,1)}`,{});await b.close()})()

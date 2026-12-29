@@ -1,0 +1,2 @@
+S="kit chars scene geo more geo2 new base lib2 pics man mb rev3 art3 s5 s6 s7 s8 s9 s10 s11 s12 s13 s14 s15 tail life buf map4 cam4 book4 jokes4 v5a v5 hook7 rest7 people6 vsync"
+{ echo '<!doctype html><meta charset=utf8><style>@font-face{font-family:Talk;font-weight:700;src:url(talk.woff2)}</style><canvas id=c></canvas><script src=tl.js></script><script src=mo.js></script>'; for s in $S;do [ -f $s.js ] && echo "<script src=$s.js></script>";done; } > f.html

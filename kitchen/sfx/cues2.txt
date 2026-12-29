@@ -1,0 +1,101 @@
+0.6 o:w2< Investigations 0 c
+o:nv1 o:nch< Expeditionary 0 c
+o:nv2 o:c2< Investigations 0 c
+o:n9+1.2 o:nq1< Digya 0 f
+o:nq1 o:q1< Marty Gots a Plan 0 c
+o:o1 o:q2< Marty Gots a Plan 0 c
+o:n11 o:a1< Faceoff 0 c
+o:n13 o:n14>+.4 Night Cave 0 f
+p:m1 p:mh< Exotic Battle 0 c
+p:m3 p:mg2< Sneaky Snitch 0 c
+p:m4 p:ma1< Invariance 0 f
+p:ma1 p:vg3< Investigations 0 c
+p:fr0 p:fb0< Infados 0 c
+p:fb1 p:fb2< Investigations 0 c
+p:ff3 p:fb3> Investigations 0 f
+p:fr3 p:fr5>+.2 Marty Gots a Plan 0 f
+p:pl1 p:pl2> The Chamber -1 f
+p:h1 p:y1< I Knew a Guy 0 f
+p:y1 p:d1< Investigations 0 c
+p:h3 p:jf< I Knew a Guy 0 c
+p:h4 p:am1< Covert Affair 0 f
+p:am1 p:h5> Marty Gots a Plan 0 f
+p:h5b p:ho1< Expeditionary 0 f
+p:ho1 p:ho2< Investigations 0 c
+p:h7 p:tr1< Investigations 0 c
+p:ai2 p:tr2> Investigations 0 f
+p:fb4 p:fb5< Investigations 0 c
+r:a1 r:a3< Accralate 0 f
+r:a3 r:a4< Marty Gots a Plan 0 c
+r:a5 r:a5> Marty Gots a Plan 0 f
+r:a6 r:a7< Faceoff 0 c
+r:a9 r:a11< Investigations 0 c
+r:a12 r:a12> Constance -2 f
+r:b1 r:b2< Invariance 0 f
+r:b2 r:b2l< Expeditionary 0 f
+r:b2l r:b2l> Lightless Dawn 0 f
+r:b3 r:b5< I Knew a Guy 0 f
+r:b5 r:b6< Investigations 0 c
+r:b7 r:b10> Investigations 0 f
+r:b11 r:b13< I Knew a Guy 0 c
+r:b15 r:c1< Infados 0 f
+r:c1 r:c2< Covert Affair 0 c
+r:c3 r:c4< Invariance 0 f
+r:c4 r:c8< Fast Talkin 0 c
+r:c9 r:c10< Fast Talkin 0 c
+r:c11 r:c12> Lightless Dawn 0 f
+r:sv1 r:sv1> Sneaky Snitch 0 c
+r:d1 r:d2< Hard Boiled 0 c
+r:d5 r:d6< Hard Boiled 0 f
+r:d6 r:d7< Faceoff 0 c
+r:d8 r:d10< Investigations 0 c
+r:d11+3 r:d12< Covert Affair 0 c
+r:d13 r:d13n> Infados 0 f
+r:@car1 r:@stare Faster Does It 1 c
+r:e1 r:@lei Exotic Battle 1 c
+r:e3 r:e4< Investigations 0 c
+r:e5 r:e6< Marty Gots a Plan 0 f
+r:e6 r:e10< Investigations 0 c
+r:n2 r:ck1>+.6 Digya 0 f
+r:e12 r:e13< I Knew a Guy 0 c
+r:e15 r:e17< Marty Gots a Plan 0 c
+r:e19 r:e19> Faceoff 0 f
+r:e20 r:e21< Expeditionary 0 c
+r:tn1 r:tn1> Invariance 0 f
+r:g1 r:ko1< Digya 0 f
+r:ko1 r:g2< Invariance 0 f
+r:g2 r:g3< Constance -1 f
+r:g3 r:g6< Investigations 0 c
+r:su1 r:g8< Accralate 0 f
+r:g8 r:g9< Outfoxing the Fox 0 f
+r:g9 r:g16< Investigations 0 c
+r:g17 r:g18< Infados 0 f
+r:g18 r:g19< Constance -1 c
+r:h1 r:h2> The Chamber -1 f
+r:i1 r:i4< Investigations -1 c
+r:i5 r:i6< Faceoff 0 f
+r:i6 r:i6b> Lightless Dawn 0 f
+r:i7 r:i7> The Chamber -1 f
+r:i10+2.6 r:@tab Covert Affair 0 c
+r:i11 r:i17< Marty Gots a Plan 0 c
+r:i18 r:i18> Marty Gots a Plan 0 f
+r:j3 r:j4< Digya 0 f
+r:j4 r:j5< Investigations 0 c
+r:j6 r:j7< Investigations 0 c
+r:j7n r:j9< Covert Affair 0 c
+r:j12 r:j12b> Faceoff -1 f
+r:j13 r:j14< Expeditionary 0 f
+r:j14 r:j17< Investigations 0 c
+r:j18 r:j19< I Knew a Guy 0 c
+r:j20 r:j21< Investigations 0 c
+r:j23 r:j24< The Chamber -1 f
+r:k1 r:k1c> Infados 0 f
+r:k2 r:k3< Constance 0 c
+r:k4 r:k5< Invariance 0 f
+r:k5 r:k6< Earth Prelude 0 f
+r:l1 r:l2>+.3 Lightless Dawn -1 f
+r:l6b r:l5< Invariance 0 c
+r:l10 r:l9< Digya 0 c
+r:@years r:@kn3 Night Cave 1 c
+r:t1 r:t2< Investigations 0 c
+r:@cta 1220.9 Who Likes to Party 0 f

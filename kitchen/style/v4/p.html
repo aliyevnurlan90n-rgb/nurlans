@@ -1,0 +1,5 @@
+<!doctype html><meta charset=utf8><style>@font-face{font-family:Talk;font-weight:700;src:url(talk.woff2)}</style><canvas id=c></canvas><script src=kit.js></script><script src=chars.js></script><script src=scene.js></script><script>
+const cv=document.getElementById('c');const st=(w,h,z)=>{cv.width=w*z;cv.height=h*z;c=cv.getContext('2d');c.scale(z,z);SC=z};
+window.pic=n=>{if(n===0){st(1920,1080,1.5);field();gi(1660,760,.98,{l:1,sk:'c'});gi(1420,790,1,{l:1,sk:'d'});gi(1820,860,1.1,{l:1,sk:'b'});farmer(540,930,1.3,{f:'flat'});general(1160,930,1.3,{l:1,f:'smile',wave:1});say('Hello! We are|here to help.',868,300,[935,372],[985,428],46)}
+ else{st(1920,1000,1.5);c.fillStyle='#fff';c.fillRect(0,0,1920,1000);['smile','flat','angry','shock'].forEach((f,i)=>{farmer(255+i*470,480,1,{f,ns:1,up:i===0});general(235+i*470,965,1,{f:['smile','laugh','angry','shock'][i],ns:1,wave:i===1,cig:i===1||i===3?0:1})})}};
+</script>

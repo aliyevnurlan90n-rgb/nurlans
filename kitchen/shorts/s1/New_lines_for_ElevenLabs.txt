@@ -1,0 +1,7 @@
+NEW NARRATOR LINES - use the same narrator voice as the film. Make 2 separate files.
+
+FILE 1 (hook, about 4-5 seconds, serious documentary tone, then flat):
+In 938, Vietnam defeated an invading Chinese fleet using... [short pause] sticks.
+
+FILE 2 (ending, under 2 seconds, calm and dry):
+And that was only the beginning.

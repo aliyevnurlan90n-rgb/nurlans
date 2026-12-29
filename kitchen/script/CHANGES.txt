@@ -1,0 +1,3 @@
+Opening v3 (on top of script v3): after the rewind -> "You see, America wasn't the first country to think this would be a quick visit." -> farmer eats, 3 knocks -> "Hello. We own this now." / "Oh. How long are you staying?" / "Not long." / 1,000 YEARS LATER.
+Removed: "This is Vietnam", beaches/mountains/food, "it's had one problem", "Guests." Film: open/opening-test-v3.mp4 (67 s). Older versions: open_v1, open_v2.
+Full film: scenes 5-15 built in rest/. Whole-film ElevenLabs text: script/elevenlabs_whole_film.txt (replaces elevenlabs_opening_to_scene4.txt; m1, m3, m4, m5 shorter, h5b new).

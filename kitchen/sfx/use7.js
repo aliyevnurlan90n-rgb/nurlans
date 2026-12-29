@@ -1,0 +1,2 @@
+const{chromium}=require('playwright');const[d,a,b]=process.argv.slice(2);(async()=>{const br=await chromium.launch(),p=await br.newPage();p.on('pageerror',e=>console.log('ERR',e.message));await p.goto('file:///home/user/nurlans/kitchen/'+d+'/f.html');await p.evaluate(()=>document.fonts.load('700 50px Talk'));
+const o=await p.evaluate(([a,b])=>{const o=[];for(let f=a;f<b;f+=8){const z=FU7;frame(f/30);if(FU7>z)o.push(f)}return o},[+a,+b]);console.log(d,JSON.stringify(o));await br.close()})()

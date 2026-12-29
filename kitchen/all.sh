@@ -1,0 +1,1 @@
+cd /home/user/nurlans/kitchen; set -e; P=/tmp/claude-0/s/548149178568/scratchpad/v/bin/python; $P el/warp.py; python3 faces.py; python3 hook.py; sed -i "s/{f:'betrayed',look:.8,lookY:.6,fn:bw()}/{f:'betrayed',nz:1,look:.8,lookY:.6,fn:bw()}/" src/story.part.js; python3 el.py; python3 mkworld.py; python3 mkmain.py; bash build.sh

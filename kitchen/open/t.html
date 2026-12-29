@@ -1,0 +1,7 @@
+<!doctype html><meta charset=utf8><style>@font-face{font-family:Talk;font-weight:700;src:url(talk.woff2)}</style><canvas id=c></canvas><script src=kit.js></script><script src=chars.js></script><script src=scene.js></script><script src=geo.js></script><script src=more.js></script><script>
+const cv=document.getElementById('c');window.go=n=>{cv.width=1920;cv.height=1080;c=cv.getContext('2d');SC=1;c.fillStyle='#ddd';c.fillRect(0,0,1920,1080);const at=(x,y,k,f)=>{c.save();c.translate(x,y);c.scale(k,k);SC=k;f();SC=1;c.restore()};
+if(n==0){china(230,520,1,{f:'smile',ns:1,hip:1});china(560,520,1,{sol:1,ns:1});quyen(880,520,1,{f:'smile',ns:1,up:1});quyen(1180,520,1,{f:'flat',ns:1,off:1});civ(1480,520,1,{f:'worry',ns:1,bag:'#8a4a2a'});civ(1760,520,1,{long:1,hair:'#c49a4a',top:'#b8576a',ns:1,f:''});at(330,1010,.8,()=>ship());at(760,1050,.9,spike);at(1250,850,.9,heli);at(1690,850,.8,()=>sign('47'))}
+if(n==1){room('out');room();at(560,880,1,()=>table());at(1220,250,1,doorP);at(860,300,.9,()=>sign('0'));farmer(560,900,1.25,{f:'flat',ns:1})}
+if(n==2){roof();at(1180,470,1,heli)}
+if(n==3){[0,1,2].forEach(i=>at(330+i*630,300,1,()=>card(i)));at(400,760,.9,ladder)}}
+</script>
