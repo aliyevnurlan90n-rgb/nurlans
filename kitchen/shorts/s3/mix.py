@@ -4,13 +4,19 @@ def card(t):s('f_boom-hit-strong',t,.6,1.0);s('g_impactWood_heavy_002',t,.4)
 def stamp(t):s('g_impactWood_heavy_001',t+.09,.65,.4);s('f_foley-paper-touch',t+.09,.4)
 def whips(L_):
     for t in L_:s('f_swish-soft',t-.02,.14,.4)
-s('f_whoosh-fast-hard',0,.25);s('g_impactWood_heavy_000',0,.5);s('g_impactWood_heavy_002',M['hb'],.6);s('f_swish-soft',M['hb']-.03,.2);s('f_impact-deep-hard',A('h3')-.03,.6,.9);s('g_doorClose_2',M['hd']+.10,.9,.6);s('f_cinematic-slam-big',M['hd']+.12,.8,.6)
-m('Sneaky Snitch',0,M['hc'],.055)
-door(M['cn'],-.02);s('g_crowd-1',M['cn']+.05,.05,1.2);s('g_wood_chop-2',W('c1b','own'),.25);s('g_heartbeat-1',M['lk1']+.05,.18,.8)
+def shut(t,g=.9):s('f_whoosh-fast-hard',t-.24,.35,.3);s('g_doorClose_2',t-.02,g,.8);s('f_cinematic-slam-big',t,.75,.9);s('g_impactWood_heavy_004',t,.6)
+# America first, then all of America
+door(0,.08);s('g_heartbeat-1',M['lk4']+.05,.18,.55);card(M['y4'])
+s('g_bird-1' if glob.glob(B+'g_bird-1*') else 'g_ding-1',M['rv']+.15,.08,.5);s('f_whoosh-slow-medium',M['zm']-.05,.45,1.4);s('f_cinematic-boom' if glob.glob(B+'f_cinematic-boom*') else 'f_boom-hit-strong',M['zm']+.9,.6,1.2)
+loop('g_helicopter-1',M['zm']+.1,M['lk7'],.045,.6,.3);loop('g_crowd-1',M['zm']+.3,M['lk7'],.03,.5,.3);loop('g_helicopter-1',M['lk7'],M['ye'],.012)
+for i in range(8):s('g_wood_chop-2',M['cnt']+.03+i*.06,.16,.06)
+s('g_impactWood_heavy_001',M['cnt']+.55,.6);s('g_ding-1',M['cnt']+.57,.2);s('g_wood_chop-2',W('ai','airport'),.2);s('g_crickets-1',Z('ai')+.05,.12,.55);card(M['ye'])
+# China
+door(M['cn']);s('g_crowd-1',M['cn']+.2,.05,1.2);s('g_wood_chop-2',W('c1b','own'),.25);s('g_heartbeat-1',M['lk1']+.05,.18,.65)
 card(M['y1']);loop('g_wind-4',M['y1']+.9,M['mg'],.018);s('g_creak1',M['y1']+1.05,.3,.9);s('g_cricket' if 0 else 'g_crickets-1',M['lk2'],.12,.8)
-door(M['mg']);s('g_horse-1',M['mg']+.2,.13,.9);s('f_whoosh-fast-hard',M['slam']-.32,.35);s('g_doorClose_2',M['slam']-.02,.9,.8);s('f_cinematic-slam-big',M['slam'],.75,.9);s('g_impactWood_heavy_004',M['slam'],.6);stamp(M['slam']+.62)
+door(M['mg']);s('g_horse-1',M['mg']+.2,.13,.9);shut(M['slam']);stamp(M['slam']+.62)
 door(M['fr']);s('g_wood_chop-2',W('fb0','stay'),.25);stamp(M['st3'])
-door(M['mr']);s('g_helicopter-1',M['mr']+.1,.07,2.2,1,0,.5);s('g_heartbeat-1',M['lk4']+.05,.18,.7);card(M['y2']);s('g_airplane-2',M['y2']+.9,.10,2,1,0,.6);s('g_wood_chop-3' if glob.glob(B+'g_wood_chop-3*') else 'g_wood_chop-2',M['st4']+.27,.3)
+card(M['y2']);s('g_airplane-2',M['y2']+.9,.10,2,1,0,.6);s('g_wood_chop-3' if glob.glob(B+'g_wood_chop-3*') else 'g_wood_chop-2',M['st4']+.27,.3)
 # 1979: slow door, no music
 s('g_creak3',M['cn2']+.12,.45,1.0);s('g_dishes-1',Z('l5')+.44,.3,.4);s('g_impactWood_medium_001',Z('l5')+.46,.4);s('f_impact-deep-firm',A('l8')-.03,.5);s('g_creak2',Z('l8')+.42,.3,.5);s('g_doorClose_1',Z('l8')+.88,.6);stamp(M['st5']+.12+.0)
 door(M['bp']);loop('g_traffic-1',M['bp']+.2,M['fbk'],.012);s('g_bicycle_horn-1',M['bp']+.25,.12)
@@ -21,9 +27,14 @@ s('g_gasp-1',M['ter'],.45);s('f_impact-heavy-hard',M['ter'],.5);card(M['y3']);lo
 for i in range(4):s('g_footstep_grass_00%d'%i,M['go']+.1+i*.16,.2)
 s('g_doorClose_1',M['eat']-.02,.3);stamp(M['eat']+.12);s('g_eat-1',M['eat']+.62,.25,.4)
 for q in(0,.24,.48):s('g_impactWood_heavy_000',M['kn']+q,.8,.25)
-whips([A('c1b')-.08,A('f2b')-.12,A('c2')-.12,A('fh')-.12,A('wf')-.12,A('w2')-.12,A('l7')-.1,A('l11')-.14,A('t2')-.12])
-# music
-m('Sneaky Snitch',M['cn'],M['lk1']+.05,.050);m('Sneaky Snitch',M['y1']+1.0,M['lk2']+.1,.035,16);m('Marty Gots a Plan',M['mg'],M['slam']-.36,.052);m('Marty Gots a Plan',M['slam']+.62,M['fr']-.02,.045,4)
-m('Fast Talkin',M['fr'],M['st3'],.046);m('Hard Boiled',M['mr'],M['lk4'],.048);m('Hard Boiled',M['y2']+.8,M['st4']+.1,.042,12)
+whips([A('wf')-.12,A('w2')-.12,A('c1b')-.08,A('f2b')-.12,A('c2')-.12,A('fh')-.12,A('l7')-.1,A('l11')-.14,A('t2')-.12])
+for q in(A('wf')+.05,M['rv']+.12,A('c1b')+.1,M['mg']+.4,A('fb0')+.6,A('j24'),A('l5')-.05,A('t1')+.6):s('g_pop-1',q,.16)
+# music: it stops for every joke
+m('Hard Boiled',0,M['lk4']+.03,.052);m('Americana',M['zm'],M['lk7']+.02,.062,0,.02,.06)
+m('Sneaky Snitch',M['cn'],M['lk1']+.05,.050);m('Sneaky Snitch',M['y1']+1.0,M['lk2']+.1,.035,16);m('Marty Gots a Plan',M['mg'],M['slam']-.26,.052);m('Marty Gots a Plan',M['slam']+.62,M['fr']-.02,.045,4)
+m('Fast Talkin',M['fr'],M['st3'],.046);m('Hard Boiled',M['y2']+.8,M['st4']+.1,.042,12)
 m('Bumbly March',M['bp'],Z('t2')+.05,.048);m('Bumbly March',M['y3']+.8,M['go']+.55,.046,8);m('Digya',A('l16')+.9,M['kn']-.03,.05,2,.1,.03)
+# the channel's ending
+s('f_whoosh-medium-soft',M['cta']-.02,.32);s('g_impactPlank_medium_001',M['cta']+.26,.4);s('g_pop-1',M['cta']+.22,.35);s('g_ding-1',M['cta']+.44,.22,1.0)
+m('Exotic Battle',M['cta'],M['end']-.02,.06,6,.04,.35)
 finish()

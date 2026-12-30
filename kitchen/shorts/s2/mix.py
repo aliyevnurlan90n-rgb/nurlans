@@ -15,8 +15,11 @@ s('g_wood_chop-2',W('d4','face'),.2);w=W('d5','swim');s('f_whoosh-fast-soft',w-.
 b=W('d13n','broad')-.32;s('f_whoosh-medium-medium',M['key']-.3,.22);s('g_chain-1',b,.3,.8);s('f_impact-heavy-hard',b+.28,.6);s('g_impactBell_heavy_001',b+.28,.3,1.6);s('g_ding-3',b+.6,.14);s('f_foley-fabric-slide',Z('d13n')-.2,.4);s('g_pop-1',Z('d13n')-.16,.3)
 # the second hill
 engine(M['road']-.06,M['dark']+.1,80,130,.032);loop('g_wind-4',M['road'],M['dark']+.8,.03);s('m_tire-screech_174',A('d14')-.04,.16,1.4);s('f_cinematic-thunder-big',M['road']+.1,.32,2.6);s('f_whoosh-fast-medium',M['road']-.05,.3)
-s('g_heartbeat-1',M['stare']+.35,.35,1.1);s('f_bass-sub-drop-medium',Z('d16')+.1,.45,1.2);s('f_whoosh-medium-hard',M['dark']-.04,.35);s('g_impactWood_heavy_003',M['dark']+.78,.5);s('f_cinematic-slam-big',M['dark']+.78,.45,1.2)
+s('g_heartbeat-1',M['stare']+.35,.35,1.1);s('f_bass-sub-drop-medium',Z('d16')+.1,.45,1.2);s('f_whoosh-medium-hard',M['dark']-.04,.35);s('f_whoosh-slow-medium',M['dark']+.1,.35,.75)
 # music
 m('Kool Kats',0,M['frz'],.065);m('Americana',M['frz']+.4,A('d2')-.3,.045);m('Kool Kats',A('d2')-.1,sp,.065,2);m('Bumbly March',A('d3')+.55,M['key']-.35,.034)
 m('Expeditionary',M['key']-.25,M['road']-.08,.042);m('Faceoff',M['road']-.05,A('d15')+2.55,.05,0,.05,.5)
+# the channel's ending
+s('f_whoosh-medium-soft',M['cta']-.02,.32);s('g_impactPlank_medium_001',M['cta']+.26,.4);s('g_pop-1',M['cta']+.22,.35);s('g_ding-1',M['cta']+.44,.22,1.0)
+m('Exotic Battle',M['cta'],M['end']-.02,.06,6,.04,.35)
 finish()
