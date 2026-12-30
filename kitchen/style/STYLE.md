@@ -105,4 +105,4 @@ Next: scenes 5-15.
 - Maps: light sea, thin outlines, soft land, NO faces. Vietnam golden yellow, North red, South yellow, China dark muted crimson, US blue, Laos muted green, Cambodia muted brown, France muted blue. Solid arrow = advance, dots = supplies, round badge = guerrillas. Humour comes from real characters standing on or beside the map.
 - First appearance of a leader = name + job card (`who5`). Date card = `date5`. Helpers live in `sfx/v5.js` (copied to each part as v5a.js), scenes in each part's `v5.js`.
 - No achievement pop-ups. Clarity before speed. Serious scenes: no jokes, real silence.
-- New sentences are silent until the user records them: `(id, who, text, 0)` in vo.py. Never generate voices.
+- New sentences are silent until the user records them: `(id, who, text, 0)` in vo.py. Never generate voices for the finished film; drafts get temporary voices (user, Iran film: iran/film/tvo.py).

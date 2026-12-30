@@ -1,17 +1,17 @@
-# light sound effects only: no voices, no music. python mix.py out.wav
+# sound effects + temporary voices, no music. python mix.py out.wav <voice folder>
 import re,json,sys,os,glob,numpy as np,soundfile as sf
 from scipy.signal import resample_poly
 H=os.path.dirname(os.path.abspath(__file__));B=H+'/../../sfx/bank/';SR=48000
-D=float(re.search(r'"dur": ([\d.]+)',open(H+'/tl.js').read()).group(1));A=np.zeros((int(D*SR),))
+D=float(re.search(r'"dur": ([\d.]+)',open(H+'/tl.js').read()).group(1));W=json.load(open(H+'/warp.json'));w=lambda t:float(np.interp(t,W['D'],W['R']));A=np.zeros((int(round(w(D)*SR)),))
 def S(n,mx=None,rate=1.0):
     x,r=sf.read(B+n+'.wav',always_2d=True);x=x.mean(1);r=int(r*rate);g=np.gcd(r,SR);x=resample_poly(x,SR//g,r//g)
     i=np.argmax(np.abs(x)>.02*np.abs(x).max());x=x[max(0,i-60):]
     if mx:x=x[:int(mx*SR)].copy();f=min(len(x),int(.06*SR));x[-f:]*=np.linspace(1,0,f)
     return x/(np.abs(x).max()+1e-9)
 def ad(t,n,g=.3,mx=None,rate=1.0):
-    x=S(n,mx,rate)*g;i=int(t*SR);x=x[:max(0,len(A)-i)];A[i:i+len(x)]+=x
+    x=S(n,mx,rate)*g;i=int(w(t)*SR);x=x[:max(0,len(A)-i)];A[i:i+len(x)]+=x
 def bed(n,a,b,g):
-    x=S(n);N=int((b-a)*SR);x=np.tile(x,N//len(x)+1)[:N].copy();f=int(.15*SR);x[:f]*=np.linspace(0,1,f);x[-f:]*=np.linspace(1,0,f);i=int(a*SR);A[i:i+N]+=x*g
+    a,b=w(a),w(b);x=S(n);N=int((b-a)*SR);x=np.tile(x,N//len(x)+1)[:N].copy();f=int(.15*SR);x[:f]*=np.linspace(0,1,f);x[-f:]*=np.linspace(1,0,f);i=int(a*SR);A[i:i+N]+=x*g
 # operations room
 ad(.27,'f_impact-heavy-hard',.75,.9);ad(.29,'g_impactWood_heavy_001',.5);ad(.36,'g_impactGlass_light_001',.12)
 for i in range(4):ad(3.05+i*.09,'f_foley-fabric-touch',.10)
@@ -41,4 +41,9 @@ ad(50.72,'f_whoosh-fast-soft',.2);ad(53.0,'g_paper-1',.4,.7)
 ad(56.98,'f_writing-marker-draw',.35,.45)
 for i in range(6):ad(57.92+i*.35,'f_writing-marker-write' if i%2 else 'f_writing-marker-draw',.36,.36)
 ad(60.05,'f_mechanical-latch-light',.2);ad(61.76,'g_pop-5',.25)
+# temporary voices, all equally loud; the effects step back while somebody talks
+s=open(H+'/tl.js').read();Vo=np.zeros_like(A);dk=np.ones_like(A)
+for l in json.loads(s[len('const TL='):s.index(';window.MO')])['L']:
+    x,r=sf.read(f"{sys.argv[2]}/{l['id']}.wav");x=resample_poly(x,2,1) if r==24000 else x;q=np.abs(x);x=x*(.115/np.sqrt((x[q>.05*q.max()]**2).mean()));x=np.tanh(x*1.4)/1.4*(1.2 if l['id'] in('g1','g2') else 1);i=int(w(l['a'])*SR);x=x[:len(A)-i];Vo[i:i+len(x)]+=x;dk[max(0,i-2400):i+len(x)+2400]=.5
+k=2400;dk=np.convolve(dk,np.ones(k)/k,'same');A=A*dk*.8+Vo
 A=np.tanh(A*1.1)/1.1;A*=.8/max(.8,np.abs(A).max());sf.write(sys.argv[1],np.stack([A,A],1),SR)
