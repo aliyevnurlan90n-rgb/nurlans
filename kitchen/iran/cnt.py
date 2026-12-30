@@ -1,5 +1,5 @@
 import re
-L=[l for l in open('iran_script_v3.txt').read().strip().split('\n') if l];S=[]
+L=[l for l in open('iran_script_v3.1.txt').read().strip().split('\n') if l];S=[]
 for l in L:
     if l[0]=='#':S.append([l[2:],0,0,0])
     elif l[0] not in '>~':
