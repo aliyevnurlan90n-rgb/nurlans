@@ -68,6 +68,8 @@ Finished videos are not in the repository. Ask the user for the MP4 if you need 
 | Party, 1960s | Kool Kats, Dances and Dames, Who Likes to Party, Americana |
 | Other | Accralate, Invariance, Minima, The Chamber |
 
+Exact times for every track in our film: `MUSIC.md`.
+
 Moods are a guide: listen or check before using. The music files are not in the repository.
 
 ## 8. Checks before sending anything
