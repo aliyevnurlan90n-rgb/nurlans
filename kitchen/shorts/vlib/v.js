@@ -34,7 +34,7 @@ const TIMG=new Image();TIMG.src=THB;
 const endV=(t,a,bg,who)=>{const g=t-a;bg(t);c.save();c.setTransform(1,0,0,1,0,0);c.fillStyle=`rgba(8,14,30,${.62*cl(g/.18)})`;c.fillRect(0,0,1080,1920);
  const e=out4(cl(g/.3)),b=1+.012*Math.sin(t*5);c.save();c.translate(540,mix(-500,650,e));c.rotate(-.015);c.scale(b,b);c.fillStyle='#fff';c.fillRect(-466,-268,932,536);c.drawImage(TIMG,-454,-256,908,512);c.restore();
  const w=popv(t,a+.20);if(w>0){c.save();c.translate(540,205);c.scale(w,w);TXT('WATCH THE FULL',0,0,96,'#fff',K,.2);TXT('VIETNAM WAR STORY',0,104,90,'#ffd23f',K,.2);c.restore()}
- who(t);const q=popv(t,a+.42);if(q>0){c.save();c.translate(540,1040);c.scale(q*(1+.02*Math.sin(t*7)),q*(1+.02*Math.sin(t*7)));sh('M-440,-78 L436,-82 L442,76 L-444,80Z','#c4302b',{b:6,e:9,w:7});fitT('ON MY PROFILE',72,34,104,660,'#fff',.12);c.save();c.beginPath();c.arc(-352,0,62,0,7);c.clip();c.drawImage(LG,-414,-62,124,124);c.restore();c.lineWidth=7;c.strokeStyle='#fff';c.stroke(E(-352,0,62,62));c.restore();
+ who(t);const q=popv(t,a+.42);if(q>0){c.save();c.translate(540,1040);c.scale(q*(1+.02*Math.sin(t*7)),q*(1+.02*Math.sin(t*7)));sh('M-440,-78 L436,-82 L442,76 L-444,80Z','#c4302b',{b:6,e:9,w:7});fitT('ON MY PROFILE',86,34,104,640,'#fff',.12);c.save();c.beginPath();c.arc(-364,0,96,0,7);c.clip();c.drawImage(LOGOV,-364-98.5,-98.5,197,197);c.restore();c.lineWidth=6;c.strokeStyle='#fff';c.stroke(E(-364,0,98,98));c.restore();
   c.save();c.translate(255,1335+22*Math.sin(t*8));c.scale(2.5*q,2.5*q);sh('M-26,-70 L26,-70 L26,0 L64,0 L0,76 L-64,0 L-26,0Z','#ffd23f',{e:0,w:8});c.restore()}c.restore()};
 // shots: [start, draw(t,d), {cap:y, whip:[dx,dy]|0, novig, over(t)}]
 const V=[];const vshot=(a,f,o={})=>V.push([a,f,o]);let acV;
