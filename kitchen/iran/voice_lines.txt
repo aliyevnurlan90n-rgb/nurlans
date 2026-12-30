@@ -1,0 +1,263 @@
+001	GENERAL	Who helped Iran start its nuclear programme?!
+002	ADVISER	...We did, sir.
+003	GENERAL	WHEN?
+004	ADVISER	Nineteen sixty-seven.
+005	GENERAL	Why am I in the photo?
+006	ADVISER	You cut the ribbon, sir.
+007	NARRATOR	America gave Iran its first nuclear reactor, for peaceful research. Then fighter jets. Then, in complete secrecy, missiles. And a chocolate cake.
+008	GENERAL	Why is there a cake?
+009	ADVISER	That's a longer story, sir.
+010	NARRATOR	So how did two close friends end up bombing each other?
+011	CARPET SELLER	Not now. I'm nearly finished.
+012	CUSTOMER	When will it be ready?
+013	CARPET SELLER	Thursday.
+014	NARRATOR	This is Iran. And this man once spent three hours arguing about the price of a chair.
+015	CARPET SELLER	It was a very good chair.
+016	NARRATOR	Sadly, he wasn't the one selling Iran's oil.
+017	BRITISH MAN	We'd like to look for oil. For sixty years.
+018	KING	Where?
+019	BRITISH MAN	...Around here.
+020	KING	And you'll pay me?
+021	BRITISH MAN	Twenty thousand pounds.
+022	KING	A day?
+023	BRITISH MAN	In total.
+024	KING	DONE!
+025	CARPET SELLER	You didn't even pretend to walk away!
+026	NARRATOR	Plus the same in shares, and sixteen percent of the profit. Which, for seven years, was sixteen percent of sand.
+027	NARRATOR	In 1908, the bosses in Britain ran out of patience, and sent orders to stop.
+028	ASSISTANT	"Stop. Come home. Stop."
+029	DRILLER	Come home... stop?
+030	DRILLER	Then we stop coming home. Keep drilling!
+031	NARRATOR	His actual reply was considerably more British.
+032	DRILLER	"The instructions you say you are sending me may be modified by the fact that oil has been struck, so on receipt of them I can hardly act on them."
+033	NARRATOR	The company is still around. It's called BP.
+034	NARRATOR	In 1925, a soldier named Reza Khan became king. The Shah. He crushed anyone who argued. And in World War Two, he said Iran was neutral.
+035	NARRATOR	But Britain needed the oil. The Soviets needed the railway. And neither trusted his friendship with Germany. So in 1941, they came in from both sides.
+036	BRITISH OFFICER	What are you doing here?
+037	SOVIET OFFICER	Invading. You?
+038	BRITISH OFFICER	Same.
+039	SOVIET OFFICER	...After you.
+040	NARRATOR	The Shah was forced out. His son got the job, at twenty-one.
+041	REZA SHAH	Don't touch anything.
+042	YOUNG SHAH	What if somebody asks me a question?
+043	REZA SHAH	Look angry.
+044	CUSTOMER'S SON	My father said Thursday.
+045	NARRATOR	Iran had the oil. But a British company ran the business, and kept the accounts.
+046	MINISTER	Could we see the accounts?
+047	OIL MAN	No.
+048	MINISTER	Why not?
+049	OIL MAN	You'd be upset.
+050	NARRATOR	In 1950, it paid the British government more than twice what it paid Iran. Then Iran got a prime minister who was already upset. Mohammad Mossadegh. Clever, stubborn, popular, and usually working from bed.
+051	BRITISH MAN	Is he wearing pyjamas?
+052	AMERICAN	Don't mention it.
+053	BRITISH MAN	They're pink.
+054	AMERICAN	I said don't mention it.
+055	MOSSADEGH	Gentlemen. The oil is ours.
+056	BRITISH MAN	You can't talk to Britain like that! In... in your...
+057	AMERICAN	Don't.
+058	BRITISH MAN	...PYJAMAS!
+059	MOSSADEGH	Turn the light off when you leave.
+060	NARRATOR	In 1951, Iran nationalised its oil. That means the country took over the whole business. Britain's warships scared the buyers away, and Iran's money ran short. Then Britain went to see its big friend.
+061	BRITAIN	He stole our oil!
+062	AMERICA	From where?
+063	BRITAIN	...Iran.
+064	BRITAIN	He might be a communist.
+065	AMERICA	GET THE PLANE!
+066	NARRATOR	He wasn't one. And it took longer than that. But America feared the Soviets would take over. By 1953, it said yes.
+067	NARRATOR	British and American spies made a plan, with Iranians who also wanted Mossadegh gone. The CIA's man in Tehran was called Kermit.
+068	NARRATOR	Kermit Roosevelt. At the border, by his own account, a sleepy guard copied his name from the wrong line of his passport.
+069	BORDER GUARD	Welcome to Iran, Mister... Scar On Right Forehead.
+070	KERMIT	Please. Mister Scar On Right Forehead was my father.
+071	NARRATOR	The Shah signed a letter firing Mossadegh. The army would deliver it at midnight, as a surprise.
+072	MOSSADEGH	You're late.
+073	NARRATOR	He already knew. The officer was arrested. And the Shah did what any brave king would do.
+074	NARRATOR	He was soon in Rome. Washington was ready to give up. Kermit wasn't. Days later, crowds filled the streets. Some were paid, some really did support the Shah. Then army tanks joined them. By most estimates, two to three hundred people were killed.
+075	NARRATOR	Mossadegh spent three years in prison, and the rest of his life under house arrest.
+076	NARRATOR	And in Rome, reporters found the Shah eating.
+077	REPORTER	Your Majesty! You won!
+078	SHAH	I knew it! They love me!
+079	NARRATOR	He's reported to have really said that.
+080	CARPET SELLER	They don't usually come back.
+081	NARRATOR	Washington called it a success. But many Iranians had watched foreigners help remove their prime minister. Twenty-six years later, they still remembered.
+082	NARRATOR	Now they were best friends. American companies got a share of the oil. And the Shah got presents.
+083	AMERICA	Surprise! It's a nuclear reactor!
+084	SHAH	Oh, you shouldn't have.
+085	NARRATOR	They would think about that sentence a lot.
+086	CARPET SELLER	Will you want that back?
+087	AMERICA	Ha! Why would we want it back?
+088	NARRATOR	It was for science, not weapons. The weapons came separately.
+089	SHAH	I'll take eighty fighter jets.
+090	SALESMAN	Eight. Lovely.
+091	SHAH	Eighty.
+092	SALESMAN	What will you do with eighty?
+093	SHAH	Decorate.
+094	NARRATOR	And in 1971, he threw a birthday party for the Persian Empire. It was two thousand, five hundred.
+095	QUEEN	And what do your people think of all this?
+096	SHAH	They love it.
+097	QUEEN	Have you asked them?
+098	SHAH	Of course.
+099	MAN IN DARK GLASSES	Do you love the Shah?
+100	CARPET SELLER	Yes.
+101	MAN IN DARK GLASSES	From one to ten?
+102	CARPET SELLER	...Eleven.
+103	NARRATOR	The Shah was changing Iran fast. But the money didn't reach everyone, and many religious people felt pushed aside. And if you complained, his secret police arrested and tortured people.
+104	CARPET SELLER	Can I help you?
+105	MAN IN DARK GLASSES	Just looking.
+106	CARPET SELLER	You came in on Monday.
+107	NARRATOR	The loudest critic was a religious leader, Ayatollah Khomeini. The Shah had thrown him out. But his speeches came back in, on cassettes.
+108	SOLDIER	What's on the tape?
+109	TEENAGER	Dance music.
+110	SOLDIER	Play it.
+111	SOLDIER	...My brother has this one.
+112	NARRATOR	On New Year's Eve, 1977, President Carter came to Tehran, raised his glass, and called Iran...
+113	CARTER	An island of stability.
+114	NARRATOR	Nine days later, police shot at protesters in the city of Qom. Soon, millions were in the streets.
+115	STUDENT	We want democracy!
+116	WORKER	We want socialism!
+117	RELIGIOUS MAN	We want an Islamic government!
+118	CARPET SELLER	I want that man to leave my shop.
+119	NARRATOR	They only agreed that the Shah had to go. In January 1979, he went. Officially, for a holiday.
+120	REPORTER	Sir, you've packed the curtains.
+121	NARRATOR	Two weeks later, Khomeini flew home.
+122	REPORTER	What do you feel, coming back to Iran?
+123	KHOMEINI	Nothing.
+124	NARRATOR	Many thought they'd won their freedom. But Khomeini's side pushed out the others. There were executions. Women marched against being told what to wear. And one religious leader now had the final word.
+125	CUSTOMER'S GRANDSON	We're leaving. Can you send it?
+126	CARPET SELLER	Where?
+127	CUSTOMER'S GRANDSON	America.
+128	NARRATOR	Meanwhile, the Shah was dying of cancer. In October, America let him in for treatment.
+129	NARRATOR	To Iranian students, it looked like 1953 all over again.
+130	CARPET SELLER	How long are you staying?
+131	STUDENT	A few days.
+132	NARRATOR	In November, they took the embassy. It was meant to be short. But Khomeini backed them, crowds cheered them, and neither side could back down. Fifty-two Americans were held for four hundred and forty-four days.
+133	WORKER 1	Shred faster!
+134	WORKER 2	It's jammed!
+135	WORKER 1	With WHAT?
+136	WORKER 2	The instructions!
+137	NARRATOR	Thousands of secrets became tiny strips. And nobody has the patience to put that back together.
+138	CARPET SELLER	I do this for a living.
+139	NARRATOR	People really did put them back together. By hand. Strip by strip. Then Iran published them. As books.
+140	GENERAL	These are my private letters!
+141	ADVISER	Volume nine, sir.
+142	GENERAL	You've READ it?
+143	ADVISER	It gets better after volume twelve.
+144	NARRATOR	Canadian diplomats were hiding six more Americans. To get them out, the CIA needed a believable story.
+145	CIA MAN	They're making a space film.
+146	BOSS	In the middle of a revolution?
+147	CIA MAN	They're Canadian, sir. They didn't want to cancel.
+148	NARRATOR	The CIA opened a real office in Hollywood, with real adverts. Canada gave them real passports. Then someone checked their fake visas.
+149	CANADIAN	It says you arrive next month.
+150	NARRATOR	Someone had mixed up the calendars. They fixed it.
+151	GUARD	Is there a part for my cousin?
+152	NARRATOR	They all got home. And the fake film company was sent twenty-six real scripts. One was from Steven Spielberg.
+153	CIA MAN	Sir. We're the CIA.
+154	BOSS	Shh. The dog's about to come home.
+155	NARRATOR	For the others, in April 1980, Carter sent a secret rescue team to an empty desert.
+156	SOLDIER	There's nobody for a hundred miles.
+157	SOLDIER	...Except them.
+158	NARRATOR	Then dust storms and breakdowns stopped the mission. As they were leaving, a helicopter hit a plane full of fuel. Eight American servicemen died.
+159	NARRATOR	In the end, talking worked. Algeria carried messages for months, and there was a deal. In January 1981, minutes after Carter left office, the hostages were freed.
+160	NARRATOR	Next door, Iraq's ruler, Saddam Hussein, wanted a border river, and Iran's oil land. He feared the revolution would spread. And Iran looked weak. So in 1980, he invaded.
+161	SADDAM	This will take a few weeks.
+162	NARRATOR	By 1982, Iran had pushed him out. Then it invaded Iraq. The war dragged on for eight years. Iraq used poison gas. Hundreds of thousands died. And after the ceasefire in 1988, the border was where it started.
+163	NARRATOR	America didn't want Iran to win. So it secretly gave Iraq information from its satellites. And then...
+164	ADVISER	Sir, what's in the envelope?
+165	GENERAL	Help for Iraq.
+166	ADVISER	And in the box?
+167	GENERAL	Missiles for Iran.
+168	ADVISER	So whose side are we on?
+169	GENERAL	Yes.
+170	NARRATOR	Why help Iran? Because Americans were being held hostage in Lebanon, by a group close to Iran. In public, America said it never made deals. In secret, it was selling Iran missiles to get them back.
+171	IRANIAN OFFICER	You are our worst enemy.
+172	AMERICAN	It's chocolate.
+173	IRANIAN OFFICER	...What kind of chocolate?
+174	NARRATOR	The talks failed. And according to Iran, the guards ate the cake.
+175	GUARD	What cake?
+176	NARRATOR	But the cake wasn't the scandal. Some of the missile money secretly went to rebels in Nicaragua. And the US Congress had banned that.
+177	ADVISER	Nicaragua? Is that near Iran?
+178	GENERAL	Depends how far you zoom out.
+179	NARRATOR	In July 1988, an American warship in the Gulf mistook a passenger plane for an attacking fighter jet. An F-14. One of the jets America had sold to Iran.
+180	NARRATOR	The ship fired two missiles.
+181	NARRATOR	It was Iran Air Flight 655. Two hundred and ninety people were on board. Sixty-six were children. Nobody survived.
+182	NARRATOR	In 1989, Khomeini died, and Ali Khamenei became Supreme Leader. Then, in 2002, the world learned that Iran was building nuclear sites it hadn't told inspectors about.
+183	NARRATOR	Nuclear fuel can run a power station. Refined much further, it can make a bomb. Iran said it only wanted electricity. Many countries didn't believe it. So came sanctions: rules that cut Iran off from banks and buyers.
+184	CARPET SELLER	I'd like to send this to America.
+185	CLERK	Is it oil?
+186	CARPET SELLER	It's a carpet.
+187	CLERK	Is it a missile?
+188	CARPET SELLER	It's... a carpet.
+189	CLERK	A missile would've been easier.
+190	APPRENTICE	...So we say it's a missile?
+191	NARRATOR	That's real. In 2010, America banned Persian carpets. Again.
+192	NARRATOR	Meanwhile, Iran's nuclear machines kept breaking.
+193	SCIENTIST 1	What does the computer say?
+194	SCIENTIST 2	Everything's normal.
+195	SCIENTIST 1	That's our wheel.
+196	SCIENTIST 2	Computer says we have all our wheels.
+197	SCIENTIST 1	...Ask it about the tea.
+198	NARRATOR	The machines were failing, while the computers insisted everything was fine. It was a virus called Stuxnet, widely blamed on America and Israel. Neither has officially said so.
+199	NARRATOR	America had even destroyed its own old F-14s, so Iran couldn't get the parts.
+200	ADVISER	It's jammed, sir.
+201	GENERAL	With WHAT?
+202	ADVISER	...A plane.
+203	NARRATOR	By 2015, Iran wanted its economy back. America wanted to stop a bomb without a war. So, with five other countries, they bargained.
+204	AMERICA	More inspections.
+205	IRAN	Fewer sanctions.
+206	AMERICA	Less nuclear fuel.
+207	IRAN	More trade.
+208	CUSTOMER	Excuse me, are you open?
+209	CARPET SELLER	Shhh. They're negotiating.
+210	NARRATOR	Finally, a deal. Iran agreed to strict limits on its nuclear programme, checked by international inspectors. In return, many sanctions would be lifted. Critics, including Israel, said it was too soft.
+211	AMERICA	So nobody's happy?
+212	IRAN	Nobody.
+213	CARPET SELLER	That's a good deal.
+214	NARRATOR	And in January 2016, the deal began. Persian carpets were allowed into America again.
+215	CARPET SELLER	Oh.
+216	APPRENTICE	What?
+217	CARPET SELLER	That one's crooked.
+218	APPRENTICE	Nobody will notice.
+219	CARPET SELLER	I'll notice.
+220	CARPET SELLER	Perfect.
+221	TRUMP	I want to return this.
+222	CARPET SELLER	You've had it three years.
+223	TRUMP	The last guy bought it.
+224	NARRATOR	Inspectors had said Iran was keeping its side. But in 2018, Trump said the limits would expire, and the deal ignored Iran's missiles and the armed groups it supported. So America left, and the sanctions came back. Even on carpets.
+225	NARRATOR	The others stayed. A year later, Iran began breaking the limits too.
+226	DIPLOMAT	...Could you lean?
+227	IRAN	Could YOU lean?
+228	NARRATOR	Meanwhile, Iran was arming groups across the region. They weren't puppets, but they took its money and weapons. Iran called it defence. America called many of them terrorists. The man in charge was General Qasem Soleimani.
+229	NARRATOR	Both sides had forces in Iraq. When rockets killed an American contractor there, America blamed a group backed by Iran. Then, in January 2020, an American drone killed Soleimani at Baghdad airport. America said he was planning attacks.
+230	NARRATOR	Iran fired missiles at bases with American troops. The world held its breath.
+231	NARRATOR	Hours later, Iranian forces mistakenly shot down Ukraine International Airlines Flight 752. All one hundred and seventy-six people aboard were killed.
+232	APPRENTICE	Wait. Why is Israel in this?
+233	CARPET SELLER	Get the ladder.
+234	NARRATOR	Under the Shah, Iran quietly sold Israel oil. But the leaders of the 1979 revolution said Israel was occupying Muslim land. They cut all ties, and backed armed groups that fought it. Israel saw a government with missiles, a nuclear programme, and leaders who said Israel should disappear. For decades, they fought in secret.
+235	NARRATOR	Then, in October 2023, Hamas attacked Israel and killed about twelve hundred people. Iran had supported Hamas for years, but American intelligence said Iran's leaders didn't plan the attack. Israel's war in Gaza has killed more than seventy thousand, says Gaza's health ministry. The fighting spread. In 2024, after a strike on its consulate in Syria, Iran attacked Israel directly for the first time. Israel hit back.
+236	APPRENTICE	So it's not a secret anymore.
+237	CARPET SELLER	No.
+238	NARRATOR	In 2025, America and Iran were talking again.
+239	AMERICAN DIPLOMAT	Can you hear me?
+240	IRANIAN DIPLOMAT	WHAT?
+241	OMANI DIPLOMAT	I'll tell him.
+242	OMANI DIPLOMAT	He asked if you could hear him.
+243	IRANIAN DIPLOMAT	No.
+244	NARRATOR	And that, more or less, is how indirect talks work.
+245	NARRATOR	Iran was refining fuel far beyond what a power station needs. It insisted its programme was peaceful. Inspectors still had serious unanswered questions. More talks were planned. Israel said it couldn't afford to wait.
+246	NARRATOR	In June, Israel attacked Iran's nuclear sites and killed top commanders. Iran fired missiles at Israeli cities. Then America joined in, saying Iran must never get a bomb, and hit three nuclear sites: Fordow, Natanz and Isfahan. Iran fired at an American base in Qatar. After twelve days, a ceasefire. About a thousand people were dead in Iran, and nearly thirty in Israel.
+247	NARRATOR	Trump said the sites were obliterated. Inspectors said badly damaged, but not all gone. And they still can't check where all the fuel is.
+248	GENERAL	About that reactor.
+249	CARPET SELLER	That one's still for science. ...Do you have the receipt?
+250	CARPET SELLER	I do.
+251	NARRATOR	As 2026 began, prices in Iran were out of control. People protested, then called for the whole government to go. It answered with bullets. It says about three thousand people died. A human rights group has counted more than seven thousand.
+252	NARRATOR	In February, America and Iran were still talking, through Oman. Oman said there was real progress. Two days later, America and Israel attacked.
+253	NARRATOR	Trump said it was to end the threat from Iran's missiles and nuclear programme, and told Iranians to take over their government. Iran called it illegal aggression. Supreme Leader Khamenei was killed, and his son replaced him.
+254	NARRATOR	That same day, a primary school was hit in the town of Minab. More than a hundred and fifty people were killed. Around a hundred and twenty were children. United Nations investigators found good reason to believe America did it. An American commander has linked it to an American strike. America's full report still isn't public.
+255	NARRATOR	Iran fired at Israel, and at Gulf countries with American bases. And it choked off the Strait of Hormuz. About a fifth of the world's oil normally goes through this narrow gap. As far away as Vietnam, people queued for petrol through the night.
+256	NARRATOR	There was a ceasefire in April. In June, both sides signed a plan: reopen the strait, lift America's blockade of Iran's ports, and keep talking. Within weeks, each accused the other of breaking it, and the attacks began again.
+257	NARRATOR	As we finish this film, thousands are dead, and there is still no peace deal.
+258	NARRATOR	So when did it all go wrong? For many Americans, it's 1979.
+259	NARRATOR	For many Iranians, it's 1953.
+260	NARRATOR	Two countries, remembering two different days.
+261	YOUNG WOMAN	Hi. I think my family ordered a carpet?
+262	YOUNG WOMAN	It's beautiful. ...Is it finished?
+263	CARPET SELLER	Thursday.

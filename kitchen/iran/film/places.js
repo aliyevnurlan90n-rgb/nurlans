@@ -94,10 +94,16 @@ const chair=(x,y,k=1,r=0)=>pr('chair',220,320,110,300,1.8,chairP,x,y,k,r);
 const bazP=()=>{seed=61;full('#c99a62');for(let i=0;i<4;i++){const x=40+i*480;sh(`M${x},760 L${x},300 C${x+10},90 ${x+390},90 ${x+400},300 L${x+400},760Z`,i%2?'#6b4426':'#7a5030',{b:20,e:30,s:'rgba(20,8,0,.55)',w:4});for(let j=0;j<4;j++)sh(`M${x+40+j*84},${300+j%2*30} q34,20 60,0 l4,210 q-34,14 -66,0Z`,['#8e2f2b','#2f5d62','#b5752e','#4f6b45'][(i+j)%4],{b:7,e:11,w:2.6})}sh('M-40,760 L1960,756 L1960,1120 L-40,1120Z','#b98a55',{b:18,e:26,br:7,w:3.2})};
 // ---------- the map of Persia, 1901. no faces ----------
 const MX=l=>(l-34.5)*46,MY=a=>(42.6-a)*54;
-const persia=()=>lay('persia',1920,1080,0,0,1.6,()=>{sea5(1920,1080);const all=Object.keys(IRG).map(n=>irP(MX,MY,n));shal(all,.8);c.lineJoin='round';c.strokeStyle=K;c.lineWidth=5;all.forEach(p=>c.stroke(p));all.forEach(p=>{c.fillStyle='#dcd7a4';c.fill(p);c.lineWidth=1.6;c.strokeStyle='#dcd7a4';c.stroke(p)});
- // Russia and its Central Asia, 1901
- c.save();const north=new Path2D();for(const n of['Russia','Kazakhstan','Uzbekistan','Turkmenistan','Azerbaijan','Georgia','Armenia','Tajikistan','Kyrgyzstan','Ukraine'])if(IRG[n])north.addPath(irP(MX,MY,n));c.fillStyle='#b9c9b4';c.fill(north);c.lineWidth=2;c.strokeStyle='#b9c9b4';c.stroke(north);c.restore();
- for(const[a,b,s]of[[46,38.6,1],[47.6,34.6,1.1],[48.8,33.4,1.1],[50.2,32.2,1.1],[51.4,30.8,1.1],[53,29.4,1],[51.4,36.1,1],[53,36,.9],[57.5,30,.9],[59.8,36,.8],[42.4,39.6,1],[40,39.4,.9],[69,35.4,1.1],[70.6,36,1]])MNT(MX(a),MY(b),s*1.2,0);
- TXT('RUSSIA',MX(64.5),MY(39),62,'#fff');TXT('OTTOMAN',MX(41),MY(36),44,'#fff');TXT('EMPIRE',MX(41),MY(35.05),44,'#fff')});
+const blobs=(p,L)=>{c.save();c.clip(p);blur(16,()=>L.forEach(([x,y,r,q])=>{c.fillStyle=q;c.fill(E(x,y,r*1.5,r))}));c.restore()};
+const persia=()=>{const D=window.DARK?1:0;return lay('persia'+D,1920,1080,0,0,1.6,()=>{if(D)full('#16233f');else sea5(1920,1080);const N=Object.keys(IRG),all=N.map(n=>irP(MX,MY,n));if(!D)shal(all,.8);c.lineJoin='round';c.strokeStyle=K;c.lineWidth=9;all.forEach(p=>c.stroke(p));c.strokeStyle='#fffdf4';c.lineWidth=5.5;all.forEach(p=>c.stroke(p));
+ const land=new Path2D();all.forEach(p=>land.addPath(p));c.fillStyle='#c9bd8a';c.fill(land);c.lineWidth=1.8;c.strokeStyle='#c9bd8a';all.forEach(p=>c.stroke(p));
+ seed=77;const L=[];for(let i=0;i<70;i++){const x=rr(-40,1960),y=rr(-40,1120);L.push([x,y,rr(40,120),y<330?(i%2?'rgba(96,128,78,.55)':'rgba(128,150,92,.5)'):(i%3?'rgba(222,196,140,.55)':'rgba(160,140,92,.42)')])}blobs(land,L);
+ for(const[a,b,k]of[[42.4,39.6,1.1],[40.6,38.4,1],[43.4,41.6,1],[45.6,42,1],[69,35.4,1.2],[70.6,36.4,1.1],[67.4,34.4,1],[36.5,37.4,.9]])MNT(MX(a),MY(b),k*1.25,0);
+ c.globalAlpha=.55;TXT('RUSSIA',MX(64.5),MY(39),66,'#fff');TXT('OTTOMAN',MX(41),MY(36),44,'#fff');TXT('EMPIRE',MX(41),MY(35.05),44,'#fff');c.globalAlpha=1})};
+// a country in one strong colour with a thick white border
+const land9=(q,u=1)=>{c.save();c.lineJoin='round';c.globalAlpha=u;c.strokeStyle='rgba(20,14,10,.9)';c.lineWidth=15;c.stroke(perP);c.fillStyle=q;c.fill(perP);c.save();c.clip(perP);blur(26,()=>{c.strokeStyle='rgba(60,30,0,.28)';c.lineWidth=46;c.stroke(perP)});c.restore();c.restore()};
+const rim9=()=>{c.save();c.lineJoin='round';c.strokeStyle='#fffdf4';c.lineWidth=9;c.stroke(perP);c.restore()};
+const city9=(t,a,n,l,b,dx,dy)=>{const u=pop1(t,a);if(t<a)return;const x=MX(l),y=MY(b);ink(`M${x},${y} L${x+dx*.8*u},${y+dy*.8*u}`,4,'#fff');sh(el(x,y,11*u,11*u),'#fff',{e:0,w:4});c.save();c.translate(x+dx,y+dy);c.scale(u,u);TXT(n,0,12,46,'#fff',K,.2);c.restore()};
+const flagS=(q,x,y,k)=>{c.save();c.translate(x,y);c.scale(k,k);FL9[q]();c.restore()};
 LIFE.persia=LIFE.asia;
 const perP=irP(MX,MY),SOU=(()=>{const p=new Path2D(),Q=[[43,36.5],[45.5,36.5],[47.5,36.2],[51,36],[53.5,35.6],[56,34.7],[58,33.9],[62,33.4],[66,33.3]];Q.forEach(([a,b],i)=>p[i?'lineTo':'moveTo'](MX(a),MY(b)));p.lineTo(MX(66),1200);p.lineTo(MX(43),1200);p.closePath();return p})();

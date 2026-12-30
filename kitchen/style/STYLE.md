@@ -106,3 +106,9 @@ Next: scenes 5-15.
 - First appearance of a leader = name + job card (`who5`). Date card = `date5`. Helpers live in `sfx/v5.js` (copied to each part as v5a.js), scenes in each part's `v5.js`.
 - No achievement pop-ups. Clarity before speed. Serious scenes: no jokes, real silence.
 - New sentences are silent until the user records them: `(id, who, text, 0)` in vo.py. Never generate voices for the finished film; drafts get temporary voices (user, Iran film: iran/film/tvo.py).
+
+## Iran film (measured from the 28-minute reference, December 2026)
+- Dialogue: hold ONE wide picture with a crowd in it and let people act; only the punchline gets a close-up. Reference 8 to 18 cuts a minute, over 40 % of frames still. Fast cutting is only for montages.
+- Every new person gets a name card with a flag (`iran/film/cards.js`, `CARDS` list): name, then a short job. Bottom of the picture, never on a face or a subtitle. The goal is: easy to understand first, funny second.
+- Do not exaggerate noses or other ethnic features. Jokes come from what people do.
+- MAPS (41 map scenes, about 1/5 of the reference): two sides = two strong flat colours, thick white border, everything else quiet land colours; one idea per map; start wide, then one fast zoom to the place that matters; city = white dot + line + name; people and armies are small pieces with a flag and name; land changes colour WHEN the voice says it; red arrow, big one-word label, ticking boxes, falling number counter. Same colours for the same country in the whole film (`land9`, `rim9`, `city9`, `flagS` in `iran/film/places.js`). His maps talk with cartoon eyes: that is his trademark, we use small people standing on the map instead.

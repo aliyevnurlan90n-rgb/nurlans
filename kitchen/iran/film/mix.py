@@ -21,7 +21,7 @@ ad(13.9,'f_whoosh-fast-medium',.25);ad(14.0,'g_ground_slam-2',.55,1.1);ad(14.35,
 ad(17.5,'f_whoosh-fast-hard',.3);ad(17.7,'g_impactMetal_heavy_001',.45);ad(17.72,'g_ground_slam-1',.4,.9)
 bed('g_crickets-1',18.75,20.95,.09);ad(18.74,'f_mechanical-switch-heavy',.4)
 for i in range(6):ad(18.99+i*.27,'g_creak1' if i%2 else 'f_foley-wood-slide',.16,.25)
-bed('g_wind-1',20.98,22.6,.07);ad(21.12,'f_whoosh-fast-soft',.2);ad(21.42,'g_ding-3',.2,1.0)
+bed('g_wind-1',20.98,22.6,.07);ad(21.12,'f_whoosh-fast-soft',.2);ad(22.42,'g_ding-3',.12,.6)
 # the photo tears
 ad(26.05,'f_foley-paper-touch',.3);ad(27.9,'m_paper-tear_163',.65,1.1);ad(28.35,'f_whoosh-slow-soft',.2)
 ad(29.4,'f_whoosh-medium-hard',.35)
@@ -41,9 +41,19 @@ ad(50.72,'f_whoosh-fast-soft',.2);ad(53.0,'g_paper-1',.4,.7)
 ad(56.98,'f_writing-marker-draw',.35,.45)
 for i in range(6):ad(57.92+i*.35,'f_writing-marker-write' if i%2 else 'f_writing-marker-draw',.36,.36)
 ad(60.05,'f_mechanical-latch-light',.2);ad(61.76,'g_pop-5',.25)
+for t in(.95,4.3,31.1,50.95,52.95):ad(t,'f_foley-card-slide',.22,.35)
+# music by Kevin MacLeod (incompetech.com, CC BY 4.0); it stops dead for the jokes
+import subprocess
+def mus(n,a,b,off,g,fade=.02):
+    a,b=w(a),w(b);f=f"{sys.argv[3]}/mus_{n}.mp3";r=subprocess.run(['ffmpeg','-v','error','-ss',str(off),'-t',str(b-a),'-i',f,'-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout
+    x=np.frombuffer(r,np.float32).astype(float);x=x*(g/np.sqrt((x**2).mean()));k=int(.12*SR);x[:k]*=np.linspace(0,1,k);k=int(fade*SR);x[-k:]*=np.linspace(1,0,k);i=int(a*SR);x=x[:len(A)-i];Mu[i:i+len(x)]+=x
+Mu=np.zeros_like(A)
+if len(sys.argv)>3:
+    mus('Who_Likes_to_Party',13.62,22.6,8,.085);mus('Who_Likes_to_Party',25.95,27.88,20,.07)
+    mus('Digya',42.45,49.15,0,.08);mus('Fast_Talkin',56.95,60.02,6,.085)
 # temporary voices, all equally loud; the effects step back while somebody talks
 s=open(H+'/tl.js').read();Vo=np.zeros_like(A);dk=np.ones_like(A)
 for l in json.loads(s[len('const TL='):s.index(';window.MO')])['L']:
     x,r=sf.read(f"{sys.argv[2]}/{l['id']}.wav");x=resample_poly(x,2,1) if r==24000 else x;q=np.abs(x);x=x*(.115/np.sqrt((x[q>.05*q.max()]**2).mean()));x=np.tanh(x*1.4)/1.4*(1.2 if l['id'] in('g1','g2') else 1);i=int(w(l['a'])*SR);x=x[:len(A)-i];Vo[i:i+len(x)]+=x;dk[max(0,i-2400):i+len(x)+2400]=.5
-k=2400;dk=np.convolve(dk,np.ones(k)/k,'same');A=A*dk*.8+Vo
+k=2400;dk=np.convolve(dk,np.ones(k)/k,'same');A=A*dk*.8+Vo+Mu*np.where(dk<1,.35+(dk-.5)*1.3,1)
 A=np.tanh(A*1.1)/1.1;A*=.8/max(.8,np.abs(A).max());sf.write(sys.argv[1],np.stack([A,A],1),SR)
