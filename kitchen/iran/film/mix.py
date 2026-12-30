@@ -49,7 +49,10 @@ def mus(n,a,b,off,g,fade=.02):
     x=np.frombuffer(r,np.float32).astype(float);x=x*(g/np.sqrt((x**2).mean()));k=int(.12*SR);x[:k]*=np.linspace(0,1,k);k=int(fade*SR);x[-k:]*=np.linspace(1,0,k);i=int(a*SR);x=x[:len(A)-i];Mu[i:i+len(x)]+=x
 Mu=np.zeros_like(A)
 if len(sys.argv)>3:
-    mus('Who_Likes_to_Party',13.62,22.6,8,.085);mus('Who_Likes_to_Party',25.95,27.88,20,.07)
+    if os.environ.get('MUS')=='B':
+        mus('Investigations',.4,3.02,0,.055);mus('Marty_Gots_a_Plan',13.62,20.98,20,.08);mus('I_Knew_a_Guy',25.95,27.88,10,.06)
+    else:
+        mus('Covert_Affair',.4,3.02,20,.055);mus('Bumbly_March',13.62,18.72,20,.08);mus('Bumbly_March',25.95,27.88,28,.06)
     mus('Digya',42.45,49.15,0,.08);mus('Fast_Talkin',56.95,60.02,6,.085)
 # temporary voices, all equally loud; the effects step back while somebody talks
 s=open(H+'/tl.js').read();Vo=np.zeros_like(A);dk=np.ones_like(A)
