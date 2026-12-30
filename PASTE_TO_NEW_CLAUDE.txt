@@ -1,0 +1,27 @@
+I have a YouTube channel called HistoryLite. I make funny cartoon history videos, drawn in code, with free tools only. I want the pace, comedy and simple look of OverSimplified, but with our own characters, jokes and scenes.
+
+We already made one 20-minute film and one Short. All the code, characters, maps, sound effects and voices are here:
+https://github.com/aliyevnurlan90n-rgb/nurlans
+
+Please do this first:
+1. Clone the repository and read HANDOFF.md fully. Then read kitchen/style/STYLE.md. They explain how we build, the music, the sound, the checks and the mistakes to avoid.
+2. Reuse our characters, maps, sounds and code. Do not start from zero.
+
+Now make a new video. The script is finished and attached. Do not rewrite it. If a fact looks wrong, tell me.
+
+Work in this order:
+1. Send me a short scene list, and the numbered voice lines for each character so I can record them.
+2. Show me 3 or 4 still pictures of the main characters and places. Wait for my OK.
+3. After I send the voices, make the first 60 seconds with sound and music. Wait for my OK.
+4. Make the rest, one scene at a time, and save to GitHub after each scene.
+5. Run every check in part 8 of HANDOFF.md before you send me the final video. Send one version with music and one without.
+6. Then make 3 thumbnails, a title and a description with the music credits.
+
+Rules:
+- Use simple English and short messages.
+- Use as little credit as possible. Check small pictures, and render only what changed.
+- Never change or generate voices without asking me.
+- No jokes about real deaths or suffering.
+- Tell me honestly if something is not finished or not checked.
+
+MY SCRIPT: (attach the file or paste it here)
