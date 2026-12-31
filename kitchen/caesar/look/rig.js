@@ -37,3 +37,10 @@ function pose(n,t,keys){const q={...BASE,...CH[n].def};for(const [a,v,f=6,soft] 
 // Caesar without eyes, brows, nose and mouth
 const czParts=()=>{const s=caesar({crown:openCrown}),d=s.match(/<defs>[\s\S]*?<\/defs>/)[0],[a,b]=s.replace(d,'').split('<!-- head -->');const i=b.indexOf('<!-- eyes'),j=b.indexOf('<!-- the crown');
  return{defs:d,body:a.replace(ln('M612,762 C644,800 658,846 652,898',10),'').replace(ln('M386,800 C370,850 378,890 410,904 C444,914 480,900 512,876',11),'')+'</g>',skull:'<g filter="url(#hand)">'+(b.slice(0,i)+b.slice(j)).replace(/<path d="M428,400[^>]*fill="#33261f"\/>/,'')}};
+
+// Caesar about 25 years younger: no wreath, fuller hair, no lines. Same head, nose and hair locks.
+const cyParts=()=>{const z=czParts(),k=z.skull,i=k.indexOf('<path d="M306,470'),g=k.lastIndexOf('<g>',i),j=k.indexOf('<path d="M452,372 C500,362');if(i<0||g<0||j<0)throw Error('young');
+ const LK='M-17,-6 C-19,14 -13,34 2,46 C10,52 20,54 30,50 C20,44 17,34 18,20 C19,6 14,-8 0,-12 C-8,-14 -15,-12 -17,-6Z',lk=([x,y,a,k=1])=>`<g transform="translate(${x} ${y}) rotate(${a}) scale(${k})"><path d="${LK}" fill="#5a4336"/><path d="M-10,-3 C-11,16 -4,32 10,43 C4,30 1,14 3,-6 C-2,-9 -8,-8 -10,-3Z" fill="#9c7f69" opacity=".75"/>${ln(LK,4.2,'#17100c')}</g>`;
+ const top=[[300,392,-92,1.25],[306,342,-88,1.3],[330,290,-84,1.35],[368,250,-78,1.4],[414,222,-70,1.4],[464,206,-60,1.4],[516,202,-50,1.4],[566,212,-40,1.35],[610,234,-28,1.3]],fr=[[452,322,-30,1.12],[492,322,-20,1.15],[534,322,-8,1.15],[576,324,6,1.1],[614,322,14,1]];
+ return{defs:z.defs,body:z.body,skull:k.slice(0,g)+top.map(lk).join('')+k.slice(i,j)+fr.map(lk).join('')+'</g></g>'}};
+CH.jy={lid:'#ecc5a8',br:'#33261f',bw:11,m:[573,581,27],es:1.07,def:{lid:.85,px:13,py:-5,ms:-.55}};NOSE.jy=NOSE.jc;

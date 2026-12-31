@@ -3,7 +3,7 @@ import sys,os,json,re,numpy as np,soundfile as sf
 from kokoro_onnx import Kokoro
 H=os.path.dirname(os.path.abspath(__file__));D,O=sys.argv[1:3];os.makedirs(O,exist_ok=True);K=None
 V=dict(NA='am_michael',SC='am_puck',CP='bm_george',JC='bm_lewis',PI='am_onyx')
-A="""+.1
+A="""+.2
 s1 SC 1.2 Sir! Someone's invading ROME!
 +.12
 c1 CP 1.15 Send the ARMY!
@@ -11,7 +11,7 @@ c1 CP 1.15 Send the ARMY!
 s2 SC 1.1 The army's DOING it!
 +.2
 @chew
-+1.35
++1.45
 @write
 +.15
 c2 CP 1.18 Get this to Julius Caesar.
@@ -27,9 +27,9 @@ c4 CP 1.18 Ride day and night. Don't stop, for ANYTHING.
 @d3
 +.75
 @step
-+1.15
++1.1
 @lean
-+.1
++.4
 s3 SC 1.05 Julius?
 +.2
 @hand
@@ -51,7 +51,7 @@ c5 CP 1.0 Oh! Thank you.
 j4 JC .95 You're very welcome.
 +.25
 @back
-+.75
++.95
 j5 JC 1.0 Carry on!
 +.0
 @march
@@ -59,22 +59,22 @@ j5 JC 1.0 Carry on!
 @study
 +1.0
 c6 CP .95 I should have put, permanently.
-+1.05
++.7
 @track
-+.35
++.2
 n1 NA 1.08 Yesterday, those men would've died for Rome.
 +.12
 n2 NA 1.08 Today, they're invading it.
 +.3
 @front
 n3 NA 1.08 So how did Julius Caesar get a Roman army to pick him, over ROME?
-+.35
++.25
 @feet
-+.8
++.5
 @oars
-+1.0
++.6
 @title
-+2.7
++1.3
 n4 NA 1.1 Let's start with some men who had absolutely NO intention of taking orders from him.
 +.1
 @rope
@@ -82,9 +82,9 @@ n4 NA 1.1 Let's start with some men who had absolutely NO intention of taking or
 p1 PI 1.0 We've KIDNAPPED you!
 +.7
 j6 JC .9 Yes.
-+.45
++.6
 j7 JC .92 You're doing it wrong.
-+1.6
++2.1
 """
 t=0;L=[];M={}
 for l in A.strip().split('\n'):
