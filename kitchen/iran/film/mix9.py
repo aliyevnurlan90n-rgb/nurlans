@@ -50,27 +50,30 @@ for p in [0,*range(2,14)]:
 L='''0|slam|f_impact-heavy-hard|.7|.9
 0|slam+.02|g_impactWood_heavy_001|.5
 0|h1-.05|g_gasp-1|.15
-0|h4+.75|f_whoosh-fast-hard|.25
-0|h5|g_ground_slam-1|.35|.8
+0|h3|g_ground_slam-1|.35|.8
 0|away|g_footstep_wood_001|.4
 0|away+.13|g_footstep_wood_002|.4
 0|away+.27|g_footstep_wood_003|.4
 0|away+.4|g_footstep_wood_001|.4
 0|away+.55|g_footstep_wood_002|.35
-0|y67|f_celebration-popper|.25
-0|drop-.15|f_whoosh-fast-hard|.4
+0|fly+.35|g_pop-2|.3
+0|fly+.75|f_whoosh-slow-soft|.3
+0|fly+3.05|g_pop-1|.35
+0|y67+.4|f_whoosh-slow-soft|.25
+0|drop-.05|f_whoosh-fast-hard|.4
 0|drop+.34|g_ground_slam-2|.7|1.2
 0|drop+.36|g_impactWood_heavy_002|.4
 0|drop+.5|f_celebration-applause-small|.2|2.2
 0|drop+.45|f_celebration-popper|.35
-0|h10+.75|g_ding-2|.25
-0|h12+1.4|f_whoosh-slow-soft|.2
+0|h8+.8|g_ding-2|.3
+0|back|f_whoosh-fast-hard|.2
+0|hide+.95|f_foley-paper-slide|.45
+0|hide+1.6|g_impactWood_medium_001|.3
 2|24+.2|g_cash-1|.3
 2|27+4|g_typing-1|.12|1.2
 2|gush|f_bass-rumble-medium|.35|2.4
 2|gush+.1|g_splash-1|.35
 2|gush+.9|g_splash-3|.3
-2|old|g_page_turn-1|.3
 2|34c+.4|g_impactPunch_heavy_001|.35
 2|hill|g_wind-1|.1|2
 2|38+.7|g_crickets-1|.12|1
@@ -85,7 +88,7 @@ L='''0|slam|f_impact-heavy-hard|.7|.9
 3|58+.2|g_gasp-1|.22
 3|blk|f_mechanical-switch-heavy|.4
 3|nat+1.6|g_gavel-1|.4
-3|60c+.3|f_bass-rumble-short|.3
+3|60b+.3|f_bass-rumble-short|.3
 3|call|f_phone-ring-classic|.2|1
 3|65+.3|g_airplane-1|.28|1.8
 4|67b+1.9|g_frog-1|.35
@@ -308,19 +311,18 @@ for l in L.split('\n'):
     q=l.split('|');ad(int(q[0]),q[1],q[2],float(q[3]),float(q[4]) if len(q)>4 else None,float(q[5]) if len(q)>5 else 1.0)
 bed(12,'g_clock_tick-1','gen','end-.3',.10);bed(11,'g_clock_tick-1','cut+1','row',.05);bed(13,'g_campfire-1','night','port',.03)
 # ---- music, all Kevin MacLeod (incompetech.com, CC BY 4.0): track|from|to|start second|loudness
-MU='''Investigations|0:.3|0:h5|0|.05
-Sneaky_Snitch|0:away|0:y67|0|.055
-Monkeys_Spinning_Monkeys|0:y67|0:end|0|.052
+MU='''Investigations|0:.3|0:h3|0|.05
+Sneaky_Snitch|0:away|0:fly|0|.055
+Monkeys_Spinning_Monkeys|0:fly|0:end|0|.052
 Exotic_Battle|1:26.0|1:33.0|0|.052
 Exotic_Battle|1:33.75|1:36.95|0|.055|R
 Digya|1:37.3|1:56.6|0|.05
 Fluffing_a_Duck|1:56.7|2:23-.1|0|.052
-Bumbly_March|2:24-.05|2:32-.15|20|.048
-Kool_Kats|2:33a|2:s2|0|.05
-Five_Armies|2:s2|2:39-.1|0|.045
+Bumbly_March|2:24-.05|2:pipe|20|.048
+Kool_Kats|2:pipe|2:39-.1|0|.05
 Outfoxing_the_Fox|2:39-.1|2:43-.1|0|.05
-Digya|2:swap|3:46-.1|0|.045
-Carefree|3:half|3:bed|0|.045
+Digya|2:swap|3:47-.1|0|.045
+Carefree|3:49+.7|3:bed|0|.045
 Monkeys_Spinning_Monkeys|3:bed|3:57-.1|0|.043
 Exotic_Battle|3:nat|3:62-.1|0|.045
 Hitman|3:64|3:end|0|.05
@@ -412,7 +414,7 @@ s=open(H+'/tl.js').read()
 for l in json.loads(s[len('const TL='):s.index(';window.MO')])['L']:
     if T(1,l['a']) is not None and l['id'] not in('n1','a2'):voice(T(1,l['a']),f"{P}/tvo/{l['id']}.wav",1.2 if l['id'] in('g1','g2') else 1)
 for p in TL:
-    for l in TL[p]['L']:voice(OFF[p]+l['a'],f"{P}/tv9/{l['id']}.wav",1.2 if l['id'] in('h1','h5','h8') else 1)
+    for l in TL[p]['L']:voice(OFF[p]+l['a'],f"{P}/tv9/{l['id']}.wav",1.2 if l['id'] in('h1','h3','h6') else 1)
 k=9600;cs=np.cumsum(np.pad(dk,(k//2,k//2),'edge'));dk=(cs[k:]-cs[:-k])/k;dk=dk[:NS]
 os.makedirs(P+'/snd',exist_ok=True)
 for nm,X in(('music',A[:len(dk)]*dk*.85+Vo[:len(dk)]+Mu[:len(dk)]*(.8+(dk-.5)*.4)),('nomusic',A[:len(dk)]*dk*.85+Vo[:len(dk)])):

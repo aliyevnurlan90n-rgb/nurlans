@@ -23,8 +23,8 @@
 023	BRITISH MAN	In total.
 024	KING	DONE!
 025	CARPET SELLER	You didn't even pretend to walk away!
-026	NARRATOR	Plus the same in shares, and sixteen percent of the profit. Which, for seven years, was sixteen percent of sand.
-027	NARRATOR	In 1908, the bosses in Britain ran out of patience, and sent orders to stop.
+026	NARRATOR	Plus sixteen percent of the profit. Which, for seven years, was sixteen percent of sand.
+027	NARRATOR	In 1908, the bosses in London said stop.
 028	ASSISTANT	"Stop. Come home. Stop."
 029	DRILLER	Come home... stop?
 030	DRILLER	Then we stop coming home. Keep drilling!
@@ -32,7 +32,7 @@
 032	DRILLER	"The instructions you say you are sending me may be modified by the fact that oil has been struck, so on receipt of them I can hardly act on them."
 033	NARRATOR	The company is still around. It's called BP.
 034	NARRATOR	In 1925, a soldier named Reza Khan became king. The Shah. He crushed anyone who argued. And in World War Two, he said Iran was neutral.
-035	NARRATOR	But Britain needed the oil. The Soviets needed the railway. And neither trusted his friendship with Germany. So in 1941, they came in from both sides.
+035	NARRATOR	But Britain needed the oil. The Soviets needed the railway. And Iran needed them both to go home. So in 1941, they came in from both sides.
 036	BRITISH OFFICER	What are you doing here?
 037	SOVIET OFFICER	Invading. You?
 038	BRITISH OFFICER	Same.
@@ -57,7 +57,7 @@
 057	AMERICAN	Don't.
 058	BRITISH MAN	...PYJAMAS!
 059	MOSSADEGH	Turn the light off when you leave.
-060	NARRATOR	In 1951, Iran nationalised its oil. That means the country took over the whole business. Britain's warships scared the buyers away, and Iran's money ran short. Then Britain went to see its big friend.
+060	NARRATOR	In 1951, Iran took over its own oil business. Britain's warships scared the buyers away, and Iran's money ran short. Then Britain went to see its big friend.
 061	BRITAIN	He stole our oil!
 062	AMERICA	From where?
 063	BRITAIN	...Iran.
