@@ -68,6 +68,7 @@ Creator Handbook and viducer.ai say he uses Photoshop and After Effects. Neither
 | statue photos | Caesar, Cleopatra, Octavian and the Cicero painting are here; Pompey and Crassus are not | Wikimedia blocks automatic downloads (its robot rules). Do not retry by script: a person saves those photos by hand |
 | `kit/animate_ref/` | notes from github.com/cth9191/animate (MIT licence): what a good frame needs, how to match a look | read, kept as a checklist |
 Looked at and not used: OpenMontage (its rules are basic and the licence, AGPL, is strict), Stretchy Studio (bends pictures like rubber; his people are stiff), Spine (paid), Remotion and Motion Canvas (our engine already does this), AI picture and video services (paid accounts).
+Open now (user allowed them): openclipart.org, opengameart.org (check the licence of each item), huggingface.co. The sites answer; nothing has been taken from them yet. Not open: Met Museum search. Wikimedia refuses scripts, also for licence questions, so photo licences are NOT checked yet.
 The traced lines are a GUIDE under our own drawing, not the finished face: raw lines are uneven. Check the photo licence before anything traced goes into a film.
 
 ## 9. Rules for the new Caesar (only when the user says go)
