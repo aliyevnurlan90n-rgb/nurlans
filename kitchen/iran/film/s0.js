@@ -30,4 +30,4 @@ scn({cast:{LJ:['LJ',470,1020,1.55,0,'smile'],SH:['SH',1500,1010,1.2,1,'flat'],G:
 nar('old1','back',t=>full('#000'));
 // ---------- the cake question ----------
 scn(s0A({cast:{TR:['TR',560,1010,1.36,0,'huh'],AV:['AV',1200,1000,1.2,1,'flat']},order:['AV','TR'],bg:t=>{ops9(t);CR0.forEach(([w,x,y,k,l])=>who(w,x,y,k,{l,still:1,g:'hang',f:'flat'}));who('G',1640,960,1.0,{l:1,f:'side',g:'hip'})},end:'end',beats:[['back','W',{TR:'huh',AV:'flat'}],['h11','W',{TR:{f:'huh',g:'shrug'},AV:'flat'}],['h12','W',{AV:{f:'worry',g:'hands'}}],[T_('h12')+1.35,(t,d)=>[1.5+.4*ease(cl(d/2)),640,640],{TR:{f:'pout',g:'chin'}}],['h13',hold(2.4,590,640),{TR:{f:'pout',g:'chin'},AV:'dread'}]]}));
-crd('h1+.7',2.0,'us','DONALD TRUMP','US President',1400,880,'#8c2f39');crd('y67+1.0',1.6,'us','LYNDON B. JOHNSON','US President, 1967',560,880,'#2d4a78');crd('h9+.05',1.1,'ir','THE SHAH','king of Iran',1420,880,'#1f6a4a');
+crd('h1+.7',2.0,'us','DONALD TRUMP','US President',1400,880,'#8c2f39');crd('y67+1.0',1.6,'us','LYNDON B. JOHNSON','US President, 1967',560,880,'#2d4a78');crd('y67+2.75',1.6,'ir','THE SHAH','king of Iran',1420,880,'#1f6a4a');

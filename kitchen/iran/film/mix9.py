@@ -50,7 +50,6 @@ for p in [0,*range(2,14)]:
 L='''0|slam|f_impact-heavy-hard|.7|.9
 0|slam+.02|g_impactWood_heavy_001|.5
 0|h1-.05|g_gasp-1|.15
-0|shoes|g_crickets-1|.2|1.1
 0|h4+.75|f_whoosh-fast-hard|.25
 0|h5|g_ground_slam-1|.35|.8
 0|away|g_footstep_wood_001|.4
@@ -309,9 +308,9 @@ for l in L.split('\n'):
     q=l.split('|');ad(int(q[0]),q[1],q[2],float(q[3]),float(q[4]) if len(q)>4 else None,float(q[5]) if len(q)>5 else 1.0)
 bed(12,'g_clock_tick-1','gen','end-.3',.10);bed(11,'g_clock_tick-1','cut+1','row',.05);bed(13,'g_campfire-1','night','port',.03)
 # ---- music, all Kevin MacLeod (incompetech.com, CC BY 4.0): track|from|to|start second|loudness
-MU='''Investigations|0:.3|0:shoes|0|.05
+MU='''Investigations|0:.3|0:h5|0|.05
 Sneaky_Snitch|0:away|0:y67|0|.055
-Monkeys_Spinning_Monkeys|0:y67|0:h13-.55|0|.052
+Monkeys_Spinning_Monkeys|0:y67|0:end|0|.052
 Exotic_Battle|1:26.0|1:33.0|0|.052
 Exotic_Battle|1:33.75|1:36.95|0|.055|R
 Digya|1:37.3|1:56.6|0|.05
