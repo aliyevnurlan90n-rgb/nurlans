@@ -46,7 +46,7 @@ F=[("The birth","Our own joke","Invented, and the narrator says so. Caesar was b
 ("Did not stand up for the Senate; the crown refused, paid claps","Suetonius 78-79; Plutarch 60-61",""),
 ("“Are you asleep, Brutus?”","Plutarch 62; Brutus 9",""),
 ("Calpurnia's dream, Decimus, the letter, 23 wounds, one deadly","Plutarch 63-66; Suetonius 81-82",""),
-("Dictator for ten years, then for life", "Wikipedia, Julius Caesar","It happened in 46 and 44 BC."),
+("Dictator for ten years, then for life", "Wikipedia, Dictator perpetuo","It happened in 46 and 44 BC."),
 ("The will: money for every citizen","Suetonius 83",""),]
 f=''.join(f'<tr><td>{e(a)}</td><td>{e(b)}</td><td>{e(c)}</td></tr>' for a,b,c in F)
 h=f'''<meta charset=utf8><style>@page{{size:A4;margin:17mm 16mm}}body{{font:11pt/1.45 "DejaVu Sans",Arial;color:#1c1c1c}}h1{{font-size:23pt;margin:0 0 4px}}h2{{font-size:14.5pt;margin:20px 0 7px;padding-bottom:3px;border-bottom:2px solid #a3262a;break-after:avoid}}h2 span{{float:right;font-size:10pt;font-weight:400;color:#777;padding-top:5px}}p{{margin:0 0 6px;break-inside:avoid}}.s{{color:#6a6a6a;font-style:italic;font-size:9.6pt;padding-left:9px;border-left:3px solid #ddd}}.l b{{font-size:8.6pt;color:#a3262a;margin-right:4px}}.n b{{color:#888}}table{{border-collapse:collapse;width:100%;font-size:8.8pt}}td,th{{text-align:left;vertical-align:top;padding:3px 7px 3px 0;border-bottom:1px solid #ddd}}tr{{break-inside:avoid}}.pb{{break-before:page}}</style>
