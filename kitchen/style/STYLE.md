@@ -113,3 +113,16 @@ Next: scenes 5-15.
 - Do not exaggerate noses or other ethnic features. Jokes come from what people do.
 - MAPS (41 map scenes, about 1/5 of the reference): two sides = two strong flat colours, thick white border, everything else quiet land colours; one idea per map; start wide, then one fast zoom to the place that matters; city = white dot + line + name; people and armies are small pieces with a flag and name; land changes colour WHEN the voice says it; red arrow, big one-word label, ticking boxes, falling number counter. Same colours for the same country in the whole film (`land9`, `rim9`, `city9`, `flagS` in `iran/film/places.js`). His maps talk with cartoon eyes: that is his trademark, we use small people standing on the map instead.
 - Glitch rules (user feedback on draft 4): everybody has exactly TWO arms. If a shot draws an arm by hand, hide the normal one with `G1.slam` / `G1.cut`. Arms glide (`gest` wrapper in `shots.js`), no body jumps on a face change, nobody ducks or pops in and out, no blinking lights, no smeared camera blur. Run a one-frame jump check and look at the frames before AND after every hit.
+
+## MEASURED FROM HIS 25-MINUTE FILM (Second Punic War part 1): use these numbers
+Music
+- Music plays 80-87 % of the time. About 3 new pieces a minute. One piece lasts 8-32 s (middle 12-20 s, longest about 70 s).
+- About 1.5 full stops a minute, 2-5 s long, exactly ON the awkward question, the short answer or the punchline. It starts again with the narrator's next idea.
+- New place or new topic = new piece. It builds up before a reveal. Light plucky music under explaining. Many talks between two people have only room and crowd sound.
+- About 10 dB under the voice, and almost the same loudness when nobody talks. Never a dead silent file: put soft room air in the stops.
+- User rule: the opening minute never goes quiet.
+Pictures
+- About 6 real cuts a minute, a shot lasts about 6 s, 70 % of frames stand still. One wide picture, people act inside it, one close-up for the joke.
+- Wide places full of small people, joke signs in the background. Plain white picture for explaining.
+- A quarter of the shots are maps: dark blue sea, satellite land, flat strong country colours, white borders, big arrows, little leaders and soldiers walking on them. No faces on countries.
+- Our tools: iran/film/up9.js (places, crowds sen9 aud9, marching mar9, map9, calm camera), cutc.js counts cuts, mix9.py prints the music numbers.
