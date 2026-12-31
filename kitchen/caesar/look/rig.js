@@ -1,7 +1,7 @@
 // Faces that act. Body, skull and hat are pictures; eyes, lids, brows, nose, mouth and sweat are drawn live, so everything can move between poses.
 const PD={};const p2=d=>PD[d]||(PD[d]=new Path2D(d));
 const pen=(c,p,w,col=INK)=>{c.strokeStyle=col;c.lineWidth=w;c.lineCap=c.lineJoin='round';c.stroke(typeof p==='string'?p2(p):p)};
-const fil=(c,p,col,a=1)=>{c.globalAlpha=a;c.fillStyle=col;c.fill(typeof p==='string'?p2(p):p);c.globalAlpha=1};
+let NK=null;const fil=(c,p,col,a=1)=>{c.globalAlpha=a;c.fillStyle=NK&&col!==INK&&a===1?NK:col;c.fill(typeof p==='string'?p2(p):p);c.globalAlpha=1};
 const NOSE={
  jc:c=>{fil(c,'M560,432 C562,470 536,500 536,524 C538,546 560,546 574,542 C590,548 622,546 624,524 C622,500 592,476 584,432Z','#edc4a6');fil(c,'M560,440 C560,476 540,498 538,520 C546,512 566,500 568,440Z','#c98a63',.45);pen(c,'M583,434 C590,474 622,498 624,522 C622,542 598,546 584,540',5.5);pen(c,'M548,508 C532,518 534,544 556,544',5);fil(c,'M556,540 C560,528 576,528 584,540 C576,546 564,546 556,540Z',INK)},
  cp:c=>{fil(c,'M556,432 C558,466 524,494 522,526 C524,558 552,560 574,554 C596,562 636,560 640,528 C638,496 596,478 586,432Z','#e6b08c');fil(c,'M556,440 C556,480 528,500 526,524 C540,512 566,500 566,440Z','#b9724c',.4);pen(c,'M585,436 C594,476 638,494 640,528 C638,558 602,564 586,552',6);pen(c,'M540,508 C516,520 518,558 552,558',5.5);fil(c,'M552,554 C556,540 576,540 584,554 C574,560 562,560 552,554Z',INK)},
@@ -21,6 +21,7 @@ function faceLive(c,n,q,t){const h=CH[n],E=(x,y,rx,ry,k,far)=>{rx*=q.es*(h.es||1
   if(L>1.7){const cl=new Path2D();cl.ellipse(x,y-1,rx+3,ry+3,0,0,7);fil(c,cl,h.lid);const l=new Path2D(),yy=y+ry*.25;l.moveTo(x-rx,yy-4);l.quadraticCurveTo(x,yy+(q.ms>.3?-26:24),x+rx,yy-4);pen(c,l,8)}else if(L>.12){const ly=y-ry+L*ry*1.04,b=(1-Math.abs(L-1))*0-ry*.34*(L<1.6?1:1-(L-1.6)*3.6),ex=rx*Math.sqrt(Math.max(0,1-((ly-y)/ry)**2))+2;c.save();const cl=new Path2D();cl.ellipse(x,y-1,rx+4,ry+4,0,0,7);c.clip(cl);const p=new Path2D();p.moveTo(x-rx-8,y-ry-10);p.lineTo(x+rx+8,y-ry-10);p.lineTo(x+rx+8,ly);p.quadraticCurveTo(x,ly+b,x-rx-8,ly);fil(c,p,h.lid);c.restore();const l=new Path2D();l.moveTo(x-ex-3,ly+1);l.quadraticCurveTo(x,ly+b,x+ex+3,ly-1);pen(c,l,7)}
   if(h.bags){const g=new Path2D();g.moveTo(x-rx*.72,y+ry+11);g.quadraticCurveTo(x,y+ry+22,x+rx*.7,y+ry+10);pen(c,g,4,'#b9724c')}};
  E(484,432,46,45,1);if(h.patch){fil(c,'M556,412 L652,416 C652,462 634,482 606,482 C578,480 556,460 556,412Z',INK);pen(c,'M300,352 L560,416 M650,418 L664,408',8)}else E(608,434,37,42,.75,1);
+ if(h.lash){pen(c,'M440,418 C430,414 424,408 420,398 M446,404 C438,398 434,392 432,384 M646,416 C654,412 658,406 660,398',6);if(h.lash>1||n==='cle')pen(c,'M438,436 L408,446',7)}
  const B=(x0,x1,y,up,inner)=>{const o=q.bt,yi=y-up+o*20*(o>0?1:.9),yo=y-up-o*13,a=inner==='r'?yo:yi,b=inner==='r'?yi:yo;const p=new Path2D();p.moveTo(x0,a);p.quadraticCurveTo((x0+x1)/2,Math.min(a,b)-20+Math.abs(o)*8,x1,b);pen(c,p,h.bw+5);pen(c,p,h.bw,h.br)};
  B(432,540,408,q.br+q.b2,'r');if(!h.patch)B(574,650,410,q.br,'l');
  NOSE[n](c);

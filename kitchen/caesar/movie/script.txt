@@ -1,0 +1,1080 @@
+# =NN scene | +s pause | @mark | !who mood [+s] | id WHO speed text   ( | new caption, *word* = loud yellow caption )
+=02
++.35
+!pi proud
+!jy think
+n1 NA 1.1 Caesar was sailing to Rhodes to study public speaking.
+n2 NA 1.1 According to Plutarch, his captors made the terrible mistake of telling him what they thought he was worth.
++.15
+@ask
+!pi proud
+p1 PI .98 Twenty talents | of silver.
++.3
+!jy shock -.1
+j1 JC .92 *Twenty?*
++.25
+!pi worry -.1
+p2 PI 1.05 All right, | eighteen.
++.2
+!jy angry
+j2 JC .95 *Fifty.*
++.45
+!pi sus -.3
+p3 PI 1.0 You're the one | *paying.*
+!jy flat
+j3 JC 1.02 I know. | How many men | did you bring?
++.1
+!pi proud
+p4 PI 1.0 Twelve.
+!jy think
+j4 JC 1.02 And a ship. | You've got food, | wages, | repairs.
+!jy sus
+!pi worry +.6
+j5 JC .98 At twenty, | how do you make | *a profit?*
+@count
++1.15
+!pm shock -.1
+m1 MA 1.0 *We get wages?*
++.55
+!pi shut -.4
+p5 PI 1.1 Fifty's fine.
++.25
+@wait
+n3 NA 1.1 Off went Caesar's friends to find the money.
+n4 NA 1.1 Caesar now had thirty-eight days to practice his speeches.
++.1
+n5 NA 1.05 And a captive audience.
++.35
+@boat
++1.9
+@lect
+!jy proud
+j6 JC .92 And that, | gentlemen, | brings me | to the end...
++.1
+@cheer
+!pi laugh
+!pm laugh
+!jy proud
++1.75
+@hush
+j7 JC .9 ...of my | *first point.*
+!pi dead
+!pm dead
++1.5
+@poem
+!jy smug
+n6 NA 1.1 He also wrote poetry. If they didn't like it, he called them idiots.
+n7 NA 1.1 And every so often, he promised to come back and have them all crucified.
++.25
+@part
+!pm worry
+!jy smug
+m2 MA .98 Was that part | of the poem?
+!jy flat
+j8 JC .92 No, | *that's separate.*
++.8
+@pay
+!pi happy
++2.2
+=03
+@gone
+!pi shut
+!pm flat
++2.7
+!pm shock -.2
+m1 MA .9 He's | *coming back.*
++.2
+!pi flat
+p1 PI .95 Did he | forget something?
+@more
++1.7
+!pi worry -.5
+m2 MA .92 I think he's got | *a second point.*
++.45
+@lect
+n1 NA 1.0 Caesar raised a fleet, caught the pirates, and had them executed.
++1.5
+@fam
+!jy soft
+n2 NA 1.08 Caesar was about twenty-five. He'd grown up in one of Rome's oldest families.
+n3 NA 1.08 And as a teenager, he'd seen exactly what a Roman general could get away with.
++.2
+@home
+!of flat
++.5
+o1 OF 1.0 The dictator Sulla | requires you | to divorce | your wife.
++.25
+!jy flat
+j1 JC .9 *No.*
+!of happy
+o2 OF 1.1 Good. | If you'll just sign...
++.35
+!of shock -.1
+o3 OF 1.05 Sorry, | *what?*
++.25
+@rep
+n4 NA 1.1 Rome was a republic. Citizens elected two top officials, called consuls, for one year.
+!co1 smug
+!co2 sus
+n5 NA 1.1 Each could stop the other from doing something dangerous.
+@slap
++2.0
+@sulla
+!sul proud
+n6 NA 1.1 Then a general named Sulla marched on Rome.
+n7 NA 1.06 As dictator, he posted lists of people you could get paid to kill.
+n8 NA 1.06 Cornelia's father had been his enemy.
++.2
+@back
+!of angry
+!jy sus
+!cor worry
+o4 OF 1.02 If I walk out | of that door | without | your signature, | soldiers are going | to come through it, | *looking for you.*
++.45
+!cor flat -.2
+c1 CO .95 Julius?
+j2 JC .95 Yes?
++.12
+c2 CO .92 *Window.*
+@jump
++2.3
+=04
+@hide
+!jy worry
+n1 NA 1.1 Caesar went into hiding. Friends and relatives eventually persuaded Sulla to spare him.
+n2 NA 1.1 Years later, while working in Spain, he met a man who made him feel like a complete failure.
+@tilt
++1.6
+n3 NA 1.08 Alexander the Great had been dead for over two hundred and fifty years.
++.1
+@me
+!jy sad
+!clk flat
+j1 JC .96 By the time Alexander | was my age, | he'd conquered | *half the world.*
+!clk soft
+k1 CL 1.0 You've done things.
+!jy sus
+j2 JC .95 *Name one.*
++.55
+!clk happy -.3
+k2 CL 1.05 This morning, | you settled | that dispute | over whose goat | it was.
+@goat
+!jy proud
++2.0
+!clk sad -.4
+!jy dead
+k3 CL .9 Oh.
++.45
+@need
+!jy think
+n4 NA 1.1 The Roman writer Suetonius gives us the statue. We added the goat.
+n5 NA 1.1 Caesar was about thirty. If he wanted a big military command, getting elected consul would help.
+n6 NA 1.1 First, he needed people to remember his name.
+@games
+!jy happy
+!bib happy
+n7 NA 1.1 So he spent a fortune putting on public shows.
+n8 NA 1.1 His colleague, Bibulus, helped foot the bill.
++.15
+@bal
+!bib happy
+b1 BI 1.02 Listen. | *Here it comes.*
++.2
+x1 CW 1.0 *Caesar!| *Caesar!| *Caesar!*
++.2
+!jy proud
+b2 BI .98 And?
++1.0
+!bib worry -.6
+y1 BO 1.0 *Bibulus!*
+!bib happy
++.95
+!wif flat
+w1 WI .95 You have to stop | *paying him.*
+!bib shock
++1.1
+@empty
+!jy happy
+!bib flat
++1.5
+j3 JC .95 Who are they?
++.1
+!bib flat
+b3 BI .95 *Your creditors.*
+!jy shock
++.35
+@chant
+x2 CD .95 *Caesar!| *Caesar!| *Caesar!*
++.6
+=05
+@lend
+!jy worry
+n1 NA 1.1 When Caesar got another job in Spain, his lenders tried to stop him leaving the city.
+n2 NA 1.1 He needed somebody rich enough to guarantee his debts.
++.1
+@cra
+!cra flat
+n3 NA 1.0 Meet Crassus.
++.6
+@fire
+!own shock
+o1 OW 1.15 *HELP!*
++.2
+!cra think
+r1 CR .95 Would you | consider selling?
+!own angry
+o2 OW 1.15 This is a | two-story house | in the middle | *of Rome!*
+@drop
+!own shock
++1.6
+!cra think
+r2 CR .92 What do you want | *for the land?*
++.7
+@debt
+!cra smug
+n4 NA 1.1 Crassus really did buy burning properties at a discount.
+n5 NA 1.1 He guaranteed Caesar's debts, too. Suddenly, Caesar going broke was Crassus's problem.
+!cra worry -1.2
++.3
+@table
+!jy smug
+!cra sus
++.6
+r3 CR .95 Who else | is coming?
+@trum
++1.75
+!cra shock -1.3
+@climb
++1.3
+j1 JC .95 I haven't said who.
+r4 CR 1.0 I know | *his trumpets.*
++.3
+@pom
+!pom proud
+n6 NA 1.02 Pompey the Great.
+n7 NA 1.1 He'd beaten kings, conquered territory, and cleared the Mediterranean of pirates.
+@sit
+!jy smug
+!pom proud
+j2 JC .95 I did a bit | of that.
++.1
+!pom flat
+q1 PO .92 I did | *the sea.*
++.7
+!jy flat
+p1 PO .98 My veterans | need farms. | The Senate | keeps putting it off.
+!pom sus
+@hand
+r5 CR 1.02 My friends overpaid | for a contract | to collect taxes. | They need | a better deal.
+!pom sus
+!jy smug
+j3 JC 1.0 You two | help me get elected. | I'll get you both | *what you want.*
+@roll
+!pom think
++1.9
+r6 CR .95 Could I have | *some butter?*
+!pom dead
++1.0
+=06
+@deal
+!jy happy
+!pom proud
+!cra smug
+n1 NA 1.1 That private deal became known as the First Triumvirate.
+n2 NA 1.1 Caesar got elected consul. But Rome had a safety feature.
+n3 NA 1.08 A second consul, with just as much power, to share the spotlight.
+@bal
+!bib happy
+!jy proud
+x1 CW 1.0 *Caesar!| *Caesar!| *Caesar!*
++.4
+!bib sad -.5
+y1 BO 1.0 *Bibulus!*
++.25
+!bib shock -.1
+b1 BI 1.0 I didn't pay you | this time.
++.2
+!boy soft
+y2 BO .92 *I know.*
+!bib soft
++1.0
+@burst
+!bib shock
++.5
+n4 NA 1.1 A fight broke out over the land bill. Caesar's supporters drove Bibulus out of the Forum.
+@house
+!bib sad
+n5 NA 1.1 He spent much of the year trying to block Caesar from home.
+@joke
+n6 NA 1.05 Romans joked that the two consuls that year were Julius... and Caesar.
+@sign
++1.2
+@wed
+!pom proud
+!jul happy
+n7 NA 1.1 The deals went through. Pompey married Caesar's daughter, Julia, to cement the alliance.
+n8 NA 1.02 Then this arranged marriage went unexpectedly well.
+@bread
+!pom soft
+!jul soft
++1.7
+n9 NA .95 They fell in love.
++.25
+l1 JU .95 My father says | you're the greatest general | in the world.
+!pom happy
+p1 PO .95 Really?
+!jul smug
+l2 JU .92 He asked me to say | *"for the time being."*
++.3
+!pom dead
++.9
+@trum
+!pom proud
++1.25
+@horn
+n10 NA 1.08 Caesar got what he wanted, too. Provinces to govern, legions to command,
+n11 NA 1.05 and, just over the border, a chance to catch up.
++.4
+=07
+@map
++.9
+@call
+!gau happy
+!jc flat
++.4
+g1 GA 1.05 See that man? | He came into | our country | with an army, | *and won't leave.*
+!gau worry
+g2 GA 1.0 Could you | get him out?
+!jc smug
+j1 JC .92 Certainly.
+@chase
++1.9
+@snow
++2.6
+@gift
+!gau worry
+!jc happy
+g3 GA .92 Your place | is coming along | *nicely.*
++.9
+@war
+n1 NA 1.1 Rival peoples in Gaul drew Caesar into their disputes. Caesar turned that opening into a war of conquest.
+@book
+!scr flat
+!jc proud
+n2 NA 1.12 And we can follow it in extraordinary detail, thanks to a book about Julius Caesar,
+n3 NA 1.12 written by Julius Caesar, in which Julius Caesar calls himself...
++.1
+s1 SB .95 *Caesar.*
++.1
+!jc happy
+j2 JC .95 Correct.
++.1
+s2 SB 1.0 Caesar took a shield | from a soldier | in the rear, | and advanced | to the front line.
+@name
+n4 NA 1.05 The soldier doesn't get a name. Let's give him one.
++.15
+@felix
+!fel worry
+n5 NA .95 Felix.
++1.0
+j3 JC .98 Can I borrow | that?
+!fel shock
+f1 FE 1.15 *I'm using it!*
+@gone
++.75
+!fel worry
+!vet flat
+f2 FE 1.05 He's going | the wrong way.
++.15
+v1 VE .9 *He knows.*
++.35
+@line
+n6 NA 1.1 The Roman line was buckling. Up front, Caesar says, he called out to his officers by name.
+n7 NA 1.08 His men held on. Reinforcements arrived. They won.
+@dusk
+!jc soft
+!fel worry
+!vet flat
++.6
+j4 JC .92 Thank you.
+@leave
++1.1
+!fel shock -.6
+f3 FE .95 Did he just | thank me?
+v2 VE .92 Yes.
++.3
+!fel soft
+f4 FE .95 I was going to be | *very angry* | about this.
++.9
+=08
+@page
++1.6
+n1 NA .98 A few pages later, the same author records what happened after his army took a town.
+n2 NA .95 He gives us a number, supplied by the buyers.
++.4
+@num
+n3 NA .88 Fifty-three thousand.
++.7
+@people
+n4 NA .92 That's how many people Caesar says were sold into slavery.
++.25
+n5 NA .88 From that one town.
++1.9
+@map
+n6 NA 1.08 Five years later, a leader named Vercingetorix united much of Gaul against him.
+@ver
+!ver angry
+n7 NA 1.08 He beat Caesar at Gergovia. Then the war turned, and Caesar trapped him in the hilltop town of Alesia.
+@plan
+!eng proud
+!jc flat
+e1 EN 1.05 Walls, | ditches, | watchtowers. | *Nobody's getting out.*
+!sc worry
+s1 SC 1.1 There's an army coming | to rescue them.
+!jc flat
+!eng sus
+j1 JC .95 How big?
++.35
+s2 SC .98 Well, | I found *the front.*
+@col
++3.4
+@over
+!eng worry
+e2 EN 1.05 If we face out, | the men in town | attack us | from behind.
+e3 EN 1.05 If we face in, | the men out there | attack us | from behind.
+@pencil
+!jc think
++1.6
+!eng sus -.3
+e4 EN .88 Julius.
+@second
++1.7
+!eng dead
+e5 EN .92 I've just *finished* | that one.
++.7
+@rings
+n8 NA 1.08 They built a second line, facing out.
+n9 NA 1.05 Julius Caesar was now conducting a siege from inside his own siege.
++.6
+=09
+@horns
+!fel worry
++2.5
+@att
+n1 NA 1.12 Both armies attacked. One stretch of the outer line was about to give way,
+n2 NA 1.12 when Roman cavalry swept around behind the rescuers.
+@arrows
++.7
+@see
+!eng proud
+!jc flat
+e1 EN .98 See? | They should've built | *a wall.*
++.6
+@surr
+!ver sad
+!jc flat
+n3 NA 1.08 The relief army broke. The next day, Vercingetorix surrendered. Most of Gaul was now under Roman control.
++.3
+@plate
+!pom sad
++2.6
+@grief
+n4 NA .98 While Caesar was in Gaul, Julia died in childbirth. Both men grieved for her.
+n5 NA 1.0 The following year, Crassus was killed on campaign against the Parthians.
+@piece
+!pom sad
++2.0
+@news
+!pom sus +.7
+!boy happy
++1.5
+y1 BO 1.1 *Caesar wins again!* | Read all about it!
+!pom flat
+p1 PO .95 How many copies | do you have?
+y2 BO 1.0 Forty.
+p2 PO .9 *I'll take them all.*
+@well
+!pom smug
+!boy think
++2.6
+!boy happy -.2
+y3 BO 1.0 *Second edition!*
+!pom dead
++.9
+@rival
+!pom worry
+!sen sus
+!se2 sus
+n6 NA 1.1 Pompey now had a rival with money, an army, and years of spectacular victories.
+n7 NA 1.1 And Caesar's enemies had a question for Pompey.
+a1 SE .98 If we tell him | to give up his army, | and he says no... | *can you make him?*
+!pom proud +.2
++.8
+=10
+@cal
+!clk flat
+!jc sus
++.6
+k1 CL 1.02 Your command | ends here. | Earliest you could | take office again | as consul, | here.
++.2
+j1 JC .92 And *in between?*
+@pop
++1.0
+r1 PR 1.05 *Good morning.*
++.3
+!jc shock -.3
+@snap
+!jc flat +.3
++.75
+@priv
+n1 NA 1.1 As a private citizen, Caesar could face prosecution over the things he'd done as consul.
+n2 NA 1.1 How much that scared him is debatable.
+n3 NA 1.1 What's clear is that he wanted to stand for election while keeping his command.
+!jc happy
+@offer
+j2 JC .98 Tell you what. | I give up my army, | Pompey gives up *his.*
+@vote
+!sen happy
++.7
+a1 SE 1.0 That actually | sounds fair.
+n4 NA 1.1 According to one account, three hundred and seventy senators voted for both men to stand down.
+n5 NA 1.1 Twenty-two voted against.
+a2 SE 1.0 So that's | *settled.*
+@sword
+!se2 angry
+!se3 angry
+!pom proud
++1.3
+n6 NA .95 It wasn't.
+n7 NA 1.1 Hardliners wanted Caesar disarmed first. And Pompey was very confident.
+p1 PO .95 All I have to do | is *stamp my foot,* | and armies | will spring up | all over Italy.
+@foot
++1.5
+@rub
+n8 NA 1.02 In January, forty-nine B.C., Caesar brought his men to the edge of his province.
+n9 NA 1.02 Across this little river, the Rubicon, lay Italy.
+@pen
+n10 NA 1.05 As a man, he could walk across whenever he liked.
+n11 NA 1.02 As a general, bringing a legion with him, he'd be starting a civil war.
++.3
+@step
++2.2
+=11
+@fel
+!fel sad
+!vet flat
++.9
+v1 VE .92 What's the matter?
+f1 FE .95 My brother's | over there.
+v2 VE .92 Where?
++.2
+f2 FE .88 In *Pompey's army.*
++.3
+!vet sad -.1
+@drop
++2.0
+n1 NA 1.05 For months, the politicians in Rome had been voting on who should command these men.
+n2 NA 1.0 And now, in the dark, the men got a vote.
+@splash
++2.6
+n3 NA 1.06 Caesar had marched beside them, shared the spoils, and doubled their pay.
+n4 NA 1.06 And when the fighting was over, who was going to get them those farms?
+@turn
+!jc soft
++1.6
+@go
+!fel soft
++1.0
+n5 NA 1.02 To Felix, the Senate was a room full of men he'd never met.
+n6 NA .95 Caesar had brought his shield back.
++.5
+@race
+!cp angry
++2.2
+@land
+!pom proud
+!se2 flat
+!sen worry
++2.2
+a1 SE .95 Try *the other foot.*
+!pom worry
++.6
+@evac
+n7 NA 1.08 Pompey could raise an army. What he couldn't do was raise it that fast.
+n8 NA 1.08 He evacuated Rome, and eventually sailed for Greece.
+@gate
+!jc proud
+!clk flat
++1.6
+!jc think -.3
+j1 JC .95 Where is | everybody?
+k1 CL .98 You know that war | you started?
+j2 JC .95 Yes?
++.1
+k2 CL .92 They've taken it | *with them.*
++1.0
+=12
+@dyr
+n1 NA 1.1 For a while, leaving worked beautifully. Pompey beat Caesar at Dyrrhachium.
+n2 NA 1.1 A few weeks later, at Pharsalus, he had more men, far more cavalry, and a plan.
+@toy
+!pom proud
+!ofc flat
++.8
+p1 PO 1.0 You ride round | the side, | get behind them, | and that's the war over.
+p2 PO .98 Any questions?
+!ofc happy
+o1 OC 1.02 What time | should I have | *dinner ready?*
+@cons
+!pom think
++1.5
+p3 PO .85 *Early.*
++.6
+@same
+n3 NA 1.06 Unfortunately, Caesar had looked at exactly the same map.
+@ride
++1.5
+@stand
+!vet flat
++.75
+v1 VE .88 *Morning.*
++.7
+@fight
+n4 NA 1.1 Caesar's reserve drove off the cavalry. His men turned, and hit Pompey's line from the side.
+n5 NA 1.08 They swept into the enemy camp, and found dinner ready.
+@feast
+!fel happy
++1.4
+@tents
+!fel worry
++2.4
+@bro
+!bro sad
+!fel shock
++2.2
+b1 BR .88 Mom thinks | we're both | *in Spain.*
+!fel soft
++.4
+@cup
+!bro soft
++3.4
+@brut
+!bru sad
+!jc soft
+n6 NA 1.08 Another man who'd fought for Pompey was Marcus Brutus. Caesar had asked that he be spared.
+n7 NA 1.05 After the battle, Brutus wrote to him.
+@chair
++1.5
+u1 BU .92 I still think | *you were wrong.*
++.35
+!jc soft
+j1 JC .92 Sit down. | Tell me why.
+!bru soft
++1.0
+@egy
+n8 NA 1.08 As for Pompey, he'd gone to Egypt, to ask a young king for help.
+!cou smug
+n9 NA 1.04 The king's advisers had a better idea. They'd help the winner.
++.4
+=13
+@spe
+!pom worry
++2.4
+@ring
+!cou flat
++.7
+n1 NA .98 They had Pompey murdered before he reached the shore.
+@weep
+!jc sad
+n2 NA .95 According to Plutarch, when Caesar was handed his old friend's ring, he wept.
++.5
+@mem
+!pom soft
+!jul soft
++2.0
+@water
++2.2
+@civ
+!cle smug
+n3 NA 1.08 Egypt had a civil war of its own. King Ptolemy was fighting his sister Cleopatra for the throne.
+n4 NA 1.08 She needed to see Caesar privately. Her brother's men controlled the approaches to the palace.
+@night
+!por worry
+!gua flat
+n5 NA 1.0 So, if we believe Plutarch...
++.35
+!gua sus
+g1 GU .95 What's in the bag?
++.2
+!por shock -.2
+h1 PT 1.0 *Bedding.*
++.45
+@pass
+!gua flat
+!por happy
++1.2
+c1 CE .98 See? | You didn't need | *the whole story* | *about your aunt.*
+!gua shock +1.2
+!por shock +.5
++.9
+@map
+!cle smug
+!jc flat
++1.5
+c2 CE 1.02 Here's the palace. | Here's my | brother's army. | Where's yours?
+@half
++.9
+c3 CE .95 Where's | *the rest?*
++.1
+!jc flat
+j1 JC .92 *You ate it.*
+!cle dead
++.7
+@gate
+!cle worry
+!jc shock
++1.0
+c4 CE 1.05 Can you get | reinforcements?
+!jc proud
+j2 JC .98 If we hold | the harbor.
++.2
+!cle flat
+c5 CE .95 Would you mind | *getting off it?*
+!jc shock
+@elbow
++.9
+@harb
+n6 NA 1.1 They became allies, and lovers.
+n7 NA 1.1 After months of fighting, reinforcements arrived, Ptolemy drowned in retreat,
+n8 NA 1.08 and Cleopatra emerged as Egypt's dominant ruler.
++.5
+=14
+@pins
+n1 NA 1.1 Caesar still had wars to win.
++.9
+@zela
+n2 NA 1.08 His victory at Zela was so quick, he summed it up in three words.
+@veni
+!jc proud
+!scr flat
+j1 JC .85 Veni, | vidi, | *vici.*
+s1 SB 1.0 I came, | I saw, | I conquered.
+!jc smug
+j2 JC .95 Yes.
++.3
+!scr shock -.2
+s2 SB .92 You can do | *three words?*
++.4
+@cart
+!jc shut
++1.6
+@fix
+!jc happy
+n3 NA 1.1 Back in Rome, Caesar settled veterans on land, eased debts,
+n4 NA 1.1 and fixed a calendar that had drifted months out of step with the seasons.
+n5 NA 1.05 To get it back in line, he made one year four hundred and forty-five days long.
+@key
+!fel happy
+!clk flat
++.4
+f1 FE 1.05 You said | the farm | would be mine | by the end | of the year.
+k1 CL .95 It will.
+!fel happy
+f2 FE 1.05 It's December | *tomorrow!*
++.2
+k2 CL 1.0 They've put | *two extra months* | between November | and December.
++.5
+!fel shock -.5
+f3 FE .92 Can he | *do that?*
+@gaul
++1.3
+k3 CL .92 Felix, | he added | *Gaul.*
+!fel dead
++.7
+@dict
+n6 NA 1.02 It's a fair question.
+n7 NA 1.06 In an emergency, Rome could give one man extraordinary powers. A dictator.
+n8 NA 1.04 When the emergency ended, he was supposed to hand them back.
+@flag
+!clk flat
+!jc flat
++1.0
+k4 CL .98 I've got | a spare flag.
++.3
+!jc smug
+j3 JC .88 *Keep it.*
+!clk worry
++.8
+n9 NA .98 In February, forty-four B.C., Caesar became dictator, for life.
++.8
+=15
+@fest
+!ant happy
+!jc proud
+n1 NA 1.1 Romans loved a good story about the time they threw out their kings.
+n2 NA 1.1 So here's Caesar's fellow consul, Mark Antony, with a surprise for the people of Rome.
+@offer
+!ant proud
+!jc sus
++2.9
+!jc angry -.2
+j1 JC .98 Take that thing | *away.*
+@cheer
+!ant happy
+!jc proud
++1.9
+a1 AN 1.0 They *loved* that.
+!jc smug
+j2 JC .95 They did.
+a2 AN 1.05 *Let's do it again.*
+!jc shock
+j3 JC .95 Mark, | *don't.*
+@again
+!ant laugh
+!jc angry +.8
++2.6
+@cheer2
+!jc proud
++1.8
+@test
+!jc think
+n3 NA 1.1 Was Caesar testing the crowd? We don't know.
+n4 NA 1.08 But you didn't need to see him in a crown to wonder who ran Rome. Just try running for office.
+@din
+!bru soft
+!jc happy
++1.1
+u1 BU .98 I'm thinking | of running for consul.
+!jc happy
+j4 JC .98 You'd be wonderful. | I'll see | what I can do.
++.3
+!bru sad
+u2 BU .88 *That.*
+!jc think
+j5 JC .95 What?
++.2
+u3 BU .9 I used to have to ask | *the people of Rome.*
++.3
+!jc soft
+j6 JC .92 I'm trying | to help you.
+!bru sad
+u4 BU .85 I know.
++.5
+@knock
+!jc happy
++3.0
+@cas
+!cas angry
+n5 NA 1.08 A senator named Cassius was quietly recruiting men to kill Caesar.
+n6 NA 1.08 Some feared a king. Some had personal grudges.
+@anc
+n7 NA 1.08 Brutus's family claimed descent from the man who'd helped throw out Rome's last king. Cassius wanted him in.
+!bru sad
+!cas sus
++.4
+@stat
+u5 BU .9 He could've killed me. | He let me live.
++.2
+c1 CS .88 I know. | When did that become | *his decision?*
+@bru
++3.2
+=16
+@morn
+!cal worry
+!jc soft
++2.0
+n1 NA .95 On the Ides of March, the fifteenth, Caesar's wife, Calpurnia, begged him to stay home.
+n2 NA .95 She'd had a terrible dream.
+!cal worry
+l1 CA .9 Just this once, | let them wait.
++.4
+j1 JC .88 All right.
+!cal soft
+@fore
+!jc shut +.3
+!cal shut +.3
++1.9
+@knock
+!jc flat
+!cal worry
++.8
+!dec soft
+n3 NA .98 A friend named Decimus had come to take Caesar to the Senate. He was in on the plot.
+j2 JC .92 Tell them | I'm ill.
+!dec happy
+d1 DE .95 Of course.
+@door
++1.7
+!dec soft
+d2 DE .95 It's just... | they've all come | to see you, Julius.
+d3 DE .95 Some of them | have traveled for days.
+!jc sad
+d4 DE .92 You could | at least | *tell them yourself.*
++1.1
+@sandal
++1.8
+@walk
+!jc happy
+n4 NA 1.0 According to one account, a man in the crowd pressed a written warning into Caesar's hand.
+n5 NA 1.0 He kept trying to read it. Somebody always wanted a word.
+@letter
++3.2
+@senate
+!se3 worry
+!jc flat
+n6 NA 1.0 Inside, a senator approached, with a request for his exiled brother.
+a1 S3 .92 Please.
+j3 JC .92 I've given you | my answer.
+@pull
+!jc sus
+n7 NA .92 The senator pulled on Caesar's toga.
++.35
+n8 NA .85 That was the signal.
+@crush
+!jc shock
+!bru sad
++2.6
+@bk
+!bru sad
++1.9
+@fall
++1.8
+n9 NA .88 We don't know what Caesar said at the end. He was stabbed twenty-three times.
+n10 NA .85 He died at the foot of a statue of Pompey.
+@hold
++4.2
+=17
+@out
+!bru worry
++1.9
+!bru proud
+u1 BU .98 Citizens | of Rome! | *You're free!*
+@shut
+!bru proud
+!sho flat
++2.8
+!bru worry -1.4
+@street
++1.7
+n1 NA 1.08 More than sixty men had figured out how to kill Julius Caesar.
+!cas worry
+!bru worry
+n2 NA 1.08 They'd been a little hazy on what to do with the rest of the afternoon.
++.2
+@will
+!ant sad
++1.0
+n3 NA 1.06 Then the Romans found out what was in Caesar's will.
+n4 NA 1.08 He'd left his gardens by the river to the public.
+n5 NA 1.05 And to each male Roman citizen, three hundred sesterces.
+@up
+!sho sus
++1.5
+h1 SH .92 *Each?*
++.7
+@pyre
+n6 NA 1.02 At the funeral, the crowd piled up benches, and built a funeral pyre, right there in the Forum.
+n7 NA 1.02 Some went looking for the men who'd killed him.
+@ember
+!oct flat
++1.6
+n8 NA 1.04 But the line in that will that would change Rome was about a teenager, studying abroad.
+@oct
+n9 NA 1.04 Caesar's eighteen-year-old great-nephew. We call him Octavian.
++.3
+@news
+!oct sad
++3.2
+n10 NA 1.02 He'd just inherited most of Caesar's fortune.
+n11 NA 1.0 And there, at the end of the will, Caesar adopted him.
+n12 NA 1.02 Which meant the boy had inherited something worth considerably more.
++.3
+@tav
+!clk flat
+!oct flat
+!fel happy
+!vet happy
++1.5
+k1 CL .98 Name?
++.5
+o1 OT .88 *Gaius Julius | Caesar.*
+@still
+!fel shock +.9
+!vet shock +.4
+!clk shock +.2
++3.0
+=18
+@coins
+!oct flat
+n1 NA 1.08 That name got him a hearing with Caesar's veterans. Money helped.
+n2 NA 1.08 Soon he had an army. Then he teamed up with Antony, and a general called Lepidus.
+n3 NA 1.04 A second triumvirate.
+@three
+!lep happy
+!ant smug
+!oct flat
++.6
+l1 LE 1.0 What happened | to *the first three?*
+!ant sus
++.7
+@pour
+!lep happy
+!ant happy
++2.0
+@lists
+n4 NA 1.05 The three seized power. The kill lists went back up.
+n5 NA 1.05 Brutus raised an army, and issued this actual coin.
+@coin
++.5
+n6 NA 1.0 Two daggers.
+n7 NA 1.0 The cap of a freed slave.
+n8 NA 1.0 The date of the murder.
+n9 NA .98 And on the other side?
+@flip
++.9
+n10 NA .95 Brutus.
++.15
+n11 NA .98 He practically signed it.
++.6
+@phil
+n12 NA 1.05 Brutus and Cassius lost at Philippi, and took their own lives.
+n13 NA 1.05 Then the winners turned on each other.
+@act
+n14 NA 1.08 Octavian pushed Lepidus aside, and defeated Antony and Cleopatra.
+@aug
+!oct flat
+n15 NA 1.04 In twenty-seven B.C., the Senate gave him the name Augustus. Rome had its first emperor.
+@prov
+!sen happy
++.6
+a1 SE .98 And how long | do you want command | of all | these provinces?
++.2
+!oct flat
+o1 OT .9 *Ten years.*
+!sen soft
++.9
+@renew
+n16 NA 1.08 Those provinces came with most of the army. When his term ran out, they renewed it.
+n17 NA 1.0 Then they renewed it again.
+@fast
+!sen worry
+!oct smug
++2.7
+@last
+n18 NA 1.0 They'd killed Julius Caesar to stop one man from ruling Rome for life.
+n19 NA .96 The man who ended up doing it... was his adopted son.
++.9
+@shop
+!boy think
+!car flat
++1.5
+y1 BO .98 Who's this one?
++.2
+r1 CV .9 Caesar.
++.35
+!boy flat
+y2 BO .95 I know what | his job is. | What's *his name?*
++.35
+!car shock -.1
+@chisel
++1.2
