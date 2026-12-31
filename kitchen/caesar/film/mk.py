@@ -8,69 +8,65 @@ A="""0
 a1 NU 1.12 One more push!
 +.12
 @cry
-+.95
++1.55
 a2 NU 1.05 Congratulations! It's a BOY!
-+.35
-a3 FA 1.0 Can I hold him?
-+.15
-@sit
-+1.0
-@look
-+1.15
-@flag
-+1.0
-a4 FA .95 What is he doing?
++.3
+a3 FA 1.0 My son!
 +.4
-a5 NU .92 I think he took the chair.
-+.45
-a6 FA 1.0 That's MY chair!
-+.3
-@bed
-+.55
-a7 MO .95 He took the bed.
-+.25
-@map
-+3.9
-@back
-+.15
-a8 FA 1.05 GIVE IT BACK!
-+.75
-a9 BB 1.0 No.
-+.3
-@drop
-+1.0
-b1 NU 1.0 He's four MINUTES old!
-+.35
-@knk
-+1.05
-@door
-+.75
-b2 NE .95 We surrender.
-+.6
-b3 FA 1.05 WHO ARE YOU?!
-+.45
-b4 NE .95 Next door.
-+.25
-@goat
-+1.0
-@floor
+a4 NU 1.0 That's twenty coins.
++.12
+@stop
 +.95
-@tok
+@eye
 +1.0
-b5 FA .95 Well, at least he can't take all of Rome.
-+.6
+a5 JC .82 Twenty?
++.25
+@tow
++1.15
+a6 JC .92 Do you know who I AM?
++.3
+a7 FA 1.08 NO! You're four MINUTES old!
++.55
+a8 JC .95 FIFTY.
++.45
+a9 FA 1.12 You can't go UP! I'M paying!
++.45
+b1 NU .95 I like him.
++.35
+@purse
++2.3
+@chair
++1.25
+b2 FA .9 No.
++.4
+@c1
++.8
+@c2
++.8
+@c3
++1.0
+b3 MO .95 Am I included?
++1.35
+@empty
++1.5
+b4 FA .92 He's four minutes old. And I'm BROKE.
++1.9
+b5 FA .95 Well, at least he can't do this to all of Rome.
++.55
 @turn
-+1.7
++1.5
 @smile
-+1.7
++1.8
 @title
-+3.1
-n1 NA 1.2 Okay. The flags are not true. But the rest is worse.
++3.2
+n1 NA 1.15 Okay. Babies can't talk. But the rest is worse.
 +.25
 @city
-n2 NA 1.15 That baby really did take all of Rome.
+n2 NA 1.15 That baby really did spend everybody's money.
++.2
+n3 NA 1.12 He really did take all of Rome.
 +.35
-n3 NA 1.05 And then, he broke it.
+n4 NA 1.05 And then, he broke it.
 +1.3"""
 B="""0
 +.12
