@@ -21,19 +21,22 @@ function openCrown({n=6,l=112,w=30,sp=36,brow=1}={}){
   const O=[[306,470],[282,430],[277,384],[288,336],[312,292],[350,256],[400,229],[454,213],[508,208],[560,217],[604,240],[638,274],[657,318]];
   const I=[[618,322],[580,320],[542,324],[504,322],[466,328],[430,334],[404,358],[392,392],[386,428],[368,452],[336,458]];
   const arc=(a,b)=>{const q=(Math.hypot(b[0]-a[0],b[1]-a[1])*.74).toFixed(1);return `A${q},${q} 0 0 1 ${b[0]},${b[1]}`};
-  // fringe: pointed locks brushed forward
-  const lock=(a,b)=>{const mx=(a[0]+b[0])/2,my=(a[1]+b[1])/2,dx=b[0]-a[0],dy=b[1]-a[1],L=Math.hypot(dx,dy),nx=dy/L*-1,ny=dx/L,h=16,tx=mx-nx*h+(dx<0?9:0),ty=my-ny*h;
-    return `Q${(a[0]+tx)/2-nx*7},${(a[1]+ty)/2-ny*7} ${tx},${ty} Q${(b[0]+tx)/2+nx*3},${(b[1]+ty)/2+ny*3} ${b[0]},${b[1]}`};
-  const H2=[O[O.length-1],...I];
-  const d='M'+O[0]+O.slice(1).map((q,i)=>arc(O[i],q)).join(' ')+I.map((q,i)=>lock(H2[i],q)).join(' ')+'L'+O[0]+'Z';
-  const C=[[318,420,1,-62],[322,372,1,-52],[362,410,.9,-60],[346,322,1.05,-40],[374,362,1,-42],[392,284,1.1,-26],[414,318,1,-18],[446,254,1.1,-10],[462,298,1.05,0],[506,250,1.1,4],[516,296,1.05,14],[562,262,1.05,20],[568,300,.95,26],[608,292,.95,42]];
-  const curl=([x,y,k,a])=>`<g transform="translate(${x} ${y}) rotate(${a}) scale(${k})"><path d="M-27,8 C-16,-16 10,-18 26,2 C12,-6 -6,-4 -27,8Z" fill="#735c4c"/>${ln('M-28,10 C-14,-6 10,-8 27,5 C28,12 24,17 18,18',3.4,'#1d1410')}</g>`;
+  // scalp: smooth shape under the locks
+  const d='M'+O[0]+O.slice(1).map((q,i)=>arc(O[i],q)).join(' ')+'L652,326 C600,306 480,306 436,334 C424,356 410,396 390,440 L336,458Z';
+  // one lock: root at 0,0, hangs along +y, pointed tip curls to +x (k<0: other side). No line at the root, so all locks grow out of one mass
+  const LK='M-18,-10 C-21,14 -15,36 2,50 C10,56 20,58 31,54 C21,46 18,34 19,18 L18,-10Z',LO='M-18,2 C-20,18 -14,37 2,50 C10,56 20,58 31,54 C21,46 18,34 19,18';
+  const lk=([x,y,a,k=1,m=1,w=4.6])=>`<g transform="translate(${x} ${y}) rotate(${a}) scale(${k} ${Math.abs(k)*m})"><path d="${LK}" fill="#46352b"/><path d="M-9,4 C-10,20 -3,36 10,47 C4,32 0,18 1,2 C-2,-2 -8,0 -9,4Z" fill="#80664f" opacity=".8"/>${ln(LO,w,'#17100c')}</g>`;
+  // strand inside the mass: a light sweep with a thin dark line under it
+  const st=([x,y,a,k=1])=>`<g transform="translate(${x} ${y}) rotate(${a}) scale(${k})"><path d="M-34,8 C-20,-14 12,-18 36,0 C16,-8 -10,-6 -34,8Z" fill="#80664f" opacity=".8"/>${ln('M-30,14 C-12,-2 14,-6 38,6','3','#17100c')}</g>`;
+  const L=[[628,300,-8,.86,.9],[600,300,-16,.96,1],[566,296,-20,1,1.08],[530,296,-26,.95,1],[498,298,16,-.92,1.02],[466,300,26,-1,1],[434,312,34,-.92,.95],
+   [404,338,-58,.9,1],[388,374,-66,.92,1],[368,410,-70,.85,.95]];
+  const S=[[474,240,-14,.95],[540,234,6,1],[600,258,30,.85],[436,272,-24,.85],[506,268,-4,.9],[570,272,18,.8],[372,316,-44,.9],[334,356,-58,.9],[330,410,-66,.7]];
   const bz=(p,t,i)=>{const u=1-t;return u*u*u*p[0][i]+3*u*u*t*p[1][i]+3*u*t*t*p[2][i]+t*t*t*p[3][i]};
   const branch=(p,n,k)=>{let s='',b='';for(let i=0;i<n;i++){const t=i/n,x=bz(p,t,0),y=bz(p,t,1),a=Math.atan2(bz(p,t+.02,1)-y,bz(p,t+.02,0)-x)*57.3,L=l*k*(1-.12*t);
     s+=leaf(x,y,a-sp,L,w*k,'#cf9f34')+leaf(x,y,a+sp,L,w*k,'#cf9f34')+(i===n-1?leaf(x,y,a,L*1.1,w*k,'#ecc24e'):leaf(x,y,a+(i%2?9:-9),L*.92,w*k*.9,'#ecc24e'));
     b+=`<circle cx="${x+4}" cy="${y-2}" r="${11*k}" fill="#f3d26a" stroke="${INK}" stroke-width="4"/>`}return s+b};
   return `<g>${branch([[668,392],[690,330],[668,262],[616,206]],4,.66)}</g>
-  <path d="${d}" fill="#43332a"/>${C.map(curl).join('')}${ln(d,5)}${EAR}
+  <path d="${d}" fill="#43332a"/>${ln(d,5)}${S.map(st).join('')}${L.map(lk).join('')}${EAR}
   ${ln('M452,372 C500,362 560,362 612,370',3.2,'#b9724c')}
   ${brow?`<path d="M428,400 C456,376 510,378 542,398 L540,410 C508,396 462,394 434,411Z M572,402 C592,384 628,382 650,394 L649,405 C628,396 596,398 578,412Z" fill="#33261f"/>`:''}
   ${branch([[284,488],[262,384],[334,290],[474,236]],n,1)}`}
