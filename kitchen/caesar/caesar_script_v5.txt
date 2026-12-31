@@ -19,10 +19,8 @@ NURSE: He's four MINUTES old!
 NEIGHBOUR: We surrender.
 FATHER: WHO ARE YOU?!
 NEIGHBOUR: Next door.
-~ A second man looks in, with a white flag.
-SECOND MAN: Upstairs.
-~ Then a third man, with a white flag and a bag of onions.
-THIRD MAN: ...I was just walking past.
+~ The door opens wider. The whole street is standing there, with white flags.
+NEIGHBOUR: ...And next door to that.
 ~ The father sits down on the floor. It's the only place without a flag. TOK. Now it has one.
 FATHER: Well... at least he can't take all of Rome.
 ~ Silence. The baby slowly turns to the window. Outside: all of Rome, shining in the night. The baby smiles.
@@ -43,7 +41,10 @@ BOSS 1: Let's go left!
 BOSS 2: Let's go right!
 ~ Two horses pull in two directions. CRACK. The chariot splits in half. Both bosses are happy.
 BOSS 1: Perfect.
-NARRATOR: Rule two. No armies at home. A general must leave his soldiers outside. And rule three, the big one. NO KINGS.
+NARRATOR: Rule two. No armies at home. A general must leave his soldiers outside.
+~ The city gate. A general goes in. A thousand big soldiers sit outside and wait, like dogs in front of a shop.
+SOLDIER: ...Is he coming back?
+NARRATOR: And rule three, the big one. NO KINGS.
 NARRATOR: The rules worked for more than four hundred years. Until him.
 ~ The baby crawls up to the board. TOK. A tiny red flag.
 
@@ -92,7 +93,7 @@ CAPTAIN: He's SO funny!
 BIG PIRATE: Aww. He forgot something.
 ~ Behind the small boat, a ship appears. Then ten. Then ships fill the whole sea. All the handkerchiefs stop.
 CAESAR: Hello.
-NARRATOR: That one really happened. Even the poems. And he wasn't joking. Every pirate he caught was executed.
+NARRATOR: That one really happened. Even the poems. And he wasn't joking. It did not end well for the pirates.
 NARRATOR: Then, in Spain, Caesar met the man who ruined his life.
 ~ A temple. A huge statue of ALEXANDER THE GREAT, very handsome, perfect hair. Caesar looks up at it. His lip shakes.
 SOLDIER: Sir? Are you crying?
@@ -146,7 +147,7 @@ JUDGE: And you?
 
 # 4. Rule one: Share the power | 60 to 59 BC
 ~ Caesar opens his front door, with a suitcase. A long line of angry men with bills. He closes the door. He climbs out of the back window. There is a line there too.
-MAN IN LINE: Hey! No pushing in!
+MAN IN LINE: Hey! Back of the line!
 ~ Caesar goes to the end of the line, and waits.
 NARRATOR: Caesar now owed so much money that he could not leave Rome. So he needed a very rich friend.
 ~ A house on fire. CRASSUS name card: RICHEST MAN IN ROME. Behind him, five hundred firemen with buckets. Nobody moves.
@@ -207,9 +208,13 @@ CAESAR: They saw it. That's enough.
 ~ Behind the trees, two huge Germans have watched everything.
 GERMAN 1: They built it. And then they broke it?
 GERMAN 2: ...Now I'm scared.
-NARRATOR: Next, he sailed to Britain. To the Romans, it was the end of the world. Some even said he went there for the pearls.
-~ A beach. Rain. Caesar holds one very small, grey pearl. A Briton painted blue looks at him.
-BRITON: You came in summer. Lucky you.
+NARRATOR: Next, he sailed to Britain. To the Romans, it was the end of the world.
+~ A beach. Heavy rain. A Briton, painted blue, looks at them.
+SOLDIER: Excuse me. Where is the sun?
+BRITON: The what?
+~ TOK. Caesar puts a tiny red flag in the sand. The rain washes it away. He takes out his scroll.
+CAESAR: "O Britain. You are wet."
+SOLDIER: I liked the wet part.
 CAESAR: Everybody back on the ships.
 ~ The music stops. The colours go cold.
 NARRATOR: In Rome, the book made him a star. But the book left something out. Whole towns were destroyed. Ancient writers said a million people died, and another million were made slaves. Those numbers are probably too high. But Gaul never forgot.
@@ -234,10 +239,14 @@ CAESAR: Around US.
 SOLDIER: And if somebody goes around THEM, sir?
 ~ Caesar slowly picks up the shovel again.
 NARRATOR: So the Romans were around the Gauls. And the Gauls were around the Romans.
-~ Both sides attack. Caesar turns left. Turns right. Turns left. In the worst moment, he puts on his bright red cloak and rides in, so everyone can see him.
+~ Both sides attack at the same time.
+SOLDIER: Which way do we face, sir?
+CAESAR: Yes.
+~ In the worst moment, he puts on his bright red cloak and rides in, so everyone can see him.
 SOLDIERS: It's HIM!
 NARRATOR: Caesar won. The leader of Gaul gave up, to save his people. Six years later, he was killed in Rome.
 ~ Quiet. His sword lies on the ground.
+~ The map. TOK. A tiny red flag on Gaul.
 NARRATOR: All of Gaul now belonged to Rome. But the soldiers? The soldiers belonged to Caesar.
 
 # 7. Rule two: No armies at home | 53 to 49 BC
@@ -284,6 +293,10 @@ POMPEY: Relax. I just stamp my foot, and soldiers jump out of the ground.
 ~ A small note: HE REALLY SAID THIS. He stamps. Everyone waits. He stamps again. A worm comes out.
 SENATOR: Can it hold a sword?
 ~ Cut. Pompey and the Senate run for the ships, with vases, chairs, and the worm.
+~ The city gate. Caesar's soldiers stop and sit down outside, like always.
+CAESAR: No, no. Today you can come in.
+SOLDIER: ...INSIDE?!
+~ They run in, like happy dogs.
 NARRATOR: Pompey sailed away to Greece. He had hundreds of ships. So all he needed was one good man, to guard the sea.
 ~ A big ship. A man turns around slowly. Heroic music. Name card: BIBULUS. OH NO.
 BIBULUS: This time, NOTHING gets past me.
@@ -298,7 +311,8 @@ CAESAR: LOOK at them.
 HANDSOME RIDER: NOT THE FACE!
 ~ They all turn around, with their hands over their faces.
 NARRATOR: That was the plan. And it worked. Pompey took off his general's clothes, and ran.
-~ Caesar's muddy soldiers walk into the empty camp. They find the cake. They look at each other. They sit down and eat it.
+~ Caesar's muddy soldiers walk into the empty camp. They find the cake: "WELL DONE US".
+SOLDIER: ...It has our name on it.
 NARRATOR: And in the losing army, Caesar found somebody. Brutus. The nice boy with the book. He had fought against him. And Caesar did something nobody expected. He forgave him.
 CAESAR: Come home. We're family.
 ~ They hug. It's a little too long. Brutus looks at us, over Caesar's shoulder.
@@ -360,6 +374,8 @@ CLERK: ...And when does the emergency end?
 CAESAR: What emergency?
 NARRATOR: He got a golden chair. He got his own temple. And when the whole Senate came to honour him, he did not even stand up.
 ~ All the old senators bow. Caesar lifts one finger, without looking.
+SENATOR: Is he sick?
+CAESAR: No. Comfortable.
 NARRATOR: And THAT was too much. You can break the law in Rome. But stand UP. So people started to whisper. Does he want to be king?
 ~ Then, a festival. A man runs through the crowd, almost naked. Card: CAESAR'S BEST FRIEND. NO TROUSERS.
 NARRATOR: His best friend ran up to him. Almost naked. That was normal. It was that kind of festival. And he had a crown.
@@ -416,7 +432,7 @@ BRUTUS: Romans! You are FREE!
 ~ An empty street. One shutter closes. Then all the shutters close. The duck from the Rubicon walks past.
 NARRATOR: They had a perfect plan for killing Caesar. They had no plan for the afternoon.
 THIN SENATOR: So... who is the boss now?
-~ Sixty men look at each other. Then at the floor.
+~ Silence. Then, very slowly, sixty hands go up.
 NARRATOR: Then they opened Caesar's will. He left money to every single citizen of Rome.
 CITIZEN: He gave ME money?
 ~ The crowd slowly turns to the killers' houses. Torches light up, one by one.
