@@ -1,6 +1,6 @@
 // ================= 1951: the man in pyjamas, bye Britain, the chair spins =================
 {
-const S=(t,ids,x,y,f,to,s=78,w=760)=>speak(t,ids,x,y,f,to,s,.35,w);
+const S=(t,ids,x,y,f,to,s=78,w=760)=>gone20(t,ids[0])||speak(t,ids,x,y,f,to,s,.35,w);
 crd('f7+1.2',2.6,'ir','MOHAMMAD MOSSADEGH','Prime minister of Iran',1400,960,'#8a4a58');crd('f4',1.1,'gb','A BRITISH MAN','buying oil',1500,960,'#6a2f33');crd('f5+.1',1.2,'ir','THE OLD KING','1901, bad at shopping',470,960,'#1f6a4a');crd('tru+.03',1.15,'us','HARRY S. TRUMAN','US President',480,960,'#2d4a78');crd('spin+1.35',2.0,'us','DWIGHT D. EISENHOWER','new US President, 1953',480,985,'#2d4a78');
 // a sea of oil under his feet
 const under=t=>{pl('day',t);c.fillStyle='#8a5f36';c.fillRect(-300,620,2520,700);sh('M-60,610 C400,596 1400,622 1980,604 L1980,690 L-60,690Z','#d79d55',{b:10,e:15,w:3.4});for(let i=0;i<26;i++){c.fillStyle=i%2?'#7a5230':'#9c6f42';c.fill(E((i*173)%1920,700+(i*37)%50,20+i%4*6,10))}let d='M-60,790';for(let i=0;i<=12;i++)d+=` Q${-60+i*170+42},${770+8*Math.sin(t*2+i)} ${-60+i*170+85},${790} T${-60+(i+1)*170},790`;sh(d+' L2100,1200 L-60,1200Z','#15131a',{b:14,e:20,s:'rgba(120,110,160,.35)',w:4});for(let i=0;i<9;i++){c.fillStyle='rgba(150,140,190,.16)';c.fill(E((i*251+t*30)%2000,850+(i*53)%200,120,9))}};

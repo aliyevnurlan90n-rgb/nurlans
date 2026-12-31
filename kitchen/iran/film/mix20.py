@@ -111,6 +111,7 @@ L='''20|pen+.1|f_writing-pencil-tick|.3
 23|k3-.32|g_doorOpen_1|.45
 23|k3+.2|f_foley-paper-touch|.3
 23|k4+1.0|f_mechanical-latch-heavy|.45
+23|fly-.55|f_whoosh-fast-hard|.5
 23|fly|g_airplane-1|.45|2
 23|fly+.05|f_whoosh-fast-hard|.4
 23|home|g_typewriter-1|.3|.7

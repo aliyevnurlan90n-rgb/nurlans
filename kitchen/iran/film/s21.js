@@ -1,6 +1,6 @@
 // ================= 1911: the nice American =================
 {
-const S=(t,ids,x,y,f,to,s=78,w=760)=>speak(t,ids,x,y,f,to,s,.35,w);
+const S=(t,ids,x,y,f,to,s=78,w=760)=>gone20(t,ids[0])||speak(t,ids,x,y,f,to,s,.35,w);
 const flagS=(x,y,k)=>{ink(`M${x},${y} l0,${-120*k}`,6*k);c.save();c.translate(x,y-120*k);c.scale(.8*k,.8*k);FL9.us();c.restore()};
 crd('d1+.45',1.3,'us','AN AMERICAN','just visiting',560,985,'#2d4a78');crd('d3+1.9',2.1,'us','MORGAN SHUSTER','good with money',1330,985,'#2d4a78');crd('e2',1.2,'ir','A RICH MAN','never heard of tax',1470,985,'#6a3a78');
 // people give him flowers, tea, a carpet
