@@ -1,5 +1,5 @@
 import re,html
-p='caesar_script_v6.txt';s=open(p).read()
+p='caesar_script_v7.txt';s=open(p).read()
 e=html.escape;out=[];cur=None;T=0;D=0;tab=[]
 def end():
     global cur
@@ -46,12 +46,13 @@ F=[("The talking baby and the twenty coins","Our own joke","Invented, and the na
 ("Did not stand up for the Senate; the crown refused, paid claps","Suetonius 78-79; Plutarch 60-61",""),
 ("“Are you asleep, Brutus?”","Plutarch 62; Brutus 9",""),
 ("Calpurnia's dream, Decimus, the letter, 23 wounds, one deadly","Plutarch 63-66; Suetonius 81-82",""),
+("The man with the bill; bargaining with the pirates","Our own jokes","The debts, the offer of fifty and the money in the will are real."),
 ("The soldiers waiting at the gate like dogs; sixty hands going up","Our own jokes","The rule itself is real: a general could not bring his army into Rome."),
 ("Dictator for ten years, then for life", "Wikipedia, Dictator perpetuo","It happened in 46 and 44 BC."),
 ("The will: money for every citizen","Suetonius 83",""),]
 f=''.join(f'<tr><td>{e(a)}</td><td>{e(b)}</td><td>{e(c)}</td></tr>' for a,b,c in F)
 h=f'''<meta charset=utf8><style>@page{{size:A4;margin:17mm 16mm}}body{{font:11pt/1.45 "DejaVu Sans",Arial;color:#1c1c1c}}h1{{font-size:23pt;margin:0 0 4px}}h2{{font-size:14.5pt;margin:20px 0 7px;padding-bottom:3px;border-bottom:2px solid #a3262a;break-after:avoid}}h2 span{{float:right;font-size:10pt;font-weight:400;color:#777;padding-top:5px}}p{{margin:0 0 6px;break-inside:avoid}}.s{{color:#6a6a6a;font-style:italic;font-size:9.6pt;padding-left:9px;border-left:3px solid #ddd}}.l b{{font-size:8.6pt;color:#a3262a;margin-right:4px}}.n b{{color:#888}}table{{border-collapse:collapse;width:100%;font-size:8.8pt}}td,th{{text-align:left;vertical-align:top;padding:3px 7px 3px 0;border-bottom:1px solid #ddd}}tr{{break-inside:avoid}}.pb{{break-before:page}}</style>
-<h1>Julius Caesar: The Man Who Broke Rome</h1><p>Script, version 6. Only seven people to remember: Caesar, Bibulus, Brutus, Crassus, Pompey, Cleopatra and, at the end, Octavian. {W:,} spoken words. About {round(clock/60)} minutes.</p><p class=s>Grey text is what you see. Everything else is spoken.</p>{''.join(out)}
+<h1>Julius Caesar: The Man Who Broke Rome</h1><p>Script, version 7. Only seven people to remember: Caesar, Bibulus, Brutus, Crassus, Pompey, Cleopatra and, at the end, Octavian. {W:,} spoken words. About {round(clock/60)} minutes.</p><p class=s>Grey text is what you see. Everything else is spoken.</p>{''.join(out)}
 <h2 class=pb>Time plan</h2><table><tr><th>Chapter<th>Starts<th>Length</tr>{rows}</table><p class=s>An estimate: 165 words a minute, plus time for the pictures.</p>
 <h2>What is true, and where it comes from</h2><p>Suetonius and Plutarch wrote about 150 years after Caesar, so some of these are old stories and nobody can prove them. Most conversations are invented jokes around a true event.</p><table><tr><th>In the film<th>Source<th>Note</tr>{f}</table>'''
 open('/tmp/claude-0/s/811571991243/scratchpad/caesar/s.html','w').write(h);print(W,clock/60);[print(t) for t in tab]
