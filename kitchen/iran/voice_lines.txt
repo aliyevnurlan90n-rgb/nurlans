@@ -24,10 +24,10 @@
 024	KING	DONE!
 025	CARPET SELLER	You didn't even pretend to walk away!
 026	NARRATOR	Plus sixteen percent of the profit. Which, for seven years, was sixteen percent of sand.
-027	NARRATOR	In 1908, the bosses in London said stop.
-028	ASSISTANT	"Stop. Come home. Stop."
-029	DRILLER	Come home... stop?
-030	DRILLER	Then we stop coming home. Keep drilling!
+27	NARRATOR	In 1908, London told the oil hunters to give up.
+28	ASSISTANT	Boss! London says stop digging!
+29	DRILLER	Did London say please?
+30	DRILLER	Keep digging.
 031	NARRATOR	His actual reply was considerably more British.
 032	DRILLER	"The instructions you say you are sending me may be modified by the fact that oil has been struck, so on receipt of them I can hardly act on them."
 033	NARRATOR	The company is still around. It's called BP.
@@ -47,7 +47,7 @@
 047	OIL MAN	No.
 048	MINISTER	Why not?
 049	OIL MAN	You'd be upset.
-050	NARRATOR	In 1950, it paid the British government more than twice what it paid Iran. Then Iran got a prime minister who was already upset. Mohammad Mossadegh. Clever, stubborn, popular, and usually working from bed.
+50	NARRATOR	In 1950, it paid the British government more than twice what it paid Iran.
 051	BRITISH MAN	Is he wearing pyjamas?
 052	AMERICAN	Don't mention it.
 053	BRITISH MAN	They're pink.
@@ -57,7 +57,7 @@
 057	AMERICAN	Don't.
 058	BRITISH MAN	...PYJAMAS!
 059	MOSSADEGH	Turn the light off when you leave.
-060	NARRATOR	In 1951, Iran took over its own oil business. Britain's warships scared the buyers away, and Iran's money ran short. Then Britain went to see its big friend.
+60	NARRATOR	In 1951, Iran took over its own oil business.
 061	BRITAIN	He stole our oil!
 062	AMERICA	From where?
 063	BRITAIN	...Iran.
@@ -261,3 +261,12 @@
 261	YOUNG WOMAN	Hi. I think my family ordered a carpet?
 262	YOUNG WOMAN	It's beautiful. ...Is it finished?
 263	CARPET SELLER	Thursday.
+301	ASSISTANT	...No.
+302	ASSISTANT	Boss! London says it was THEIR idea!
+303	REZA SHAH	No. That's hungry.
+304	OIL MAN	Handling fee.
+305	NARRATOR	Then Iran got a prime minister who was already upset. Mohammad Mossadegh. Clever, stubborn, popular, and usually working from bed.
+306	BUYER	Hello! One oil, please!
+307	BUYER	...I'm just here for a swim.
+308	NARRATOR	Britain's warships scared the buyers away, and Iran's money ran short.
+309	NARRATOR	Then Britain went to see its big friend.

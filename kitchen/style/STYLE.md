@@ -126,3 +126,10 @@ Pictures
 - Wide places full of small people, joke signs in the background. Plain white picture for explaining.
 - A quarter of the shots are maps: dark blue sea, satellite land, flat strong country colours, white borders, big arrows, little leaders and soldiers walking on them. No faces on countries.
 - Our tools: iran/film/up9.js (places, crowds sen9 aud9, marching mar9, map9, calm camera), cutc.js counts cuts, mix9.py prints the music numbers.
+
+## User review of the Iran first part (keep for every film)
+- MUSIC: childish tunes (Monkeys, Duck, Carefree, Bumbly) = "terrible". Use sneaky detective / spy / jazz pieces. Heard in his 25-minute film and also in our free library: Investigations 26 s (angry crowd talk), Infados 14 s (map, then money trouble), Thinking Music 12 s (silly horse scene), Fast Talkin 47 s (battle plan speech), Dances and Dames 14 s (being tricked), Constance 22 s (danger, weaker match). One piece runs through a whole scene, 15-40 s.
+- MOUTHS: his almost never move. Ours are now held shapes (end of `look9.js`), wide open only in a shout.
+- Every new person gets a card that says WHO and WHAT, also side characters (oil man, helper).
+- No body parts pasted over a figure (prince's uniform). Things people do must be shown: hands take the blanket, then pull it.
+- Maps: no modern borders, empires as one solid shape. Very simple sentences.

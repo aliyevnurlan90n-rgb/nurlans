@@ -13,3 +13,5 @@ if(typeof GW!=='undefined'){
  map9=(m,dk=0)=>put(lay('mpC'+m.k+dk,1920,1080,0,0,1.6,()=>{calm9(vis9(m).map(n=>cty9(m,n)),m.Y);if(dk){c.fillStyle='rgba(8,12,40,.6)';c.fillRect(0,0,1920,1080)}}));
 }
 const one9=(m,n,q)=>uni9(m,[n],q,n); // one country, raised
+// calm mouths, like the reference: a few clear open / closed shapes, held, never fluttering. Wide open only in a shout.
+if(window.MO&&typeof TL!=='undefined'){const xs={};for(const l of TL.L)xs[l.id]=l.x;for(const k in MO){const v=MO[k],big=/[A-Z]{4,}|!$/.test(xs[k]||''),n=3;let o='',p=-1;for(let i=0;i<v.length;i+=n){const g=[...v.slice(i,i+n)].map(Number),m=g.reduce((a,b)=>a+b,0)/g.length;let q=m<.8?0:m<1.7?1:2;if(big&&m>1.5)q=3;if(q===p&&q)q=q===3?2:q===2?1:2;p=q;o+=String(q).repeat(g.length)}if(!big)o=o.slice(0,-1)+'0';MO[k]=o}}
