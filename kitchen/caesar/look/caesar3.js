@@ -15,6 +15,28 @@ function wreath({n=9,l=104,w=30,sp=30,dy=0,c1='#ecc24e',c2='#cf9f34',bow=1,gem=0
   const N=[[262,486],[268,350],[440,322],[560,372]],F=[[680,424],[664,396],[636,384],[612,384]];
   return `<g transform="rotate(${rot} 470 400)">${bow?`<path d="M268,${476+dy} C236,${498+dy} 218,${540+dy} 214,${590+dy} L240,${574+dy} L252,${600+dy} C254,${556+dy} 266,${520+dy} 284,${492+dy}Z M262,${470+dy} C226,${474+dy} 190,${500+dy} 172,${540+dy} L200,${538+dy} L204,${562+dy} C218,${526+dy} 246,${500+dy} 278,${488+dy}Z" fill="#a3242c"/>${ln(`M262,${470+dy} C226,${474+dy} 190,${500+dy} 172,${540+dy} L200,${538+dy} L204,${562+dy} C218,${526+dy} 246,${500+dy} 278,${488+dy}`,5)}${ln(`M256,${492+dy} C230,${516+dy} 218,${550+dy} 214,${590+dy} L240,${574+dy} L252,${600+dy} C254,${556+dy} 266,${520+dy} 284,${492+dy}`,5)}`:''}
   ${row(F,2,.72)}${row(N,n,1)}${gem?`<circle cx="614" cy="${376+dy}" r="24" fill="#e3b740"/><circle cx="614" cy="${376+dy}" r="13" fill="#a3242c"/><circle cx="609" cy="${371+dy}" r="4" fill="#f3b9a9"/>${ln(`M590,${376+dy} a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0`,5)}`:''}</g>`}
+const EAR=`<path d="M372,470 C336,430 290,452 294,508 C298,562 340,596 372,572Z" fill="#f2d3bb"/><path d="M356,486 C332,470 314,484 318,514 C322,540 342,548 350,540 C338,520 344,500 356,486Z" fill="#d99c7c" opacity=".7"/>${ln('M372,470 C336,430 290,452 294,508 C298,562 340,596 372,572',5.5)}`;
+// open crown like the marble statues: two branches from behind the ears, open over the forehead, curly hair and fringe
+function openCrown({n=6,l=112,w=30,sp=36,brow=1}={}){
+  const O=[[306,470],[282,430],[277,384],[288,336],[312,292],[350,256],[400,229],[454,213],[508,208],[560,217],[604,240],[638,274],[657,318]];
+  const I=[[618,322],[580,320],[542,324],[504,322],[466,328],[430,334],[404,358],[392,392],[386,428],[368,452],[336,458]];
+  const arc=(a,b)=>{const q=(Math.hypot(b[0]-a[0],b[1]-a[1])*.74).toFixed(1);return `A${q},${q} 0 0 1 ${b[0]},${b[1]}`};
+  // fringe: pointed locks brushed forward
+  const lock=(a,b)=>{const mx=(a[0]+b[0])/2,my=(a[1]+b[1])/2,dx=b[0]-a[0],dy=b[1]-a[1],L=Math.hypot(dx,dy),nx=dy/L*-1,ny=dx/L,h=16,tx=mx-nx*h+(dx<0?9:0),ty=my-ny*h;
+    return `Q${(a[0]+tx)/2-nx*7},${(a[1]+ty)/2-ny*7} ${tx},${ty} Q${(b[0]+tx)/2+nx*3},${(b[1]+ty)/2+ny*3} ${b[0]},${b[1]}`};
+  const H2=[O[O.length-1],...I];
+  const d='M'+O[0]+O.slice(1).map((q,i)=>arc(O[i],q)).join(' ')+I.map((q,i)=>lock(H2[i],q)).join(' ')+'L'+O[0]+'Z';
+  const C=[[318,420,1,-62],[322,372,1,-52],[362,410,.9,-60],[346,322,1.05,-40],[374,362,1,-42],[392,284,1.1,-26],[414,318,1,-18],[446,254,1.1,-10],[462,298,1.05,0],[506,250,1.1,4],[516,296,1.05,14],[562,262,1.05,20],[568,300,.95,26],[608,292,.95,42]];
+  const curl=([x,y,k,a])=>`<g transform="translate(${x} ${y}) rotate(${a}) scale(${k})"><path d="M-27,8 C-16,-16 10,-18 26,2 C12,-6 -6,-4 -27,8Z" fill="#735c4c"/>${ln('M-28,10 C-14,-6 10,-8 27,5 C28,12 24,17 18,18',3.4,'#1d1410')}</g>`;
+  const bz=(p,t,i)=>{const u=1-t;return u*u*u*p[0][i]+3*u*u*t*p[1][i]+3*u*t*t*p[2][i]+t*t*t*p[3][i]};
+  const branch=(p,n,k)=>{let s='',b='';for(let i=0;i<n;i++){const t=i/n,x=bz(p,t,0),y=bz(p,t,1),a=Math.atan2(bz(p,t+.02,1)-y,bz(p,t+.02,0)-x)*57.3,L=l*k*(1-.12*t);
+    s+=leaf(x,y,a-sp,L,w*k,'#cf9f34')+leaf(x,y,a+sp,L,w*k,'#cf9f34')+(i===n-1?leaf(x,y,a,L*1.1,w*k,'#ecc24e'):leaf(x,y,a+(i%2?9:-9),L*.92,w*k*.9,'#ecc24e'));
+    b+=`<circle cx="${x+4}" cy="${y-2}" r="${11*k}" fill="#f3d26a" stroke="${INK}" stroke-width="4"/>`}return s+b};
+  return `<g>${branch([[668,392],[690,330],[668,262],[616,206]],4,.66)}</g>
+  <path d="${d}" fill="#43332a"/>${C.map(curl).join('')}${ln(d,5)}${EAR}
+  ${ln('M452,372 C500,362 560,362 612,370',3.2,'#b9724c')}
+  ${brow?`<path d="M428,400 C456,376 510,378 542,398 L540,410 C508,396 462,394 434,411Z M572,402 C592,384 628,382 650,394 L649,405 C628,396 596,398 578,412Z" fill="#33261f"/>`:''}
+  ${branch([[284,488],[262,384],[334,290],[474,236]],n,1)}`}
 function caesar(o={}){
   const {px=13,py=-6,mouth='M546,584 C558,574 584,573 600,582'}=o;
   const up=[[286,424,-142],[284,398,-124],[298,372,-108],[324,350,-95],[360,334,-84],[402,324,-74],[448,322,-64],[496,326,-54],[544,336,-44],[588,352,-33]];
@@ -49,18 +71,18 @@ function caesar(o={}){
   <path d="${HEAD}" fill="#f2d3bb"/>
   <g clip-path="url(#cH)">
    <path d="${HEAD}" fill="none" stroke="#b9724c" stroke-width="46" opacity=".34" filter="url(#b14)"/>
-   <path d="M280,200 L660,200 L660,384 C560,356 420,350 366,396 C376,440 366,470 356,500 C340,540 310,520 280,480Z" fill="#43332a"/>
-   ${o.crown?HAIR:''}${ln('M366,396 C376,440 366,470 356,500',4)}
+   ${o.crown===openCrown?'':`<path d="M280,200 L660,200 L660,384 C560,356 420,350 366,396 C376,440 366,470 356,500 C340,540 310,520 280,480Z" fill="#43332a"/>
+   ${o.crown?HAIR:''}${ln('M366,396 C376,440 366,470 356,500',4)}`}
   </g>
   ${ln(HEAD,7)}
   <!-- ear -->
-  <path d="M372,470 C336,430 290,452 294,508 C298,562 340,596 372,572Z" fill="#f2d3bb"/><path d="M356,486 C332,470 314,484 318,514 C322,540 342,548 350,540 C338,520 344,500 356,486Z" fill="#d99c7c" opacity=".7"/>${ln('M372,470 C336,430 290,452 294,508 C298,562 340,596 372,572',5.5)}
+  ${EAR}
   <!-- eyes: round, the crown cuts off the top -->
   <g fill="#fff" stroke="${INK}" stroke-width="5"><ellipse cx="484" cy="430" rx="47" ry="46"/><ellipse cx="609" cy="432" rx="37" ry="43"/></g>
   <circle cx="${484+px}" cy="${436+py}" r="13" fill="${INK}"/><circle cx="${609+px*.75}" cy="${437+py}" r="12" fill="${INK}"/>
   <!-- heavy lids: bored -->
   <path d="M434,434 C434,366 534,366 534,430 C504,416 464,418 434,434Z M569,430 C570,372 648,374 648,430 C628,418 590,418 569,430Z" fill="#e3b797"/>
-  <g clip-path="url(#cH)"><path d="M392,398 C460,390 580,396 670,430 L670,440 C590,422 480,414 392,424Z" fill="#b9724c" opacity=".4" filter="url(#b6)"/></g>
+  ${o.crown===openCrown?'':`<g clip-path="url(#cH)"><path d="M392,398 C460,390 580,396 670,430 L670,440 C590,422 480,414 392,424Z" fill="#b9724c" opacity=".4" filter="url(#b6)"/></g>`}
   ${ln('M433,434 C464,417 504,416 535,430 M568,431 C590,418 628,418 649,431',6)}
   <path d="M452,490 C470,499 498,499 514,489 M592,488 C606,493 622,492 632,486" fill="none" stroke="#b9724c" stroke-width="4" stroke-linecap="round"/>
   <!-- the nose: long and Roman -->
@@ -75,4 +97,4 @@ function caesar(o={}){
   ${o.crown?o.crown():`${up.map(([x,y,a],i)=>leaf(x,y+16,a,168-Math.abs(5-i)*4,44,i%2?'#cf9f34':'#c4932b')).join('')}
   ${lo.map(([x,y,a],i)=>leaf(x,y,a,122-i*1.5,39,'#ecc24e')).join('')}`}
   </g></g>`}
-if(typeof module!=='undefined')module.exports={caesar,wreath};
+if(typeof module!=='undefined')module.exports={caesar,wreath,openCrown};

@@ -83,4 +83,4 @@ The traced lines are a GUIDE under our own drawing, not the finished face: raw l
 Napoleon is simple and funny, Hannibal is handsome and detailed. What makes him work:
 - 6-8 big clear shapes, flat colours, one soft inner shadow along the edges. No fold shading, no realistic skin.
 - Hat wider than the body and pulled down over round white eyes; tiny pupils rolled sideways and up; very small sad mouth; big ear; no neck; short squashed face.
-Our Caesar: `caesar/look/caesar3.js` (v1 and v2 were too handsome). His own things: a gold leaf crown that is too big, long Roman nose, white toga, red cape with a gold pin.
+Our Caesar (user chose the bored one, crown changed to the open statue crown): `caesar({crown:openCrown})` in `caesar/look/caesar3.js`, picture `caesar_v4.png` (v1 and v2 were too handsome). His own things: open gold laurel crown like the marble statues (two branches from behind the ears), short wavy hair with a fringe, long Roman nose, white toga, red cape with a gold pin.
