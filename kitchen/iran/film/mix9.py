@@ -3,14 +3,15 @@ import re,json,sys,os,subprocess,numpy as np,soundfile as sf
 from scipy.signal import resample_poly
 H=os.path.dirname(os.path.abspath(__file__));P=os.environ['P'];B=H+'/../../sfx/bank/';SR=48000
 W=json.load(open(H+'/warp.json'));w=lambda t:float(np.interp(t,W['D'],W['R']))
-O1=round(w(62.8)*30)/30   # the opening is cut just before its old fade to black
-TL={};OFF={1:0};o=O1
+# opening = part 0 (new, tl0.js) with the old presents scene (17.35-22.62) inside it, then the old opening from 26.0 on
+TL={0:json.JSONDecoder().raw_decode((lambda q:q[q.index('{'):])(open(H+'/tl0.js').read()))[0]};P0=round(TL[0]['dur']*30)/30;F_=lambda t:round(w(t)*30)/30
+O1=P0+(1988/30-F_(26));OFF={0:0,1:0};o=O1
 for p in range(2,14):
     s=open(f'{H}/tl{p}.js').read();TL[p]=json.JSONDecoder().raw_decode(s[s.index('{'):])[0]
     OFF[p]=o;n=os.popen(f"ffprobe -v error -select_streams v -show_entries stream=nb_frames -of csv=p=0 {P}/fin/{p}.mp4 2>/dev/null").read().strip();o+=int(n)/30 if n.isdigit() else round(TL[p]['dur']*30)/30
 TOT=o;NS=int(TOT*SR)+SR//10
 def T(p,a):
-    if p==1:return w(a)
+    if p==1:return TL[0]['M']['old1']+w(a)-F_(17.35) if 17.35<=a<=22.62 else P0+w(a)-F_(26) if a>=25.9 else None
     if isinstance(a,str):
         m=re.match(r'^([^+-]+)([+-].*)?$',a);M=TL[p]['M'];a=M.get(m[1],M.get(m[1]+'a'));assert a is not None,(p,m[1]);a+=float(m[2] or 0)
     return OFF[p]+a
@@ -22,15 +23,18 @@ def S(n,mx=None,rate=1.0):
     if mx:x=x[:int(mx*SR)].copy();f=min(len(x),int(.06*SR));x[-f:]*=np.linspace(1,0,f)
     C[k]=x/(np.abs(x).max()+1e-9);return C[k]
 def ad(p,t,n,g=.3,mx=None,rate=1.0):
+    if T(p,t) is None:return
     x=S(n,mx,rate)*g;i=max(0,int(T(p,t)*SR));x=x[:max(0,NS-i)];A[i:i+len(x)]+=x
 def bed(p,n,a,b,g):
-    a,b=T(p,a),T(p,b);x=S(n);N=int((b-a)*SR);x=np.tile(x,N//len(x)+1)[:N].copy();f=int(.25*SR);x[:f]*=np.linspace(0,1,f);x[-f:]*=np.linspace(1,0,f);i=int(a*SR);A[i:i+N]+=x*g
+    a,b=T(p,a),T(p,b)
+    if a is None or b is None:return
+    x=S(n);N=int((b-a)*SR);x=np.tile(x,N//len(x)+1)[:N].copy();f=int(.25*SR);x[:f]*=np.linspace(0,1,f);x[-f:]*=np.linspace(1,0,f);i=int(a*SR);A[i:i+N]+=x*g
 # ---- opening effects: the old list from mix.py
 src=open(H+'/mix.py').read();a=src.index('# operations room');b=src.index('# music by Kevin');ns={'ad':lambda t,*k,**q:ad(1,t,*k,**q),'bed':lambda n,a,b,g:bed(1,n,a,b,g)}
 exec(src[a:b],ns)
 # ---- labels, pins, arrows, name cards of parts 2-13 (list made by ev9.js)
 EV=json.load(open(P+'/ev.json'));quiet=[(8,14.8,22.9),(9,37.3,67.1),(12,0,52),(12,53.9,107),(12,138,172),(13,0,105)]
-for p in range(2,14):
+for p in [0,*range(2,14)]:
     q=lambda t:any(a==p and b<=t<c for a,b,c in quiet);last={}
     for e in sorted(EV[str(p)]['ev'],key=lambda e:float(e.split()[1])):
         k,t=e.split();t=float(t)
@@ -43,7 +47,26 @@ for p in range(2,14):
     for t in EV[str(p)]['card']:
         ad(p,t,'f_foley-card-slide',.10 if q(t) else .22,.35)
 # ---- every action a small sound: part|mark|sound|loudness|length|speed
-L='''2|24+.2|g_cash-1|.3
+L='''0|slam|f_impact-heavy-hard|.7|.9
+0|slam+.02|g_impactWood_heavy_001|.5
+0|h1-.05|g_gasp-1|.15
+0|shoes|g_crickets-1|.2|1.1
+0|h4+.75|f_whoosh-fast-hard|.25
+0|h5|g_ground_slam-1|.35|.8
+0|away|g_footstep_wood_001|.4
+0|away+.13|g_footstep_wood_002|.4
+0|away+.27|g_footstep_wood_003|.4
+0|away+.4|g_footstep_wood_001|.4
+0|away+.55|g_footstep_wood_002|.35
+0|y67|f_celebration-popper|.25
+0|drop-.15|f_whoosh-fast-hard|.4
+0|drop+.34|g_ground_slam-2|.7|1.2
+0|drop+.36|g_impactWood_heavy_002|.4
+0|drop+.5|f_celebration-applause-small|.2|2.2
+0|drop+.45|f_celebration-popper|.35
+0|h10+.75|g_ding-2|.25
+0|h12+1.4|f_whoosh-slow-soft|.2
+2|24+.2|g_cash-1|.3
 2|27+4|g_typing-1|.12|1.2
 2|gush|f_bass-rumble-medium|.35|2.4
 2|gush+.1|g_splash-1|.35
@@ -286,20 +309,17 @@ for l in L.split('\n'):
     q=l.split('|');ad(int(q[0]),q[1],q[2],float(q[3]),float(q[4]) if len(q)>4 else None,float(q[5]) if len(q)>5 else 1.0)
 bed(12,'g_clock_tick-1','gen','end-.3',.10);bed(11,'g_clock_tick-1','cut+1','row',.05);bed(13,'g_campfire-1','night','port',.03)
 # ---- music, all Kevin MacLeod (incompetech.com, CC BY 4.0): track|from|to|start second|loudness
-MU='''Covert_Affair|1:.35|1:13.6|20|.05
-Bumbly_March|1:13.62|1:18.7|20|.05
-Sneaky_Snitch|1:18.72|1:27.88|0|.05
-Digya|1:28.0|1:33.0|0|.045
-Digya|1:33.75|1:36.95|0|.055|R
-Digya|1:37.3|1:42.4|6|.05
-Desert_City|1:42.45|1:49.6|0|.05
-Heroic_Age|1:49.62|1:56.6|0|.045
-Fast_Talkin|1:56.7|2:23-.1|6|.05
-Bumbly_March|2:24-.05|2:27-.1|28|.045
-Minima|2:27|2:32-.15|0|.045
+MU='''Investigations|0:.3|0:shoes|0|.05
+Sneaky_Snitch|0:away|0:y67|0|.055
+Monkeys_Spinning_Monkeys|0:y67|0:h13-.55|0|.052
+Exotic_Battle|1:26.0|1:33.0|0|.052
+Exotic_Battle|1:33.75|1:36.95|0|.055|R
+Digya|1:37.3|1:56.6|0|.05
+Fluffing_a_Duck|1:56.7|2:23-.1|0|.052
+Bumbly_March|2:24-.05|2:32-.15|20|.048
 Kool_Kats|2:33a|2:s2|0|.05
 Five_Armies|2:s2|2:39-.1|0|.045
-Fluffing_a_Duck|2:39-.1|2:43-.1|0|.05
+Outfoxing_the_Fox|2:39-.1|2:43-.1|0|.05
 Digya|2:swap|3:46-.1|0|.045
 Carefree|3:half|3:bed|0|.045
 Monkeys_Spinning_Monkeys|3:bed|3:57-.1|0|.043
@@ -390,9 +410,10 @@ print('music',round(sum(L_)/TOT*100),'% pieces',len(Q),'per min',round(len(Q)/TO
 def voice(t,f,k=1):
     x,r=sf.read(f);x=x if x.ndim==1 else x.mean(1);g=np.gcd(r,SR);x=resample_poly(x,SR//g,r//g);q=np.abs(x);x=x*(.115/np.sqrt((x[q>.05*q.max()]**2).mean()));x=np.tanh(x*1.4)/1.4*k;i=int(t*SR);x=x[:NS-i];Vo[i:i+len(x)]+=x;dk[max(0,i-2400):i+len(x)]=.5
 s=open(H+'/tl.js').read()
-for l in json.loads(s[len('const TL='):s.index(';window.MO')])['L']:voice(w(l['a']),f"{P}/tvo/{l['id']}.wav",1.2 if l['id'] in('g1','g2') else 1)
+for l in json.loads(s[len('const TL='):s.index(';window.MO')])['L']:
+    if T(1,l['a']) is not None and l['id'] not in('n1','a2'):voice(T(1,l['a']),f"{P}/tvo/{l['id']}.wav",1.2 if l['id'] in('g1','g2') else 1)
 for p in TL:
-    for l in TL[p]['L']:voice(OFF[p]+l['a'],f"{P}/tv9/{l['id']}.wav")
+    for l in TL[p]['L']:voice(OFF[p]+l['a'],f"{P}/tv9/{l['id']}.wav",1.2 if l['id'] in('h1','h5','h8') else 1)
 k=9600;cs=np.cumsum(np.pad(dk,(k//2,k//2),'edge'));dk=(cs[k:]-cs[:-k])/k;dk=dk[:NS]
 os.makedirs(P+'/snd',exist_ok=True)
 for nm,X in(('music',A[:len(dk)]*dk*.85+Vo[:len(dk)]+Mu[:len(dk)]*(.8+(dk-.5)*.4)),('nomusic',A[:len(dk)]*dk*.85+Vo[:len(dk)])):

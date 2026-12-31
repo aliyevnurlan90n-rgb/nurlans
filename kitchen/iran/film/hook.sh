@@ -1,0 +1,5 @@
+# P=.. bash hook.sh : renders part 0 and the old opening, joins them to $P/fin/1.mp4
+cd "$(dirname $0)"; OUT=$P/fin/0 N=4 node r9.js 0 film > $P/fin_0.log 2>&1; ffmpeg -v error -y -f concat -i $P/fin/0/p.txt -c copy $P/fin/0.mp4
+[ "$1" = all ] && OUT=$P/op node r.js film > $P/op.log 2>&1 && ffmpeg -v error -y -f concat -i $P/op/p.txt -c copy $P/op_all.mp4
+read A B N <<< $(node -e "const s=require('fs').readFileSync('tl0.js','utf8');window={};eval(s.replace('const TL','globalThis.TL'));console.log(Math.round(TL.M.old1*30),Math.round(TL.M.old1*30)+170,Math.round(TL.dur*30))")
+ffmpeg -v error -y -i $P/fin/0.mp4 -i $P/op_all.mp4 -filter_complex "[0]split[a][b];[1]split[c][d];[a]trim=end_frame=$A,setpts=PTS-STARTPTS[a1];[c]trim=start_frame=547:end_frame=717,setpts=PTS-STARTPTS[c1];[b]trim=start_frame=$B:end_frame=$N,setpts=PTS-STARTPTS[b1];[d]trim=start_frame=818:end_frame=1988,setpts=PTS-STARTPTS[d1];[a1][c1][b1][d1]concat=n=4:v=1:a=0" -r 30 -c:v libx264 -preset veryfast -crf 15 -pix_fmt yuv420p $P/fin/1.mp4; echo "0 done $(tail -1 $P/fin_0.log)" >> $P/fin.log
