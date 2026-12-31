@@ -2,7 +2,7 @@
 let TRF=0;const TSK='#f2b685',THR='#efcf85';
 // drawn on the head, under the eyes and mouth
 const trUnder=(f,X,Y)=>{
- c.fillStyle=TSK;c.fill(new Path2D('M-74,44 C-74,92 -46,112 -6,116 C28,122 70,116 88,92 C98,76 99,56 95,34 L40,10Z'));
+ c.fillStyle=window.TRC||TSK;c.fill(new Path2D('M-74,44 C-74,92 -46,112 -6,116 C28,122 70,116 88,92 C98,76 99,56 95,34 L40,10Z'));
  ink('M-80,56 C-72,96 -46,112 -8,116 C28,122 70,116 88,92 C98,76 100,54 97,30',2.9);
  c.save();c.beginPath();c.ellipse(4,8,93,104,0,0,7);c.clip();
  for(const q of[-1,1])blur(5,()=>{c.fillStyle='rgba(255,236,214,.85)';c.fill(E(X+q*28,Y+2,25,19))});
