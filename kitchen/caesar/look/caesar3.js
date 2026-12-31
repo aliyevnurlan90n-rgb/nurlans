@@ -5,6 +5,16 @@ const leaf=(x,y,a,l,w,c)=>`<g transform="translate(${x} ${y}) rotate(${a})"><pat
 const HEAD='M470,214 C580,210 648,270 654,372 C658,430 656,500 648,560 C640,612 600,650 520,654 C430,658 350,628 322,560 C296,500 282,440 286,372 C292,274 366,218 470,214Z';
 const BODY='M336,612 C330,760 322,920 318,1084 L632,1084 C628,920 618,760 610,612Z';
 // eyes: look = pupil offset, lid = how much of the eye is covered from above (0..1)
+// hair seen above a real wreath
+const HAIR=`<path d="M330,300 C350,256 400,226 450,220 C410,246 376,280 362,326Z M430,260 C470,226 530,222 566,232 C520,240 480,262 462,300Z M560,262 C590,250 616,262 630,286 C604,280 584,286 570,306Z" fill="#6b5546" opacity=".8"/>`+ln('M352,300 C372,262 408,236 444,226 M420,300 C440,262 480,238 520,232 M500,300 C520,270 560,254 596,262 M306,372 C308,348 316,330 326,316',4,'#1d1410');
+// laurel wreath: near branch from the back of the head to the forehead, far branch comes to meet it. n leaves, l length, w width, sp spread, dy height
+function wreath({n=9,l=104,w=30,sp=30,dy=0,c1='#ecc24e',c2='#cf9f34',bow=1,gem=0,rot=0}={}){
+  const bz=(p,t,i)=>{const u=1-t;return u*u*u*p[0][i]+3*u*u*t*p[1][i]+3*u*t*t*p[2][i]+t*t*t*p[3][i]};
+  const row=(p,n,k)=>{let s='';for(let i=0;i<n;i++){const t=i/n,x=bz(p,t,0),y=bz(p,t,1)+dy,a=Math.atan2(bz(p,t+.02,1)-bz(p,t,1),bz(p,t+.02,0)-bz(p,t,0))*57.3,L=l*k*(.92+.12*Math.sin(t*3.1)),f=p===F?-1:1;
+    s+=leaf(x,y,a-sp*f,L,w*k,c2)+leaf(x,y,a+sp*.8*f,L*.96,w*k,c2)+leaf(x,y,a-3*f,L*1.02,w*k*.95,c1)}return s};
+  const N=[[262,486],[268,350],[440,322],[560,372]],F=[[680,424],[664,396],[636,384],[612,384]];
+  return `<g transform="rotate(${rot} 470 400)">${bow?`<path d="M268,${476+dy} C236,${498+dy} 218,${540+dy} 214,${590+dy} L240,${574+dy} L252,${600+dy} C254,${556+dy} 266,${520+dy} 284,${492+dy}Z M262,${470+dy} C226,${474+dy} 190,${500+dy} 172,${540+dy} L200,${538+dy} L204,${562+dy} C218,${526+dy} 246,${500+dy} 278,${488+dy}Z" fill="#a3242c"/>${ln(`M262,${470+dy} C226,${474+dy} 190,${500+dy} 172,${540+dy} L200,${538+dy} L204,${562+dy} C218,${526+dy} 246,${500+dy} 278,${488+dy}`,5)}${ln(`M256,${492+dy} C230,${516+dy} 218,${550+dy} 214,${590+dy} L240,${574+dy} L252,${600+dy} C254,${556+dy} 266,${520+dy} 284,${492+dy}`,5)}`:''}
+  ${row(F,2,.72)}${row(N,n,1)}${gem?`<circle cx="614" cy="${376+dy}" r="24" fill="#e3b740"/><circle cx="614" cy="${376+dy}" r="13" fill="#a3242c"/><circle cx="609" cy="${371+dy}" r="4" fill="#f3b9a9"/>${ln(`M590,${376+dy} a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0`,5)}`:''}</g>`}
 function caesar(o={}){
   const {px=13,py=-6,mouth='M546,584 C558,574 584,573 600,582'}=o;
   const up=[[286,424,-142],[284,398,-124],[298,372,-108],[324,350,-95],[360,334,-84],[402,324,-74],[448,322,-64],[496,326,-54],[544,336,-44],[588,352,-33]];
@@ -40,8 +50,7 @@ function caesar(o={}){
   <g clip-path="url(#cH)">
    <path d="${HEAD}" fill="none" stroke="#b9724c" stroke-width="46" opacity=".34" filter="url(#b14)"/>
    <path d="M280,200 L660,200 L660,384 C560,356 420,350 366,396 C376,440 366,470 356,500 C340,540 310,520 280,480Z" fill="#43332a"/>
-   ${ln('M366,396 C376,440 366,470 356,500',4)}
-   <path d="M350,400 C440,390 580,396 660,430 L660,452 C590,428 470,420 350,436Z" fill="#b9724c" opacity=".35" filter="url(#b6)"/>
+   ${o.crown?HAIR:''}${ln('M366,396 C376,440 366,470 356,500',4)}
   </g>
   ${ln(HEAD,7)}
   <!-- ear -->
@@ -51,6 +60,7 @@ function caesar(o={}){
   <circle cx="${484+px}" cy="${436+py}" r="13" fill="${INK}"/><circle cx="${609+px*.75}" cy="${437+py}" r="12" fill="${INK}"/>
   <!-- heavy lids: bored -->
   <path d="M434,434 C434,366 534,366 534,430 C504,416 464,418 434,434Z M569,430 C570,372 648,374 648,430 C628,418 590,418 569,430Z" fill="#e3b797"/>
+  <g clip-path="url(#cH)"><path d="M392,398 C460,390 580,396 670,430 L670,440 C590,422 480,414 392,424Z" fill="#b9724c" opacity=".4" filter="url(#b6)"/></g>
   ${ln('M433,434 C464,417 504,416 535,430 M568,431 C590,418 628,418 649,431',6)}
   <path d="M452,490 C470,499 498,499 514,489 M592,488 C606,493 622,492 632,486" fill="none" stroke="#b9724c" stroke-width="4" stroke-linecap="round"/>
   <!-- the nose: long and Roman -->
@@ -62,7 +72,7 @@ function caesar(o={}){
   ${ln(mouth,6)}
   <path d="M530,560 C520,574 518,588 522,600 M560,616 C572,610 586,610 594,614" fill="none" stroke="#b9724c" stroke-width="4" stroke-linecap="round"/>
   <!-- the crown: too big for him -->
-  ${up.map(([x,y,a],i)=>leaf(x,y+16,a,168-Math.abs(5-i)*4,44,i%2?'#cf9f34':'#c4932b')).join('')}
-  ${lo.map(([x,y,a],i)=>leaf(x,y,a,122-i*1.5,39,'#ecc24e')).join('')}
+  ${o.crown?o.crown():`${up.map(([x,y,a],i)=>leaf(x,y+16,a,168-Math.abs(5-i)*4,44,i%2?'#cf9f34':'#c4932b')).join('')}
+  ${lo.map(([x,y,a],i)=>leaf(x,y,a,122-i*1.5,39,'#ecc24e')).join('')}`}
   </g></g>`}
-if(typeof module!=='undefined')module.exports={caesar};
+if(typeof module!=='undefined')module.exports={caesar,wreath};
