@@ -23,6 +23,10 @@ for p in PS:
     for t in EV[str(p)]['card']:ad(p,t,'f_foley-card-slide',.2,.35)
 L='''20|pen+.1|f_writing-pencil-tick|.3
 20|a5+.05|g_impactWood_heavy_001|.25
+20|pho|f_foley-paper-slide|.45
+20|pho+.2|g_impactWood_medium_001|.25
+20|a9|f_writing-marker-draw|.3|.9
+20|a9+1.0|g_ding-2|.25
 20|jet1-.35|g_airplane-1|.35|.6
 20|jet1+.15|g_car_crash-1|.75|1.3
 20|jet1+.16|f_impact-heavy-hard|.7

@@ -25,9 +25,13 @@ a6 IR .85 ...You.
 a7 TH 1.0 You gave him a nuclear REACTOR?
 +.45
 a8 TR .98 Did I sign the card?
-+.3
++.25
+@pho
++.5
 a9 IR .9 "To my best friend."
-+.55
++1.3
+@phx
++.75
 b1 TH 1.0 Okay. Any other presents?
 +.35
 b2 IR .88 Some jets.
