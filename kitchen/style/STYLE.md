@@ -136,3 +136,5 @@ Pictures
 - FACES (final): `iran/film/calm11.js`. Two dots, thin brows, one small mouth line, small mouth when talking. White eyes only for real surprise. No veins, no rows of teeth, no giant grins.
 - MUSIC (user's ears): Investigations under conversations, Marty Gots a Plan under the story, used again and again. Whole incompetech library before mid-2021 (1388 pieces) checked against his Second Punic War film: only 5-6 clear matches, the rest of his music there is not from this library.
 - Hook order: funny question, gifts, receipt, "best friends" photo tears, "Let's rewind", years run back, story starts.
+- NAPOLEON FILM (his, 30 min, about 175 words a minute): one hero with one want is in nearly every scene; the hook is ONE silly idea that keeps growing in one room; talking scenes run long so a joke can build; old jokes come back later; the narrator teases people. Music matched there: Investigations (6:11, 6:24, 23:25), Marty Gots a Plan (23:53), Digya (23:43, 24:21), Minima (8:44), Sneaky Snitch (15:20).
+- IRAN v4: story is America + Iran only. Couples therapy is the spine; the America chair spins to the next president. Britain gets about half a minute.
