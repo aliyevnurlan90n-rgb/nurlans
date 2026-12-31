@@ -1,4 +1,5 @@
 # Channel style: funny history videos (agreed with the user)
+> **Read `STUDY.md` first (December 2026): the full study of both reference films, our tools and the rules for the new look. Where it differs from the notes below, STUDY.md wins.**
 ## Story
 - Start on the MAP. Tell one story: this happened, SO that happened. Not a list of strange facts.
 - Leaders talk like normal, petty people. Quick back-and-forth dialogue. Normal spoken English, about 205 words a minute, few pauses.
