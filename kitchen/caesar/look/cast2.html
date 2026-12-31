@@ -1,0 +1,7 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><script src=caesar3.js></script><script src=people2.js></script><script>
+const W=(s,vb,w)=>`<svg style="width:${w}px" xmlns="http://www.w3.org/2000/svg" viewBox="${vb}">${DEF2}<g filter="url(#hand)">${s}</g></svg>`;
+const ARMS=ln('M612,762 C644,800 658,846 652,898',10),AR2=ln('M386,800 C370,850 378,890 410,904 C444,914 480,900 512,876',11);
+const Pp=(s,f=1)=>W((f?ARMS:'')+s+(f?AR2:''),'150 40 640 1070',400);
+document.write('<div style="white-space:nowrap">'+`<svg style="width:400px" viewBox="150 40 640 1070">${caesar({crown:openCrown})}</svg>`+Pp(captain())+Pp(scout())+Pp(soldier2(),0)+Pp(pirate())+'</div><div style="white-space:nowrap">');
+const cs=caesar({crown:openCrown}),R=`<g transform="translate(150 -470) scale(.62)">${cs}</g>`;
+document.write(W(horse2({rider:R}),'-20 -350 960 1120',780)+Pp(soldier2({v:1}),0)+(m=>Pp(m.body+m.skull+m.hat))(mate())+'</div>');</script>
