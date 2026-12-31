@@ -1,6 +1,6 @@
 // ================= version 2: rich places, crowds, satellite maps, calmer camera. loaded after kit9b.js =================
 const cloud9=(x,y,k,a=.8)=>{c.save();c.globalAlpha=a;for(const[p,q,r]of[[-90,10,44],[-40,-14,60],[30,-20,66],[90,6,48]]){c.fillStyle='#fff';c.fill(E(x+p*k,y+q*k,r*k*1.25,r*k*.7))}c.restore()};
-const snowm=(y,h,s,n=7,q='#8f9db5')=>{seed=s;const w=2100/n;for(let i=0;i<n;i++){const x=-60+i*w+rr(-20,20),H=h*rr(.7,1.1),W=w*.86;sh(`M${x-W*.6},${y} L${x-W*.12},${y-H*.72} L${x+W*.1},${y-H} L${x+W*.34},${y-H*.66} L${x+W*.95},${y}Z`,q,{b:14,e:20,br:7,w:3});sh(`M${x-W*.16},${y-H*.66} L${x+W*.1},${y-H} L${x+W*.36},${y-H*.62} L${x+W*.22},${y-H*.56} L${x+W*.1},${y-H*.68} L${x-W*.02},${y-H*.54}Z`,'#f4f7fa',{b:5,e:8,s:'rgba(110,130,170,.35)',w:2.4})}};
+const snowm=(y,h,s,n=7,q='#8f9db5')=>mtn11(y,h*1.15,s,q);
 const tree9=(x,y,k,q='#5f8a4a')=>{rect(x-9*k,y-120*k,18*k,122*k,'#6e4a2c',{b:3,e:5,w:2.6});for(const[a,b,r]of[[-46,-150,52],[44,-154,54],[0,-196,64]])sh(el(x+a*k,y+b*k,r*k,r*k*.86),q,{b:9,e:14,br:6,w:3})};
 const cyp9=(x,y,k)=>{rect(x-6*k,y-26*k,12*k,28*k,'#6e4a2c',{b:2,e:3,w:2.2});sh(`M${x},${y-280*k} C${x+46*k},${y-170*k} ${x+44*k},${y-50*k} ${x},${y-18*k} C${x-44*k},${y-50*k} ${x-46*k},${y-170*k} ${x},${y-280*k}Z`,'#3f6a4a',{b:9,e:14,br:5,w:3})};
 const lamp9=(x,y,k=1)=>{ink(`M${x},${y} L${x},${y-300*k}`,9*k,'#3a3f46');sh(`M${x-24*k},${y-300*k} L${x+24*k},${y-300*k} L${x+17*k},${y-352*k} L${x-17*k},${y-352*k}Z`,'#ffe7a6',{b:4,e:6,w:3});ink(`M${x-22*k},${y-356*k} l${44*k},0`,8*k,'#3a3f46')};

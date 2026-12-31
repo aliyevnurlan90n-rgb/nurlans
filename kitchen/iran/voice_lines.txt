@@ -23,31 +23,31 @@
 023	BRITISH MAN	In total.
 024	KING	DONE!
 025	CARPET SELLER	You didn't even pretend to walk away!
-026	NARRATOR	Plus sixteen percent of the profit. Which, for seven years, was sixteen percent of sand.
-27	NARRATOR	In 1908, London told the oil hunters to give up.
+026	NARRATOR	So Britain started digging. For seven years, they found sand.
+27	NARRATOR	London told them to give up.
 28	ASSISTANT	Boss! London says stop digging!
 29	DRILLER	Did London say please?
 30	DRILLER	Keep digging.
 031	NARRATOR	His actual reply was considerably more British.
 032	DRILLER	"The instructions you say you are sending me may be modified by the fact that oil has been struck, so on receipt of them I can hardly act on them."
-033	NARRATOR	The company is still around. It's called BP.
-034	NARRATOR	In 1925, a soldier named Reza Khan became king. The Shah. He crushed anyone who argued. And in World War Two, he said Iran was neutral.
-035	NARRATOR	But Britain needed the oil. The Soviets needed the railway. And Iran needed them both to go home. So in 1941, they came in from both sides.
+033	NARRATOR	That oil company is still here. It's called BP.
+034	NARRATOR	In 1925, Iran got a new king. A king in Iran is called a Shah. Nobody argued with him twice. In World War Two, he wanted to stay out of it.
+035	NARRATOR	But Britain wanted Iran's oil. The Soviets wanted its railway. And Iran wanted everyone to go home. So in 1941, they both invaded.
 036	BRITISH OFFICER	What are you doing here?
 037	SOVIET OFFICER	Invading. You?
 038	BRITISH OFFICER	Same.
 039	SOVIET OFFICER	...After you.
-040	NARRATOR	The Shah was forced out. His son got the job, at twenty-one.
+040	NARRATOR	So the Shah had to leave. His son got the job, at twenty-one.
 041	REZA SHAH	Don't touch anything.
 042	YOUNG SHAH	What if somebody asks me a question?
 043	REZA SHAH	Look angry.
 044	CUSTOMER'S SON	My father said Thursday.
-045	NARRATOR	Iran had the oil. But a British company ran the business, and kept the accounts.
-046	MINISTER	Could we see the accounts?
-047	OIL MAN	No.
+045	NARRATOR	Iran had the oil. But Britain kept most of the money.
+046	MINISTER	How much money are you making?
+047	OIL MAN	I can't tell you.
 048	MINISTER	Why not?
 049	OIL MAN	You'd be upset.
-50	NARRATOR	In 1950, it paid the British government more than twice what it paid Iran.
+50	NARRATOR	In 1950, the British government got more than double what Iran got.
 051	BRITISH MAN	Is he wearing pyjamas?
 052	AMERICAN	Don't mention it.
 053	BRITISH MAN	They're pink.
@@ -57,13 +57,13 @@
 057	AMERICAN	Don't.
 058	BRITISH MAN	...PYJAMAS!
 059	MOSSADEGH	Turn the light off when you leave.
-60	NARRATOR	In 1951, Iran took over its own oil business.
+60	NARRATOR	In 1951, Iran took over its own oil.
 061	BRITAIN	He stole our oil!
 062	AMERICA	From where?
 063	BRITAIN	...Iran.
 064	BRITAIN	He might be a communist.
 065	AMERICA	GET THE PLANE!
-066	NARRATOR	He wasn't one. And it took longer than that. But America feared the Soviets would take over. By 1953, it said yes.
+066	NARRATOR	He wasn't a communist. But America was scared of the Soviets. So in 1953, it said yes to a secret plan. To get rid of him.
 067	NARRATOR	British and American spies made a plan, with Iranians who also wanted Mossadegh gone. The CIA's man in Tehran was called Kermit.
 068	NARRATOR	Kermit Roosevelt. At the border, by his own account, a sleepy guard copied his name from the wrong line of his passport.
 069	BORDER GUARD	Welcome to Iran, Mister... Scar On Right Forehead.
@@ -265,8 +265,8 @@
 302	ASSISTANT	Boss! London says it was THEIR idea!
 303	REZA SHAH	No. That's hungry.
 304	OIL MAN	Handling fee.
-305	NARRATOR	Then Iran got a prime minister who was already upset. Mohammad Mossadegh. Clever, stubborn, popular, and usually working from bed.
+305	NARRATOR	Then Iran got a new prime minister. Mohammad Mossadegh. People loved him. And he usually worked from bed.
 306	BUYER	Hello! One oil, please!
 307	BUYER	...I'm just here for a swim.
-308	NARRATOR	Britain's warships scared the buyers away, and Iran's money ran short.
-309	NARRATOR	Then Britain went to see its big friend.
+308	NARRATOR	British warships scared the buyers away, and Iran ran low on money.
+309	NARRATOR	So Britain went to its big friend, America.

@@ -5,13 +5,13 @@ H=os.path.dirname(os.path.abspath(__file__));P=os.environ['P'];B=H+'/../../sfx/b
 W=json.load(open(H+'/warp.json'));w=lambda t:float(np.interp(t,W['D'],W['R']))
 # opening = part 0 (new, tl0.js) with the old presents scene (17.35-22.62) inside it, then the old opening from 26.0 on
 TL={0:json.JSONDecoder().raw_decode((lambda q:q[q.index('{'):])(open(H+'/tl0.js').read()))[0]};P0=round(TL[0]['dur']*30)/30;F_=lambda t:round(w(t)*30)/30
-O1=P0+(1988/30-F_(26));OFF={0:0,1:0};o=O1
+O1=P0+(1988/30-F_(37.0));OFF={0:0,1:0};o=O1
 for p in range(2,14):
     s=open(f'{H}/tl{p}.js').read();TL[p]=json.JSONDecoder().raw_decode(s[s.index('{'):])[0]
     OFF[p]=o;n=os.popen(f"ffprobe -v error -select_streams v -show_entries stream=nb_frames -of csv=p=0 {P}/fin/{p}.mp4 2>/dev/null").read().strip();o+=int(n)/30 if n.isdigit() else round(TL[p]['dur']*30)/30
 TOT=o;NS=int(TOT*SR)+SR//10
 def T(p,a):
-    if p==1:return TL[0]['M']['old1']+w(a)-F_(17.35) if 17.35<=a<=22.62 else P0+w(a)-F_(26) if a>=25.9 else None
+    if p==1:return TL[0]['M']['old1']+w(a)-F_(17.35) if 17.35<=a<=22.62 else P0+w(a)-F_(37.0) if a>=37.0 else None
     if isinstance(a,str):
         m=re.match(r'^([^+-]+)([+-].*)?$',a);M=TL[p]['M'];a=M.get(m[1],M.get(m[1]+'a'));assert a is not None,(p,m[1]);a+=float(m[2] or 0)
     return OFF[p]+a
@@ -417,7 +417,7 @@ def voice(t,f,k=1):
     x,r=sf.read(f);x=x if x.ndim==1 else x.mean(1);g=np.gcd(r,SR);x=resample_poly(x,SR//g,r//g);q=np.abs(x);x=x*(.115/np.sqrt((x[q>.05*q.max()]**2).mean()));x=np.tanh(x*1.4)/1.4*k;i=int(t*SR);x=x[:NS-i];Vo[i:i+len(x)]+=x;dk[max(0,i-2400):i+len(x)]=.5
 s=open(H+'/tl.js').read()
 for l in json.loads(s[len('const TL='):s.index(';window.MO')])['L']:
-    if T(1,l['a']) is not None and l['id'] not in('n1','a2'):voice(T(1,l['a']),f"{P}/tvo/{l['id']}.wav",1.2 if l['id'] in('g1','g2') else 1)
+    if T(1,l['a']) is not None and l['id'] not in('n1','a2') and l['a']>=37:voice(T(1,l['a']),f"{P}/tvo/{l['id']}.wav",1.2 if l['id'] in('g1','g2') else 1)
 for p in TL:
     for l in TL[p]['L']:voice(OFF[p]+l['a'],f"{P}/tv9/{l['id']}.wav",1.2 if l['id'] in('h1','h3','h6') else 1)
 k=9600;cs=np.cumsum(np.pad(dk,(k//2,k//2),'edge'));dk=(cs[k:]-cs[:-k])/k;dk=dk[:NS]
