@@ -373,8 +373,9 @@ def at_(s):
 Q=[];ML=MU.split('\n')
 for j,l in enumerate(ML):
     q=l.split('|');n,a,b,of,g=q[:5];a,b=at_(a),at_(b);assert b>a,l
-    r=subprocess.run(['ffmpeg','-v','error','-stream_loop','2','-ss',of,'-t',str(b-a+.4),'-i',f'{P}/mus_{n}.mp3','-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout
-    x=np.frombuffer(r,np.float32).astype(float);k=SR//2;m=len(x)//k*k;e=np.sqrt((x[:m].reshape(-1,k)**2).mean(1));g=float(g)/max(1e-4,np.sqrt((e[e>.2*e.max()]**2).mean()));x=np.clip(x*g,-.3,.3)
+    r=subprocess.run(['ffmpeg','-v','error','-stream_loop','2','-ss',of,'-t',str(b-a+25),'-i',f'{P}/mus_{n}.mp3','-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout
+    x=np.frombuffer(r,np.float32).astype(float);k=SR//20;h=np.sqrt((x[:len(x)//k*k].reshape(-1,k)**2).mean(1));x=x[max(0,int(np.argmax(h>.3*np.sqrt((h**2).mean())))-1)*k:][:int((b-a+.4)*SR)]   # skip the silent start of a track
+    k=SR//2;m=len(x)//k*k;e=np.sqrt((x[:m].reshape(-1,k)**2).mean(1));g=float(g)/max(1e-4,np.sqrt((e[e>.2*e.max()]**2).mean()));x=np.clip(x*g,-.3,.3)
     if 'R' in q[5:]:x=x[::-1].copy()
     stop=j+1==len(ML) or at_(ML[j+1].split('|')[1])-b>.35     # a real stop is short and sharp, a change of piece overlaps
     if stop:x=x[:int((b-a+.1)*SR)]
