@@ -547,6 +547,8 @@ fast+1.6|f_foley-wood-touch|.5
 fast+2.4|g_impactWood_heavy_001|.55
 fast+2.42|f_foley-paper-slide|.4
 last|f_whoosh-slow-soft|.2
+n19+2.0|f_foley-fabric-slide|.5
+n19+2.42|f_impact-light-soft|.35
 n19+3.0|f_bass-sub-drop-medium|.3
 shop+.2|g_hammer-2|.2
 shop+.6|g_hammer-1|.2
