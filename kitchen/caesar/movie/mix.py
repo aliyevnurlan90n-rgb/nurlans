@@ -117,6 +117,10 @@ roll+.2|f_whoosh-fast-soft|.25
 roll+.8|g_impactWood_light_001|.35
 r6.b+.2|g_porcelain-1|.3
 =06
+0+1.1|g_handleCoins|.3
+0+2.0|g_handleCoins2|.22
+house+1.7|g_eat-1|.2
+house+2.3|g_eat-2|.18
 0+.1|f_impact-medium-soft|.25
 n3|f_impact-light-firm|.25
 bal|g_crowd-1|.08|1.6
@@ -185,6 +189,9 @@ dusk|g_crickets-1|.1|5
 leave-.4|g_impactWood_heavy_001|.4
 f4.b+.05|f_foley-wood-touch|.3
 =08
+n6+1.4|g_crowd-1|.13|2
+n6+2.7|f_props-splash|.3
+n6+2.85|f_props-splash|.25
 page+.2|g_page_turn-1|.4
 num-.05|f_bass-sub-drop-short|.35
 map|f_whoosh-slow-medium|.25
@@ -245,6 +252,8 @@ y3.b+.15|f_impact-medium-soft|.35
 rival|f_whoosh-medium-medium|.2
 a1.b+.1|g_drum-1|.3
 =10
+n1+2.2|f_foley-paper-slide|.4
+n1+3.2|f_foley-paper-slide|.35
 cal|f_foley-paper-slide|.35
 cal+1.8|f_writing-pencil-tick|.35
 cal+4.2|f_writing-pencil-tick|.35
@@ -274,6 +283,9 @@ n11+.6|g_drum-1|.25
 step+.75|f_props-splash|.5
 step+.77|f_bass-sub-drop-medium|.35
 =11
+n1+1.6|g_snore-1|.12|1.4
+n1+3.0|g_snore-2|.12|1.4
+race+1.5|f_whoosh-fast-hard|.3
 0+0|g_water_flow-1|.14|15
 0+.1|g_crickets-2|.07|5
 f2.b+.1|f_bass-sub-drop-short|.25
@@ -304,6 +316,7 @@ gate+.4|g_wind-1|.2|2.4
 j2.b+.02|g_wind-1|.1|.6
 k2.b+.2|g_crow-1|.14|.7
 =12
+ride+0|g_horse-1|.22
 0+.2|f_whoosh-slow-medium|.25
 n2|f_whoosh-medium-medium|.2
 toy+.2|g_impactWood_light_001|.35
@@ -338,6 +351,8 @@ j1.b-1.4|g_creak3|.35|.6
 j1.b-.3|f_foley-wood-slide|.4
 egy|g_ocean_wave-1|.12|4
 =13
+n3+4.5|g_creak1|.22|.7
+n3+5.2|g_creak2|.2|.7
 0+0|g_ocean_wave-1|.12|3.2
 ring+.2|f_foley-fabric-touch|.25
 water|g_wind-1|.1|2
@@ -364,6 +379,9 @@ n7|g_impactMetal_heavy_001|.25
 n7+1.2|g_splash-1|.2
 n8+.5|g_applause-1|.14|1.8
 =14
+n8+1.35|g_impactWood_medium_001|.3
+n8.b-.72|f_foley-paper-touch|.4
+n8.b-.2|g_pop-2|.3
 0+.2|g_pop-1|.3
 0+.6|g_pop-2|.3
 0+1.0|g_pop-3|.3
@@ -499,6 +517,18 @@ tav+.3|g_dishes-1|.25
 o1.b+.02|f_impact-heavy-soft|.5
 still|g_wind-1|.1|2.6
 =18
+n13+.6|f_foley-wood-slide|.35
+n13+1.1|g_creak1|.2|.6
+n13+1.6|f_foley-wood-slide|.3
+post+.3|f_foley-wood-touch|.25
+post+.9|f_foley-wood-touch|.25
+post+1.5|f_foley-wood-touch|.25
+post+2.1|f_foley-wood-touch|.25
+post+2.55|g_wind-1|.12|.8
+post+3.35|f_foley-paper-slide|.45
+post+4.0|f_impact-medium-soft|.35
+post+5.4|f_foley-paper-touch|.35
+post+5.75|g_crickets-1|.14|.8
 0+.4|g_handleCoins|.45
 0+.9|g_handleCoins2|.4
 n2+.2|g_footstep_concrete_001|.35
@@ -669,7 +699,8 @@ Investigations|18:prov|18:o1.b|10|.048
 Marty_Gots_a_Plan|18:renew|18:fast|50|.052
 Hall_of_the_Mountain_King|18:fast|18:fast+2.38|128|.06
 Constance|18:last|18:shop|40|.046
-Investigations|18:shop|18:y2.b-.55|0|.045'''
+Investigations|18:shop|18:y2.b-.55|0|.045
+Marty_Gots_a_Plan|18:post|18:post+5.3|14|.055'''
 i=src.index('def at_(s)');j=src.index('# quiet room air');code=src[i:j].replace("T(int(p),float(a) if a=='0' or re.match(r'^\\d*\\.\\d+$',a) else a)","T(p,a)");assert 'T(p,a)' in code;exec(code)
 i=src.index('from scipy.signal import lfilter');j=src.index("g_=[(b,Q");exec(src[i:j])
 g_=[(round(b,1),round(Q[i+1][0]-b,1)) for i,(a,b) in enumerate(Q[:-1]) if Q[i+1][0]-b>4];print('music %d%%, long stops'%(100*sum(b-a for a,b in Q)/(TOT-HO)),g_)

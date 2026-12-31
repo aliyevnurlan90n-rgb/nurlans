@@ -49,6 +49,14 @@ halt|f_impact-heavy-hard|.8
 halt+.01|f_boom-hit-strong|.42
 halt+.0|g_ground_slam-2|.3|.5
 halt+.66|g_footstep_concrete_001|.55
+c1+.4|f_impact-medium-soft|.4
+0+.16|f_foley-paper-slide|.5
+c1+.03|f_foley-paper-slide|.35
+turt|f_whoosh-fast-medium|.3
+turt+.3|g_footstep_wood_001|.3
+turt+.62|f_foley-wood-touch|.3
+turt+1.0|f_foley-wood-touch|.3
+turt+1.4|f_foley-wood-touch|.3
 halt+.74|g_impactMetal_light_002|.25
 pear+.1|f_foley-wood-touch|.35
 pear+.2|f_foley-wood-slide|.3|.45
@@ -83,6 +91,7 @@ p1+.27|f_swish-medium|.25'''
 # hundreds of men stop, and start again, on one beat
 for mk,g in(('halt',.5),('march',.38)):
     for k_ in range(9):FX+=f'\n{mk}+{.004*k_*(1+k_%3):.3f}|g_footstep_concrete_00{k_%5}|{g*(1-.06*k_):.2f}'
+FX+=''.join(f'\nhalt+{.1+.05*k:.3f}|g_impactMetal_light_00{k%5}|{.34*(1-.07*k):.2f}' for k in range(10))
 FX+=''.join(f'\nhalt-{22-.0-.5*k:.2f}|f_foley-glass-touch|.10' for k in range(2,23))
 for l in FX.split('\n'):q=l.split('|');ad(p,q[0],q[1],float(q[2]),float(q[3]) if len(q)>3 else None)
 ad(p,E,'f_foley-fabric-slide',.45);ad(p,E+.41,'g_dropLeather',.5);ad(p,E+.42,'f_impact-light-soft',.6);ad(p,E+.95,'g_crow-1',.1,.7)

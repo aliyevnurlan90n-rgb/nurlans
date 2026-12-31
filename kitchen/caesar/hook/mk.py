@@ -59,7 +59,9 @@ j5 JC 1.0 Carry on!
 @study
 +1.0
 c6 CP .95 I should have put, permanently.
-+.7
++.5
+@turt
++1.7
 @track
 +.2
 n1 NA 1.08 Yesterday, those men would've died for Rome.
