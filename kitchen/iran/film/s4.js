@@ -1,5 +1,5 @@
-crd('67b+.9',2.2,'us','KERMIT','the CIA man in Tehran',1440,880,'#2d4a78');crd('look+1.6',2.4,'us','KERMIT ROOSEVELT',"The president's grandson",1440,880,'#2d4a78');
-crd('77',2.4,'us','A REPORTER','with news',420,880,'#2d4a78');
+crd('67b+.9',1.85,'us','KERMIT','the CIA man in Tehran',1440,880,'#2d4a78');crd('look+1.6',2.4,'us','KERMIT ROOSEVELT',"The president's grandson",1440,880,'#2d4a78');
+crd('77',1.95,'us','A REPORTER','with news',420,880,'#2d4a78');
 nar('spy','67b',t=>cam(1.15,960,580,()=>{ap9(t);tab9;who('BM',560,980,1.2,{f:'side',g:'hang'});who('US9',1360,980,1.2,{l:1,f:'side'});who('MN',960,960,1.05,{f:'worry'});desk9(960,870,1000,200,'#4a3626');paper9('plan',340,190,()=>{TXT('PLAN',0,-30,60,'#a02a24',K,0);ink('M-120,40 C-40,0 20,80 110,20',6,'#a02a24')},960,850,1,.02);c.save();c.globalCompositeOperation='lighter';glow(960,560,620,'255,214,130',.22);c.restore()}));
 nar('67b','look',t=>cam(1.3,960,600,()=>{pl('air',t);who('KR',960,980,1.4,{f:t>T_('67b+1.6')?'smile':'smug',g:t>T_('67b+1.6')?'hands':'hip',pr:0})}));
 nar('look','68',t=>{const d=t-T_('look');cam(d<.45?1.3:2.3,d<.45?760:800,d<.45?560:640,()=>{shop(t,{u:.24,old:1,port:'shahy',dev:'radio',nc:1});act('seller',760,960,{k:1.12,cst:1,l:d<.45?1:0,f:d<.45?'':d<.8?'side':'flat',g:d<.45?'cut':'hang',lk:d>.8?0:undefined})});});

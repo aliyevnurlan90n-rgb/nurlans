@@ -1,5 +1,5 @@
 const f14U=eval('('+f14P.toString().replace(/bow\([^)]*\)/,'0').replace("'#4f8a4a'","'#a3abb0'").replace("'#f1efe6'","'#a3abb0'").replace("'#c0392f'","'#a3abb0'")+')');
-crd('182a+2.6',2.6,'ir','ALI KHAMENEI','Supreme Leader from 1989',1470,880,'#33343c');crd('185',1.2,'ir','THE POST CLERK','has one question',1470,880,'#7a6a4a');crd('189+.1',1.7,'ir','THE APPRENTICE','new. Notices everything',1330,880,'#4a5a86');crd('193',1.7,'ir','A SCIENTIST','trusts the computer',430,880,'#4a6a70');
+crd('182a+2.6',2.6,'ir','ALI KHAMENEI','Supreme Leader from 1989',560,300,'#33343c');crd('185',1.2,'ir','THE POST CLERK','has one question',1470,880,'#7a6a4a');crd('190+.05',1.6,'ir','THE APPRENTICE','new. Notices everything',1330,880,'#4a5a86');crd('193',1.7,'ir','A SCIENTIST','trusts the computer',430,880,'#4a6a70');
 const tl9={k:0};
 nar('sh10','182b',t=>{const d=t-T_('sh10');cam(1.25,960,570,()=>{shop(t,{u:.60,port:d<1.6?'turb':0,nc:1});if(d>2.0)at(930,262,1,.05*Math.sin(d*20)*Math.exp(-(d-2)*3),()=>portrait('turb',0,0));act('seller',1140,980,{k:1.12,l:1,cst:1,f:'flat',g:d>1.4&&d<2.2?'none':'hip'});if(d>1.4&&d<2.2)arm9([1080,760],[985,mix(560,340,Math.sin(cl((d-1.4)/.8)*3.14))],34,'#efe6cf');counter(t,{});comp9(1390,776,.6,'1989');tag9(t,'sh10+.2','1989',200,120,110)})});
 const M14=mp9('m14x',53,32.6,52);

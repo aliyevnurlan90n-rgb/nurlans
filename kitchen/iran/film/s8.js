@@ -1,4 +1,4 @@
-crd('161',1.7,'iq','SADDAM HUSSEIN','Iraq. Wrong about this',1440,880,'#4a5538');crd('164',1.4,'us','THE ADVISER','still confused',1480,880,'#2d4a78');
+crd('161',1.7,'iq','SADDAM HUSSEIN','Iraq. Wrong about this',430,880,'#4a5538');crd('164',1.4,'us','THE ADVISER','still confused',1480,880,'#2d4a78');
 const nitS=f=>t=>{pl('night',t);if(f)f(t)};
 nar('des','156',t=>Z9(t,'155+3.2',[1.05,960,560],[1.5,960,640],()=>{pl('night',t);plane9(1330,700,.9,0,'#6f7a70','#55604f');for(let i=0;i<7;i++)who('SDU',340+i*140,960+(i%2)*40,.8,{f:'flat',g:'hang',still:1,sk:i%3===1?'c':'b'});tag9(t,'des+.3','APRIL 1980',340,110,64)},.5));
 const solN=o=>({cast:{SDU:['SDU',560,1000,1.26,0,'smile',{gun:0}],SDV:['SDV',1000,1010,1.2,1,'flat',{gun:0}]},bg:t=>{pl('night',t);plane9(1600,640,.7,0,'#6f7a70','#55604f')},wide:[1.18,900,600],blur:0,...o});
@@ -29,5 +29,5 @@ nar('163b','163c',t=>cam(1.05,960,560,()=>{map9(M8b);col9(M8b,'United States of 
 const M8b=mp9('m8b',-20,38,11);
 const rmS=o=>({cast:{G:['G',640,960,1.28,0,'flat'],AV:['AV',1420,1000,1.24,1,'huh']},order:['G','AV'],bg:t=>ops9(t),front:t=>{desk9(700,860,1000,240,'#5a4030');paper9('env',170,110,()=>{ink('M-84,-54 L0,10 L84,-56',4)},560,810,1,-.05);at(960,866,1,0,()=>pr('crate',560,340,280,300,1.4,crateP,0,0,.6))},wide:[1.12,960,580],blur:0,...o});
 scn(rmS({end:'end',beats:[['163c','W',{AV:'huh',G:'flat'}],['164','W',{AV:{f:'huh',g:'point'}}],['165','G',{G:{f:'smile',g:'none'}}],['166','AV',{AV:{f:'huh',g:'point'}}],['167','G+',{G:'flat'}],['168','W',{AV:{f:'worry',g:'shrug'}}],['169','G!',{G:'smug'}]]}));
-crd('163a+1.0',1.4,'us','AMERICA','a bit nervous',430,880,'#2d4a78');
+crd('163a+.7',1.2,'us','AMERICA','a bit nervous',430,880,'#2d4a78');
 HUSH.push(['158c','helm'],['162d','162f']);

@@ -1,4 +1,4 @@
-crd('171',1.4,'ir','AN IRANIAN OFFICER','not a fan',1440,880,'#4d5a3a');crd('172',1.6,'us','AN AMERICAN','brought a cake',430,880,'#2d4a78');crd('175',1.2,'ir','THE GUARDS','innocent',430,880,'#4d5536');
+crd('171',1.4,'ir','AN IRANIAN OFFICER','not a fan',1440,880,'#4d5a3a');crd('172',.95,'us','AN AMERICAN','brought a cake',430,880,'#2d4a78');crd('175',1.2,'ir','THE GUARDS','innocent',430,880,'#4d5536');
 nar('why','170b',t=>cam(1.6,960,560,()=>{ops9(t);who('AV',960,1000,1.4,{f:'huh',g:'shrug'})}));
 const M9L=mp9('m9l',43,33,42);
 nar('170b','170c',t=>cam(1.04,960,560,()=>{map9(M9L);col9(M9L,'Iran',C9.ir);col9(M9L,'Lebanon','#d8473d');cit9(M9L,t,'170b+.5','LEBANON',35.8,33.9,-150,-90,60);nm9(M9L,t,'170b','IRAN',54,32.6,80);ar9(M9L,t,'170b+2.6',[50,34.4],[37.2,34.2],.12,'#c97a1c',26);L9(t,'170b+1.1','US HOSTAGES',M9L.X(35),M9L.Y(28.4),64,'#ffe27a')}));
