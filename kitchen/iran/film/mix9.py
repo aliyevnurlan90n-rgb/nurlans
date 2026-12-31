@@ -5,13 +5,13 @@ H=os.path.dirname(os.path.abspath(__file__));P=os.environ['P'];B=H+'/../../sfx/b
 W=json.load(open(H+'/warp.json'));w=lambda t:float(np.interp(t,W['D'],W['R']))
 # opening = part 0 (new, tl0.js) with the old presents scene (17.35-22.62) inside it, then the old opening from 26.0 on
 TL={0:json.JSONDecoder().raw_decode((lambda q:q[q.index('{'):])(open(H+'/tl0.js').read()))[0]};P0=round(TL[0]['dur']*30)/30;F_=lambda t:round(w(t)*30)/30
-O1=P0+(1988/30-F_(37.0));OFF={0:0,1:0};o=O1
+O1=P0+.8+(1988/30-F_(37.0));OFF={0:0,1:0};o=O1
 for p in range(2,14):
     s=open(f'{H}/tl{p}.js').read();TL[p]=json.JSONDecoder().raw_decode(s[s.index('{'):])[0]
     OFF[p]=o;n=os.popen(f"ffprobe -v error -select_streams v -show_entries stream=nb_frames -of csv=p=0 {P}/fin/{p}.mp4 2>/dev/null").read().strip();o+=int(n)/30 if n.isdigit() else round(TL[p]['dur']*30)/30
 TOT=o;NS=int(TOT*SR)+SR//10
 def T(p,a):
-    if p==1:return TL[0]['M']['old1']+w(a)-F_(17.35) if 17.35<=a<=22.62 else P0+w(a)-F_(37.0) if a>=37.0 else None
+    if p==1:return TL[0]['M']['old1']+w(a)-F_(17.35) if 17.35<=a<=22.62 else P0+.8+w(a)-F_(37.0) if a>=37.0 else None
     if isinstance(a,str):
         m=re.match(r'^([^+-]+)([+-].*)?$',a);M=TL[p]['M'];a=M.get(m[1],M.get(m[1]+'a'));assert a is not None,(p,m[1]);a+=float(m[2] or 0)
     return OFF[p]+a
@@ -73,7 +73,7 @@ L='''0|slam|f_impact-heavy-hard|.7|.9
 0|tear+.3|m_paper-tear_163|.45
 0|rew+.05|f_mechanical-switch-heavy|.35
 0|rew+.7|f_whoosh-fast-hard|.35
-0|end-.12|f_bass-sub-drop-short|.3
+0|end-.05|g_ding-2|.35
 3|66d+.2|g_snore-1|.3
 3|66d+1.8|g_snore-2|.3
 2|24+.2|g_cash-1|.3
@@ -326,11 +326,11 @@ for l in L.split('\n'):
 bed(12,'g_clock_tick-1','gen','end-.3',.10);bed(11,'g_clock_tick-1','cut+1','row',.05);bed(13,'g_campfire-1','night','port',.03)
 # ---- music, all Kevin MacLeod (incompetech.com, CC BY 4.0): track|from|to|start second|loudness
 MU='''Investigations|0:.3|0:fly|0|.05
-Marty_Gots_a_Plan|0:fly|0:rew+.6|0|.05
-Marty_Gots_a_Plan|0:rew+.7|0:end|0|.055|R
+Marty_Gots_a_Plan|0:fly|0:rew+.6|67.6|.05
+Marty_Gots_a_Plan|0:rew+.7|1:37.0|86|.055|R
 Digya|1:37.3|1:56.6|0|.05
 Investigations|1:56.7|2:25-.05|0|.05
-Marty_Gots_a_Plan|2:26a-.3|2:33b+1.4|0|.05
+Marty_Gots_a_Plan|2:26a-.3|2:33b+1.4|102.3|.05
 Exotic_Battle|2:drop+1.6|2:hill|0|.05
 Investigations|2:hill+.05|2:39-.1|0|.05
 Dances_and_Dames|2:39+.9|3:coin|0|.05
@@ -338,7 +338,7 @@ Sneaky_Snitch|3:coin|3:bed|0|.05
 Investigations|3:bed+.05|3:58-.05|0|.05
 Investigations|3:blk+.15|3:59-.1|26|.05
 Faceoff|3:nat|3:309-.1|0|.048
-Marty_Gots_a_Plan|3:309|3:66d-.1|0|.05
+Marty_Gots_a_Plan|3:309|3:66d-.1|67.6|.05
 Covert_Affair|3:66d+.3|3:end|0|.045
 Sneaky_Snitch|4:0|4:69-.1|0|.05
 Investigations|4:let|4:72-.1|0|.05

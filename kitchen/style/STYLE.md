@@ -133,3 +133,6 @@ Pictures
 - Every new person gets a card that says WHO and WHAT, also side characters (oil man, helper).
 - No body parts pasted over a figure (prince's uniform). Things people do must be shown: hands take the blanket, then pull it.
 - Maps: no modern borders, empires as one solid shape. Very simple sentences.
+- FACES (final): `iran/film/calm11.js`. Two dots, thin brows, one small mouth line, small mouth when talking. White eyes only for real surprise. No veins, no rows of teeth, no giant grins.
+- MUSIC (user's ears): Investigations under conversations, Marty Gots a Plan under the story, used again and again. Whole incompetech library before mid-2021 (1388 pieces) checked against his Second Punic War film: only 5-6 clear matches, the rest of his music there is not from this library.
+- Hook order: funny question, gifts, receipt, "best friends" photo tears, "Let's rewind", years run back, story starts.
