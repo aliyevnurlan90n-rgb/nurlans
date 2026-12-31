@@ -49,8 +49,8 @@ L='''20|pen+.1|f_writing-pencil-tick|.3
 21|0+.2|g_crowd-1|.14|3
 21|d1+1|f_celebration-applause-small|.12|2
 21|d2+.4|g_creak1|.35
-21|moth|g_wing_flap-1|.35
-21|moth+.1|g_crickets-1|.12|.8
+21|d2+1.25|g_wing_flap-1|.35
+21|d2+1.4|g_crickets-1|.12|.8
 21|d3+.2|g_footstep_concrete_001|.3
 21|d3+.5|g_footstep_concrete_002|.3
 21|d3+.8|g_footstep_concrete_003|.3
@@ -78,8 +78,8 @@ L='''20|pen+.1|f_writing-pencil-tick|.3
 22|g4+.75|g_spring-1|.3
 22|g4+1.0|g_impactWood_heavy_002|.35
 22|usa+.3|g_airplane-1|.32|2
-22|lib|g_bell-1|.35
-22|lib+.5|g_clang-1|.18
+22|lib+.3|g_bell-1|.35
+22|lib+.6|g_clang-1|.18
 22|h3+.35|g_camera-1|.6
 22|h3+.65|f_foley-paper-slide|.4
 22|off+.4|g_ding-2|.2

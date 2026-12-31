@@ -138,3 +138,12 @@ Pictures
 - Hook order: funny question, gifts, receipt, "best friends" photo tears, "Let's rewind", years run back, story starts.
 - NAPOLEON FILM (his, 30 min, about 175 words a minute): one hero with one want is in nearly every scene; the hook is ONE silly idea that keeps growing in one room; talking scenes run long so a joke can build; old jokes come back later; the narrator teases people. Music matched there: Investigations (6:11, 6:24, 23:25), Marty Gots a Plan (23:53), Digya (23:43, 24:21), Minima (8:44), Sneaky Snitch (15:20).
 - IRAN v4: story is America + Iran only. Couples therapy is the spine; the America chair spins to the next president. Britain gets about half a minute.
+
+## New opening rules (measured on OverSimplified's Napoleon, used in Iran parts 20-23)
+- Hook: ONE room, one silly idea that keeps growing, very few words. His hook is about 55 words a minute; ours is about 100. Story after it: about 150-170 (his is about 200).
+- Hold a talking scene in one wide picture for 12-22 s, with short close-ups only on the punchline. New place about every 8-10 s in the story.
+- People are small (about a third of the height) inside a big, deep, detailed room. A plain white background is for quick word or calendar gags.
+- No narrator subtitles: only what people say, plus one or two key words on the picture.
+- Sitting people keep the USUAL short body and tiny feet, resting on the seat. Never long legs (user's correction).
+- An angry camera shake is one short jolt that dies out, never a whole line long.
+- A name card must be gone before the next scene starts.
