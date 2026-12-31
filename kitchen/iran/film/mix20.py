@@ -21,7 +21,14 @@ for p in PS:
         if t-last<.07 or q(t):continue
         last=t;ad(p,t,'f_whoosh-fast-medium' if k=='arr' else 'g_pop-3' if k=='pin' else ['g_pop-2','g_pop-4','g_pop-1'][int(t*10)%3],.22 if k=='arr' else .17)
     for t in EV[str(p)]['card']:ad(p,t,'f_foley-card-slide',.2,.35)
-L='''20|pen+.1|f_writing-pencil-tick|.3
+L='''20|z1|f_impact-heavy-hard|.4
+20|z1+.35|g_impactWood_medium_001|.35
+20|z1+.7|g_impactWood_medium_002|.35
+20|z3-.35|g_crickets-1|.12|.5
+20|phx+.35|g_creak1|.35|.25
+20|phx+.65|g_creak1|.35|.25
+20|phx+.95|g_creak1|.35|.25
+20|pen+.1|f_writing-pencil-tick|.3
 20|a5+.05|g_impactWood_heavy_001|.25
 20|pho|f_foley-paper-slide|.45
 20|pho+.2|g_impactWood_medium_001|.25
@@ -72,8 +79,10 @@ L='''20|pen+.1|f_writing-pencil-tick|.3
 22|pipe+1.1|g_cash-1|.35
 22|f6-.1|g_spring-1|.45
 22|f5|g_handleCoins2|.3
-22|mq|g_crowd-1|.2|4
-22|mq+.5|f_celebration-applause-small|.16|2.5
+22|q4+.1|f_impact-medium-firm|.25
+22|f9b+1.25|g_crowd-1|.3|1.3
+22|f9b+1.3|f_celebration-applause-small|.3|1.2
+22|f10+.75|f_whoosh-slow-soft|.25
 22|bed|f_foley-fabric-slide|.35
 22|sea|g_ocean_wave-1|.16|4
 22|g1+1|f_bass-rumble-medium|.3|1.6
@@ -82,10 +91,10 @@ L='''20|pen+.1|f_writing-pencil-tick|.3
 22|g4+.75|g_spring-1|.3
 22|g4+1.0|g_impactWood_heavy_002|.35
 22|usa+.3|g_airplane-1|.32|2
-22|lib+.3|g_bell-1|.35
-22|lib+.6|g_clang-1|.18
+22|lib|g_bell-1|.35
+22|t3+.3|g_clang-1|.18
 22|h3+.35|g_camera-1|.6
-22|h3+.65|f_foley-paper-slide|.4
+22|cov|f_foley-paper-slide|.4
 22|off+.4|g_ding-2|.2
 22|spin+.15|f_whoosh-slow-hard|.5|1.3
 22|spin+.2|g_creak1|.3|.9
@@ -95,7 +104,7 @@ L='''20|pen+.1|f_writing-pencil-tick|.3
 22|i1+.65|f_whoosh-fast-hard|.55
 22|i1+.8|g_impactGlass_light_001|.3
 22|sov+.1|g_pop-2|.3
-22|i2+1.6|f_bass-rumble-short|.3
+22|i2b+1.6|f_bass-rumble-short|.3
 22|plan+1.6|f_foley-fabric-slide|.35
 22|plan+.6|g_snore-1|.28
 22|plan+2.3|g_plastic-1|.15
@@ -104,7 +113,11 @@ L='''20|pen+.1|f_writing-pencil-tick|.3
 23|bord+.4|g_snore-1|.35
 23|j2+2.5|f_foley-paper-slide|.35
 23|j2+3.4|f_writing-marker-draw|.3|.4
-23|j6-.2|f_foley-paper-slide|.35
+23|car|g_generator-1|.14|1.6
+23|car+1.5|f_mechanical-switch-heavy|.2
+23|j6b-.42|f_foley-fabric-slide|.5
+23|j6b-.4|g_gasp-1|.2
+23|j6b+.6|f_foley-paper-slide|.35
 23|j9-.35|g_crickets-1|.13|.5
 23|k2|f_writing-pen-write|.35|.6
 23|k2+1.4|g_footstep_concrete_001|.2

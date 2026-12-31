@@ -2,12 +2,15 @@
 import sys,os,json,re,numpy as np,soundfile as sf
 from kokoro_onnx import Kokoro
 H=os.path.dirname(os.path.abspath(__file__));D,O=sys.argv[1:3];K=None
-V=dict(NA='am_michael',TR='am_santa',IR='am_onyx',TH='bf_emma',DM='am_puck',SU='am_fenrir',RK='bm_fable',BM='bm_george',KG='bm_lewis',CS='bm_daniel',MQ='bm_lewis',PH='am_puck',IK='am_adam',BG='am_echo',KR='am_liam',YS='am_eric',SH='am_eric',RP='am_puck')
+V=dict(NA='am_michael',TR='am_santa',IR='am_onyx',TH='bf_emma',DM='am_puck',SU='am_fenrir',RK='bm_fable',BM='bm_george',KG='bm_lewis',CS='bm_daniel',MQ='bm_lewis',PH='am_puck',IK='am_adam',BG='am_echo',KR='am_liam',YS='am_eric',SH='am_eric',RP='am_puck',MN='am_echo',TU='am_onyx',AM='am_liam')
 NS=1.24
 S20="""0
-+.7
-a1 TH .95 So. What seems to be the problem?
-+.45
++.12
+z1 TR 1.12 HE STARTED IT!
+=z2 IR 1.05 HE STARTED IT!
++.75
+z3 TH .92 ...I only said hello.
++.65
 a2 TR 1.0 He has a nuclear program.
 +.4
 a3 TH .98 I see. And where did he get that?
@@ -31,7 +34,7 @@ a8 TR .98 Did I sign the card?
 a9 IR .9 "To my best friend."
 +1.3
 @phx
-+.75
++1.45
 b1 TH 1.0 Okay. Any other presents?
 +.35
 b2 IR .88 Some jets.
@@ -117,7 +120,15 @@ f1 NA 1.24 Forty years later, Iran was sitting on a sea of oil.
 +.2
 @pipe
 f2 NA 1.24 But a British company got most of the money.
-+.12
++.25
+q1 MN 1.0 How much is ours?
++.2
+q2 BM .98 A little.
++.2
+q3 MN 1.0 Can we see the numbers?
++.25
+q4 BM .92 No.
++.35
 @sold
 f3 NA 1.24 An old king had sold it the rights. He was not good at this.
 +.2
@@ -129,13 +140,16 @@ f5 KG 1.05 DONE!
 f6 CS 1.1 You didn't even pretend to walk away!
 +.45
 @mq
-f7 NA 1.24 Then Iran got a new prime minister. Mohammad Mossadegh. People loved him.
-+.15
+f7b NA 1.24 So Iran chose a new prime minister. Mohammad Mossadegh.
++.2
+@bal
+f9b MQ 1.0 The oil is OURS!
++1.3
+f10 MQ .95 Good. Back to bed.
++.35
 @bed
-f8 NA 1.24 And he often worked from bed. In pajamas.
-+.4
-f9 MQ .95 The oil is ours now.
-+.4
+f8b NA 1.24 He really did run Iran from his bed. In pajamas.
++.35
 @sea
 g1 NA 1.24 Britain was furious. It sent warships, and scared away the buyers.
 +.12
@@ -147,25 +161,34 @@ g3 BM 1.0 I had a speech.
 g4 NA 1.1 Bye, Britain.
 +.9
 @usa
-g5 NA 1.24 But America liked Mossadegh. He flew over.
-+.1
+g5b NA 1.24 But America liked him.
++.75
 @tru
-g6 NA 1.24 He met the president.
-+.1
++.2
+t1 TU 1.0 Nice pajamas.
++.2
+t2 MQ .95 Thank you.
++.3
 @lib
 g7 NA 1.24 He visited the Liberty Bell.
-+.12
++.2
+t3 MQ .95 It's broken.
++.25
+t4 AM 1.0 We know.
++.35
 @pho
-g8 NA 1.24 And Time magazine made him Man of the Year.
 +.3
 h1 PH 1.05 Could you stand up for the photo, sir?
 +.4
 h2 MQ .92 No.
 +.3
 h3 PH 1.0 PERFECT!
-+.75
++.35
+@cov
+g8b NA 1.24 Time magazine made him Man of the Year.
++.4
 @off
-h4 NA 1.22 So America and Iran were friends. And then America did something it does every few years.
+h4b NA 1.24 America and Iran were friends. Then America did what it does every few years.
 +.25
 @spin
 +1.5
@@ -182,7 +205,7 @@ h9 IK 1.05 GET THE PLANE!
 i1 NA 1.1 I said BYE, Britain.
 +.85
 @sov
-i2 NA 1.24 Mossadegh wasn't a communist. But America was terrified of the Soviets, and they lived right next door to Iran.
+i2b NA 1.24 He wasn't a communist. But America was scared of the Soviets. And they lived right next door.
 +.15
 @plan
 i3 NA 1.2 So it made a secret plan. To get rid of its own Man of the Year.
@@ -201,7 +224,10 @@ j4 KR 1.0 Please. Mister Scar On Right Forehead was my father.
 @shah
 j5 NA 1.24 Iran also had a king. The Shah. He was young, he was nervous, and only he could fire Mossadegh.
 +.3
-j6 KR 1.05 Just sign here.
+@car
+j5b NA 1.24 Kermit says he came to see him at night, hiding under a blanket.
++.7
+j6b KR 1.0 You only have to sign one letter.
 +.25
 j7 YS 1.0 What if it goes wrong?
 +.3
