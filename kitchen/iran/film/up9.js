@@ -53,6 +53,8 @@ Object.assign(PL,{
 });
 // bunker wall with a map on the board
 const bmap=(t,m,f)=>{pl('bunk',t);c.save();c.beginPath();c.rect(446,156,1028,418);c.clip();c.translate(960,365);c.scale(.54,.54);c.translate(-960,-540);map9(m);col9(m,'Iran',C9.ir);if(f)f();c.restore()};
+// little soldiers walking over the map, from a to b (lon,lat)
+const mar9=(t,mk,m,a,b,n,id,o={})=>{const s=T_(mk);if(t<s)return;for(let i=0;i<n;i++){const u=ease(cl((t-s-i*.12)/1.5)),x=mix(m.X(a[0]),m.X(b[0]),u)+(i%3-1)*74,y=mix(m.Y(a[1]),m.Y(b[1]),u)+Math.floor(i/3)*52,q=u>0&&u<1;who(id,x,y-(q?10*Math.abs(Math.sin(t*13+i)):0),.44,{l:b[0]<a[0]?1:0,f:'flat',still:1,rot:q?.06*Math.sin(t*13+i):0,...o})}};
 // people sitting on the benches of a round hall
 const sen9=(t,o={})=>{pl('sen',t);for(let r=0;r<3;r++){const n=9+r*2;const Y=x=>[400,535,672][r]+70*Math.pow((x-960)/1000,2);for(let i=0;i<n;i++){const x=50+i*(1820/(n-1));if(o.gap&&r===2&&Math.abs(x-960)<o.gap)continue;act('man',x,Y(x)+170+(o.up?-5*Math.abs(Math.sin(t*6+i*1.3+r)):0),{k:.56+r*.05,l:x>960?1:0,cst:1,still:1,f:Array.isArray(o.f)?o.f[(i*3+r)%o.f.length]:o.f||'flat',g:Array.isArray(o.g)?o.g[(i*2+r)%o.g.length]:o.g||'hang',hair:['#8a5a30','#d9d4c6','#3a2a20','#8b8681','#c49a4a'][(i*2+r)%5],...((i+r)%5===1?{bald:1}:{}),col:['#2f3542','#46505e','#3f434c','#5a4a42','#26365a'][(i+r*2)%5],tie:['#c4302b','#3f5f95','#e8c36a'][i%3],...((i+r)%4===2?{gl:1}:{})})}pr('bench'+r,2100,300,60,100,1.2,()=>sh(`M-40,${76} Q960,${-64} 1960,${76} L1960,${236} Q960,${96} -40,${236}Z`,['#8a5a3a','#7a4d30','#6a4228'][r],{b:10,e:15,br:5,w:3.6}),0,[432,566,702][r])}};
 // backs of heads: people who watch

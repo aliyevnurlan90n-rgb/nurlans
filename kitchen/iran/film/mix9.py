@@ -272,80 +272,119 @@ L='''2|24+.2|g_cash-1|.3
 13|rcp+.05|f_foley-paper-slide|.3
 13|tea+1.7|g_pour-1|.25|.8
 13|tea+2.7|g_pour-2|.25|.8
-13|hold|g_clock_tick-1|.08|3.2'''
+13|hold|g_clock_tick-1|.08|3.2
+2|27+.3|g_crowd-1|.05|3
+4|wash+.2|f_celebration-applause-small|.12|1.4
+7|132c+1|g_crowd-1|.10|2.8
+9|170c+.3|g_camera-1|.2
+9|170c+1.0|g_camera-2|.2
+9|170c+1.7|g_camera-1|.18
+9|176c+.2|g_gavel-1|.35
+10|183d|g_crowd-1|.07|1.6
+11|210d+.6|g_crowd-1|.08|1.8'''
 for l in L.split('\n'):
     q=l.split('|');ad(int(q[0]),q[1],q[2],float(q[3]),float(q[4]) if len(q)>4 else None,float(q[5]) if len(q)>5 else 1.0)
 bed(12,'g_clock_tick-1','gen','end-.3',.10);bed(11,'g_clock_tick-1','cut+1','row',.05);bed(13,'g_campfire-1','night','port',.03)
 # ---- music, all Kevin MacLeod (incompetech.com, CC BY 4.0): track|from|to|start second|loudness
 MU='''Covert_Affair|1:.35|1:13.6|20|.05
-Bumbly_March|1:13.62|1:27.88|20|.066
-Marty_Gots_a_Plan|1:28.35|1:37.3|0|.052
-Digya|1:37.4|1:56.9|0|.066
-Fast_Talkin|1:56.95|2:26a|6|.07
-Desert_City|2:26a|2:gush|0|.06
-Bumbly_March|2:gush|2:s2|28|.066
-Five_Armies|2:s2|2:hill|0|.056
-Fluffing_a_Duck|2:hill|2:end|0|.056
-Digya|3:0|3:bed|24|.056
-Monkeys_Spinning_Monkeys|3:bed|3:blk|0|.05
-Exotic_Battle|3:nat|3:call|0|.056
-Hitman|3:call|3:end|0|.056
-Sneaky_Snitch|4:0|4:hat|0|.06
-Carefree|4:hat|4:74d|0|.056
-Faceoff|4:74d|4:74g|0|.05
-Long_Note_One|4:74g|4:rest|0|.03
-Dances_and_Dames|4:rest|4:wash|0|.06
-Dark_Times|4:wash|4:end|0|.05
-Local_Forecast_-_Elevator|5:0|5:tent|0|.058
-Heroic_Age|5:tent|5:cold|0|.05
-Night_Cave|5:cold|5:end|0|.045
-Infados|6:0|6:ny|0|.052
-Dances_and_Dames|6:ny|6:street|40|.05
-Ibn_Al-Noor|6:street|6:fly|0|.05
-Desert_City|6:fly|6:124c|20|.045
-Long_Note_One|6:124c|6:fam|30|.03
-Digya|6:fam|6:ill|40|.045
-The_Descent|6:ill|6:end|0|.05
-Faceoff|7:0|7:shred|10|.05
-Investigations|7:shred|7:six|0|.06
-Hard_Boiled|7:six|7:kit|0|.056
-Outfoxing_the_Fox|7:kit|7:end|0|.055
-Expeditionary|8:0|8:dust|0|.05
-Constance|8:159a|8:dark|0|.045
-Lightless_Dawn|8:dark|8:163a|0|.045
-Marty_Gots_a_Plan|8:163a|8:end|20|.055
-Outfoxing_the_Fox|9:0|9:gulf|30|.055
-Invariance|10:0|10:post|0|.05
-Local_Forecast_-_Elevator|10:post|10:191a|30|.056
-Bumbly_March|10:191a|10:hall|20|.055
-I_Knew_a_Guy|10:hall|10:198a|0|.055
-Night_Cave|10:198a|10:base|20|.05
-Sneaky_Snitch|10:base|10:end|30|.055
-Kool_Kats|11:0|11:jan|0|.055
-Hall_of_the_Mountain_King|11:jan|11:cut|50|.075
-Digya|11:215|11:bell|24|.035
-Monkeys_Spinning_Monkeys|11:221|11:left|0|.05
-Invariance|11:left|11:tab2|40|.05
-Local_Forecast_-_Elevator|11:tab2|11:end|10|.05
-Aftermath|12:0|12:sky|0|.045
-The_Chamber|12:two|12:oct|0|.04
-Long_Note_One|12:oct|12:lamp|0|.028
-Fluffing_a_Duck|12:talks|12:ref|20|.05
-Mystic_Force|12:ref|12:war12|0|.045
-Exotic_Battle|12:war12|12:246f|30|.045
-Night_Cave|12:ops|12:gen-.3|30|.045
-Long_Note_One|13:27.0|13:cls|40|.02
-Invariance|13:horm|13:night|20|.03
-Digya|13:port|13:ring|0|.045
-Desert_City|13:whole|13:black+1|0|.055'''
+Bumbly_March|1:13.62|1:18.7|20|.05
+Sneaky_Snitch|1:18.72|1:27.88|0|.05
+Digya|1:28.0|1:33.0|0|.045
+Digya|1:33.75|1:36.95|0|.055|R
+Digya|1:37.3|1:42.4|6|.05
+Desert_City|1:42.45|1:49.6|0|.05
+Heroic_Age|1:49.62|1:56.6|0|.045
+Fast_Talkin|1:56.7|2:23-.1|6|.05
+Bumbly_March|2:24-.05|2:27-.1|28|.045
+Minima|2:27|2:32-.15|0|.045
+Kool_Kats|2:33a|2:s2|0|.05
+Five_Armies|2:s2|2:39-.1|0|.045
+Fluffing_a_Duck|2:39-.1|2:43-.1|0|.05
+Digya|2:swap|3:46-.1|0|.045
+Carefree|3:half|3:bed|0|.045
+Monkeys_Spinning_Monkeys|3:bed|3:57-.1|0|.043
+Exotic_Battle|3:nat|3:62-.1|0|.045
+Hitman|3:64|3:end|0|.05
+Sneaky_Snitch|4:0|4:69-.1|0|.05
+Investigations|4:let|4:72-.1|0|.05
+Heroic_Age|4:73a|4:74g|30|.05
+Long_Note_One|4:74g|4:78-.1|0|.024
+Digya|4:bin|4:wash|24|.045
+Dark_Times|4:wash|4:end|0|.04
+Carefree|5:0|5:cart|20|.05
+Local_Forecast_-_Elevator|5:cart|5:91-.1|0|.047
+Expeditionary|5:tent|5:97-.1|0|.045
+Night_Cave|5:dg|5:102-.1|0|.045
+The_Chamber|5:cold|5:106-.1|0|.036
+Desert_City|6:0|6:110-.1|20|.043
+Dances_and_Dames|6:ny|6:clink|40|.045
+Exotic_Battle|6:street|6:118-.1|0|.045
+Fast_Talkin|6:go|6:123-.3|20|.045
+Constance|6:rev|6:124c-.1|0|.035
+Long_Note_One|6:124d|6:gate|30|.026
+Faceoff|7:0|7:135-.1|10|.045
+Investigations|7:137a|7:138-.1|0|.048
+Digya|7:strip|7:142-.1|0|.045
+Covert_Affair|7:six|7:holly|20|.048
+Kool_Kats|7:holly|7:149-.1|20|.047
+Hard_Boiled|7:150a|7:air|0|.047
+Outfoxing_the_Fox|7:air|7:154-.1|0|.047
+Expeditionary|8:0|8:bus|0|.043
+Constance|8:159a|8:dark|0|.036
+Lightless_Dawn|8:irq|8:161-.1|0|.04
+Dark_Times|8:war|8:162d-.1|0|.036
+Marty_Gots_a_Plan|8:163a|8:168-.1|20|.046
+Investigations|9:0|9:173-.1|20|.046
+Fluffing_a_Duck|9:guards|9:176a|0|.048
+Covert_Affair|9:176a|9:178-.1|40|.046
+Invariance|10:0|10:fuel|0|.04
+Minima|10:fuel|10:post|20|.043
+Local_Forecast_-_Elevator|10:post|10:189-.1|30|.046
+Bumbly_March|10:191a|10:hall|20|.047
+I_Knew_a_Guy|10:hall|10:195-.1|0|.046
+Mystic_Force|10:198a|10:base|0|.042
+Americana|10:base|10:201-.1|20|.045
+Five_Armies|11:0|11:tab|20|.045
+Kool_Kats|11:tab|11:209-.1|40|.046
+Carefree|11:deal|11:212-.1|0|.045
+Hall_of_the_Mountain_King|11:jan|11:cut|50|.06
+Digya|11:row|11:223-.1|34|.04
+Invariance|11:left|11:226-.1|40|.042
+Aftermath|12:0|12:230b-.1|0|.036
+The_Chamber|12:two|12:oct|0|.034
+Long_Note_One|12:oct|12:lamp|0|.022
+Fluffing_a_Duck|12:talks|12:239-.1|20|.046
+Fluffing_a_Duck|12:walk|12:242-.1|26|.048
+Fluffing_a_Duck|12:244|12:ref|32|.045
+Mystic_Force|12:ref|12:cup|0|.04
+Exotic_Battle|12:war12|12:246f-.1|30|.038
+Night_Cave|12:ops|12:gen-.3|30|.042
+Digya|12:250+1|12:end|0|.04
+Invariance|13:0|13:251b+1.8|40|.026
+Earth_Prelude|13:252a|13:252c-.1|0|.028
+Long_Note_One|13:27.0|13:cls|40|.018
+Invariance|13:horm|13:pics|20|.028
+Aftermath|13:emp|13:night|20|.026
+Digya|13:port|13:ring|0|.036
+Desert_City|13:whole|13:263-.1|0|.044
+Digya|13:black|13:end-.3|0|.05'''
 def at_(s):
     p,a=s.split(':');return T(int(p),float(a) if a=='0' or re.match(r'^\d*\.\d+$',a) else a)
-for l in MU.split('\n'):
-    n,a,b,of,g=l.split('|');a,b=at_(a),at_(b);assert b>a,l
+Q=[];ML=MU.split('\n')
+for j,l in enumerate(ML):
+    q=l.split('|');n,a,b,of,g=q[:5];a,b=at_(a),at_(b);assert b>a,l
     r=subprocess.run(['ffmpeg','-v','error','-stream_loop','2','-ss',of,'-t',str(b-a+.4),'-i',f'{P}/mus_{n}.mp3','-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout
-    x=np.frombuffer(r,np.float32).astype(float);k=SR//2;m=len(x)//k*k;e=np.sqrt((x[:m].reshape(-1,k)**2).mean(1));g=float(g)/max(1e-4,np.sqrt((e[e>.2*e.max()]**2).mean()));x=x*g
-    k=int(.25*SR);x[:k]*=np.linspace(0,1,k);k=int(.4*SR);x[-k:]*=np.linspace(1,0,k);i=int(a*SR);x=x[:NS-i];Mu[i:i+len(x)]+=x
+    x=np.frombuffer(r,np.float32).astype(float);k=SR//2;m=len(x)//k*k;e=np.sqrt((x[:m].reshape(-1,k)**2).mean(1));g=float(g)/max(1e-4,np.sqrt((e[e>.2*e.max()]**2).mean()));x=np.clip(x*g,-.3,.3)
+    if 'R' in q[5:]:x=x[::-1].copy()
+    stop=j+1==len(ML) or at_(ML[j+1].split('|')[1])-b>.35     # a real stop is short and sharp, a change of piece overlaps
+    if stop:x=x[:int((b-a+.1)*SR)]
+    k=int(.08*SR);x[:k]*=np.linspace(0,1,k);k=int((.18 if stop else .4)*SR);x[-k:]*=np.linspace(1,0,k);i=int(a*SR);x=x[:NS-i];Mu[i:i+len(x)]+=x;Q.append((a,b))
     if len(x)<(b-a)*SR-SR:print('SHORT',l)
+# quiet room air where the music stops, so it never sounds broken
+from scipy.signal import lfilter
+rm=lfilter([1],[1,-.97],np.random.default_rng(4).normal(0,1,NS));rm*=.0045/rm.std();ga=np.ones(NS);[ga.__setitem__(slice(int(a*SR),int(b*SR)),.0) for a,b in Q];k=SR//4;cs=np.cumsum(np.pad(ga,(k//2,k//2),'edge'));A+=rm*((cs[k:]-cs[:-k])/k)[:NS]
+g_=[(b,Q[i+1][0]-b) for i,(a,b) in enumerate(Q[:-1]) if Q[i+1][0]-b>.35];L_=sorted(b-a for a,b in Q)
+print('music',round(sum(L_)/TOT*100),'% pieces',len(Q),'per min',round(len(Q)/TOT*60,1),'median',round(L_[len(L_)//2],1),'longest',round(L_[-1],1),'stops',len(g_),'median stop',round(sorted(x for _,x in g_)[len(g_)//2],1));print('long stops',[(round(a,1),round(x,1)) for a,x in g_ if x>8])
 # ---- voices
 def voice(t,f,k=1):
     x,r=sf.read(f);x=x if x.ndim==1 else x.mean(1);g=np.gcd(r,SR);x=resample_poly(x,SR//g,r//g);q=np.abs(x);x=x*(.115/np.sqrt((x[q>.05*q.max()]**2).mean()));x=np.tanh(x*1.4)/1.4*k;i=int(t*SR);x=x[:NS-i];Vo[i:i+len(x)]+=x;dk[max(0,i-2400):i+len(x)]=.5
@@ -355,6 +394,6 @@ for p in TL:
     for l in TL[p]['L']:voice(OFF[p]+l['a'],f"{P}/tv9/{l['id']}.wav")
 k=9600;cs=np.cumsum(np.pad(dk,(k//2,k//2),'edge'));dk=(cs[k:]-cs[:-k])/k;dk=dk[:NS]
 os.makedirs(P+'/snd',exist_ok=True)
-for nm,X in(('music',A[:len(dk)]*dk*.85+Vo[:len(dk)]+Mu[:len(dk)]*(.45+(dk-.5)*1.1)),('nomusic',A[:len(dk)]*dk*.85+Vo[:len(dk)])):
+for nm,X in(('music',A[:len(dk)]*dk*.85+Vo[:len(dk)]+Mu[:len(dk)]*(.8+(dk-.5)*.4)),('nomusic',A[:len(dk)]*dk*.85+Vo[:len(dk)])):
     X=np.tanh(X*1.1)/1.1;X=np.stack([X,X],1);sf.write(f'{P}/snd/{nm}.wav',X/max(1,np.abs(X).max()),SR)
 json.dump({'off':OFF,'tot':TOT,'O1':O1},open(P+'/snd/off.json','w'));print('total',TOT,'opening',O1,{k:round(v,2) for k,v in OFF.items()})

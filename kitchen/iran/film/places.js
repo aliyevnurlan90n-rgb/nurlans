@@ -96,11 +96,12 @@ const bazP=()=>{seed=61;full('#c99a62');for(let i=0;i<4;i++){const x=40+i*480;sh
 // ---------- the map of Persia, 1901. no faces ----------
 const MX=l=>(l-34.5)*46,MY=a=>(42.6-a)*54;
 const blobs=(p,L)=>{c.save();c.clip(p);blur(16,()=>L.forEach(([x,y,r,q])=>{c.fillStyle=q;c.fill(E(x,y,r*1.5,r))}));c.restore()};
-const persia=()=>{const D=window.DARK?1:0;return lay('persia'+D,1920,1080,0,0,1.6,()=>{if(D)full('#16233f');else sea5(1920,1080);const N=Object.keys(IRG),all=N.map(n=>irP(MX,MY,n));if(!D)shal(all,.8);c.lineJoin='round';c.strokeStyle=K;c.lineWidth=9;all.forEach(p=>c.stroke(p));c.strokeStyle='#fffdf4';c.lineWidth=5.5;all.forEach(p=>c.stroke(p));
- const land=new Path2D();all.forEach(p=>land.addPath(p));c.fillStyle='#c9bd8a';c.fill(land);c.lineWidth=1.8;c.strokeStyle='#c9bd8a';all.forEach(p=>c.stroke(p));
- seed=77;const L=[];for(let i=0;i<70;i++){const x=rr(-40,1960),y=rr(-40,1120);L.push([x,y,rr(40,120),y<330?(i%2?'rgba(96,128,78,.55)':'rgba(128,150,92,.5)'):(i%3?'rgba(222,196,140,.55)':'rgba(160,140,92,.42)')])}blobs(land,L);
+const persia=()=>{const D=window.DARK?1:0;return lay('persia'+D,1920,1080,0,0,1.6,()=>{full('#0f1a48');const N=Object.keys(IRG),all=N.map(n=>irP(MX,MY,n)),land=new Path2D();all.forEach(p=>land.addPath(p));seed=77;c.lineJoin='round';
+ // same satellite look as map9 in up9.js: dark sea, desert and green land, white borders
+ blur(30,()=>{for(let i=0;i<30;i++){c.fillStyle=i%2?'rgba(60,96,190,.20)':'rgba(4,8,30,.35)';c.fill(E(rr(0,1920),rr(0,1080),rr(90,300),rr(20,70)))}});blur(16,()=>{c.lineWidth=40;c.strokeStyle='rgba(70,140,200,.55)';c.stroke(land)});
+ c.fillStyle='#b9a56c';c.fill(land);c.lineWidth=2;c.strokeStyle='#b9a56c';all.forEach(p=>c.stroke(p));c.save();c.clip(land);for(let y=-20;y<1110;y+=22)for(let x=-20;x<1950;x+=26){const g=y+rr(-90,90)<300;c.globalAlpha=.9;c.fillStyle=g?['#5c7a45','#6a8650','#8f955c'][Math.floor(rr(0,3))]:['#c9ae72','#bfa266','#d0b67c','#b3965c'][Math.floor(rr(0,4))];c.fill(E(x+rr(-8,8),y+rr(-8,8),rr(18,34),rr(13,24)))}c.globalAlpha=1;for(let i=0;i<900;i++){c.fillStyle=i%2?'rgba(255,240,200,.13)':'rgba(30,30,10,.16)';c.fill(E(rr(0,1920),rr(0,1080),rr(5,20),rr(2,7)))}c.restore();
  for(const[a,b,k]of[[42.4,39.6,1.1],[40.6,38.4,1],[43.4,41.6,1],[45.6,42,1],[69,35.4,1.2],[70.6,36.4,1.1],[67.4,34.4,1],[36.5,37.4,.9]])MNT(MX(a),MY(b),k*1.25,0);
- c.globalAlpha=.55;TXT('RUSSIA',MX(64.5),MY(39),66,'#fff');TXT('OTTOMAN',MX(41),MY(36),44,'#fff');TXT('EMPIRE',MX(41),MY(35.05),44,'#fff');c.globalAlpha=1})};
+ c.globalAlpha=.8;TXT('RUSSIA',MX(64.5),MY(39),66,'#fff');TXT('OTTOMAN',MX(41),MY(36),44,'#fff');TXT('EMPIRE',MX(41),MY(35.05),44,'#fff');c.globalAlpha=1})};
 // a country in one strong colour with a thick white border
 const land9=(q,u=1)=>{c.save();c.lineJoin='round';c.globalAlpha=u;c.strokeStyle='rgba(20,14,10,.9)';c.lineWidth=15;c.stroke(perP);c.fillStyle=q;c.fill(perP);c.save();c.clip(perP);blur(26,()=>{c.strokeStyle='rgba(60,30,0,.28)';c.lineWidth=46;c.stroke(perP)});c.restore();c.restore()};
 const rim9=()=>{c.save();c.lineJoin='round';c.strokeStyle='#fffdf4';c.lineWidth=9;c.stroke(perP);c.restore()};
