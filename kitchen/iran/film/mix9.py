@@ -322,12 +322,13 @@ MU='''Investigations|0:.3|0:fly|0|.05
 Exotic_Battle|0:fly|1:33.0|0|.052
 Exotic_Battle|1:33.75|1:36.95|0|.055|R
 Digya|1:37.3|1:56.6|0|.05
-Marty_Gots_a_Plan|1:56.7|2:24-.05|0|.05
-Infados|2:26a|2:33b+1.6|0|.047
+Marty_Gots_a_Plan|1:56.7|2:25-.05|0|.05
+Infados|2:26a-.3|2:33b+1.6|0|.047
 Covert_Affair|2:drop|2:39-.1|0|.05
 Dances_and_Dames|2:39+.9|3:coin|0|.05
 I_Knew_a_Guy|3:coin|3:55-.1|0|.047
 Thinking_Music|3:56|3:58-.05|0|.05
+Thinking_Music|3:blk+.15|3:59-.1|22|.05
 Faceoff|3:nat|3:309-.1|0|.048
 Fast_Talkin|3:309|3:end|0|.05
 Sneaky_Snitch|4:0|4:69-.1|0|.05
