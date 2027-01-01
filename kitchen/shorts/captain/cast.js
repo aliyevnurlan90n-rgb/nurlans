@@ -31,3 +31,6 @@ addP('kai',{b:'uni',gold:1,c:'#f1eee2',hat:'pick',sk:'#f0c2a0',hc:'#6b4526',hair
 for(const n of ['so1','so2','so3'])PEOPLE[n].hair='short';
 useP('wil cap may tre gnt gn2 so1 so2 so3 kai');
 Object.assign(CO,{WI:'wil cap',MY:'may',GT:'gnt',SO:'so1',SP:'so2',TR:'tre'});
+
+// solid noses: nothing of the eye shines through the bridge of the nose
+for(const [n,d] of [['may','M560,440 C560,490 530,520 534,548 C540,566 566,566 576,560 C590,566 612,562 612,544 C610,516 588,480 584,440Z'],['tre',0],['so3',0],['gn2','M562,436 L584,440 C586,470 596,480 600,490 L560,500 C552,490 560,460 562,436Z']]){const o=NOSE[n],col=dk(PEOPLE[n].sk,.95);NOSE[n]=c=>{NK=null;fil(c,d||'M562,438 L584,440 C606,462 584,480 604,500 C624,522 610,544 586,540 C570,547 556,546 548,538 C538,528 542,516 552,508 C560,486 560,462 562,438Z',col);o(c)}}

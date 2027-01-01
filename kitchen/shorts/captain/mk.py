@@ -4,32 +4,32 @@ from kokoro_onnx import Kokoro
 D,O=sys.argv[1:3];os.makedirs(O,exist_ok=True);K=None;H=os.path.dirname(os.path.abspath(__file__))
 V=dict(WI='bm_lewis',MY='bm_fable*1.08',GT='bm_george*1.05',SP='am_onyx',TR='bm_daniel*1.12',GR='bf_isabella*1.06',NB='am_puck*.95',GE='bm_george*1.08',JB='bm_lewis*1.42',JK='bm_lewis*1.3',JC='bm_lewis',TE='am_echo',TO='am_echo*.86',NA='am_michael',MW='bf_isabella',FA='bm_daniel',MO='bf_emma',VN='af_heart',BA='af_sky*1.25',KC='af_sky*1.12',SO='am_puck',PE='af_sky*1.5',TM='am_puck*1.35',DO='bm_fable*1.02',MA='am_puck*1.38',VT='am_onyx*.95',RE='bm_lewis*.97',SA='bm_george',SB='bm_lewis',SC='bm_daniel*.92',KJ='bm_lewis*1.05',PH='bm_fable*.92')
 S='''=1
-.9 h1 WI 1.12 YOU ARE UNDER ARREST!
-2.55 h2 MY 1.15 FOR WHAT?!
-4.3 h3 WI .95 Good question.
-5.75 n1 NA 1.08 This is not a captain.
-7.15 n2 NA 1.05 He makes shoes.
-8.6 n3 NA 1.12 Berlin, 1906. Nobody respected Wilhelm.
-12.5 n4 NA 1.12 So he bought a used uniform.
-15.0 g1 GT 1.1 CAPTAIN!
-16.5 n5 NA 1.1 Then he met real soldiers.
-18.3 w1 WI 1.0 FOLLOW ME!
-23.4 w2 WI 1.12 Why are they following me?
-25.2 n6 NA 1.15 So he marched them to a town hall, and arrested the mayor.
-28.6 y1 MY 1.15 FOR WHAT?!
-29.9 y2 WI .9 Yes.
-30.7 s1 SO 1.0 Yes.
-32.4 n7 NA 1.12 Then he took the town's money.
-34.3 t1 TR 1.12 Can I get a receipt?
-36.0 w3 WI 1.0 Of course.
-37.0 n8 NA 1.15 He signed it with the name of his old prison boss.
-40.2 w4 WI 1.05 Guard this room!
-42.6 s2 SO 1.1 What are we guarding?
-43.9 s3 SP 1.0 It's a secret.
-45.3 n9 NA 1.15 Ten days later, he was caught. And the Kaiser read the story.
-51.2 n10 NA 1.12 He laughed. And later, he pardoned him.
-54.0 n11 NA 1.1 Nobody respected Wilhelm.
-55.6 n12 NA 1.05 They respected the hat.'''
+1.55 h1 WI 1.12 YOU ARE UNDER ARREST!
+3.0 h2 MY 1.15 FOR WHAT?!
+5.35 h3 WI .95 Good question.
+6.7 n1 NA 1.08 This is not a captain.
+8.15 n2 NA 1.05 He makes shoes.
+9.7 n3 NA 1.12 Berlin, 1906. Nobody respected Wilhelm.
+13.5 n4 NA 1.12 So he bought a used uniform.
+16.25 g1 GT 1.1 CAPTAIN!
+17.6 n5 NA 1.1 Then he met real soldiers.
+19.4 w1 WI 1.0 FOLLOW ME!
+24.0 w2 WI 1.12 Why are they following me?
+25.7 n6 NA 1.15 So he marched them to a town hall, and arrested the mayor.
+29.15 y1 MY 1.15 FOR WHAT?!
+30.7 y2 WI .9 Yes.
+31.5 s1 SO 1.0 Yes.
+33.5 n7 NA 1.12 Then he took the town's money.
+35.25 t1 TR 1.12 Can I get a receipt?
+37.0 w3 WI 1.0 Of course.
+38.0 n8 NA 1.15 He signed it with the name of his old prison boss.
+41.2 w4 WI 1.05 Guard this room!
+43.5 s2 SO 1.1 What are we guarding?
+44.85 s3 SP 1.0 It's a secret.
+46.35 n9 NA 1.15 Ten days later, he was caught. And the Kaiser read the story.
+52.05 n10 NA 1.12 He laughed. And later, he pardoned him.
+54.5 n11 NA 1.1 Nobody respected Wilhelm.
+56.25 n12 NA 1.05 They respected the hat.'''
 def tts(v,s,x):
     global K
     K=K or Kokoro(D+'/k.onnx',D+'/voices.bin');v,_,p=v.partition('*');p=float(p or 1);x=re.sub(r"\b[A-Z']{3,}\b",lambda m:m[0].lower(),x).replace('100 bc','one hundred B C').replace('100 BC','one hundred B.C.').lstrip('.');x=x.replace('1906','nineteen oh six').replace('Kaiser','Kyzer');x=x[0].upper()+x[1:]
