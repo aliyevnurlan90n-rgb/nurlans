@@ -34,10 +34,10 @@ const mk=o=>({leg:110,len:220,arm:[98,96],chin:4,b:88,...o,sh:o.b||88,wa:o.b||88
 const WIL={lead:1,sk:'#edc3a0',W:116,J:96,H:250,hair:'bald',hc:'#b5b0a8',nose:1.15,must:'droop',mc:'#c9c4bb',bc:'#8d887f',old:1,len:216,b:84};
 const CH={wil:mk({...WIL,v:'WI',body:'apron'}),cap:mk({...WIL,v:'WI',hat:'pick',hs:1.1,body:'officer',len:232}),
  po:mk({lead:1,v:'PO',sk:'#eab18f',W:134,J:132,H:258,hair:'brush',hc:'#4b2c20',nose:1,must:'walrus',mc:'#4b2c20',bc:'#2a1713',thick:1,leg:120,len:250,b:124,body:'police'}),
- so:mk({v:'SO',sk:'#fbe0c8',W:130,H:250,hair:'sides',hc:'#c27a3c',hat:'krat',hs:1.1,hy:-8,leg:108,len:210,b:84,body:'soldier'}),
- fat:mk({sk:'#f6cdb0',W:156,H:262,hair:'sides',hc:'#5a3520',hat:'krat',hs:1,leg:104,len:232,b:138,body:'soldier'}),
- thin:mk({sk:'#f8dcc0',W:104,H:262,hair:'sides',hc:'#2c2120',hat:'krat',hs:1,leg:170,len:236,b:58,body:'soldier'}),
- sho:mk({sk:'#efc39c',W:122,H:218,hair:'sides',hc:'#6b3c1e',hat:'krat',hs:1.16,leg:76,len:150,b:80,body:'soldier'}),
+ so:mk({cut:'curl',v:'SO',sk:'#fbe0c8',W:130,H:250,hair:'sides',hc:'#c27a3c',hat:'krat',hs:1.1,hy:-8,leg:108,len:210,b:84,body:'soldier'}),
+ fat:mk({cut:'bowl',sk:'#f6cdb0',W:156,H:262,hair:'sides',hc:'#5a3520',hat:'krat',hs:1,leg:104,len:232,b:138,body:'soldier'}),
+ thin:mk({cut:'slick',sk:'#f8dcc0',W:104,H:262,hair:'sides',hc:'#2c2120',hat:'krat',hs:1,leg:170,len:236,b:58,body:'soldier'}),
+ sho:mk({cut:'mop',sk:'#efc39c',W:122,H:218,hair:'sides',hc:'#6b3c1e',hat:'krat',hs:1.16,leg:76,len:150,b:80,body:'soldier'}),
  mus:mk({sk:'#f0c29f',W:126,H:248,hair:'sides',hc:'#2a1a14',must:'handle',mc:'#2a1a14',hat:'krat',hs:1,leg:120,len:226,b:92,body:'soldier'}),
  may:mk({v:'MY',sk:'#f9d2b8',W:138,H:252,hair:'wave',hc:'#8a5427',leg:112,len:226,b:112,body:'mayor'}),
  tre:mk({v:'TR',sk:'#f9e0c8',W:108,H:256,hair:'part',hc:'#55453a',gl:1,leg:120,len:214,b:66,body:'clerk'}),
@@ -60,22 +60,47 @@ const HAT={
  bowl:(g,yw,fx)=>{const {W,H}=g,y=-H*.7;S(`M${-W*.92},${y+4} C${-W},${y-130} ${W},${y-130} ${W*.92},${y+4}Z`,'#5b4630',7,{sh:[-30,y-20,W,100,.25],in:()=>{c.fillStyle='#3b2c1d';c.fillRect(-W,y-34,W*2,30)}});S(`M${-W-30},${y-12} Q0,${y+24} ${W+30},${y-12} Q${W+26},${y+14} ${W*.6},${y+18} Q0,${y+34} ${-W*.6},${y+18} Q${-W-26},${y+14} ${-W-30},${y-12}Z`,'#5b4630',7)},
  lady:(g,yw,fx)=>{const {W,H}=g,y=-H*.74;S(`M${-W*.8},${y} C${-W*.8},${y-90} ${W*.8},${y-90} ${W*.8},${y}Z`,'#d9b56c',7,{in:()=>{c.fillStyle='#7e3f4c';c.fillRect(-W,y-30,W*2,34)}});S(`M${-W-56},${y+2} Q0,${y-26} ${W+56},${y+2} Q0,${y+52} ${-W-56},${y+2}Z`,'#e6c37c',7,{sh:[-30,y-10,W*1.3,40]});for(const [a,b,q] of [[-44,-36,'#c9535a'],[-14,-46,'#f0e6d2'],[12,-34,'#c9535a']])S(El(a+fx,y+b,19),q,5)}};
 
-const hairCap=(g,d,lo,m)=>{const {W,H}=g;return `M${-d*(W+5)},${-H*.34} C${-d*(W+16)},${-H*.86} ${-d*W*.62},${-H-16} 0,${-H-14} C${d*W*.62},${-H-16} ${d*(W+10)},${-H*.86} ${d*(W-4)},${-H*.62} ${m} C${-d*W*.5},${-H*.56} ${-d*W*.56},${-H*lo} ${-d*W*.66},${-H*lo} Q${-d*W*.84},${-H*(lo-.05)} ${-d*(W+5)},${-H*.34}Z`};
+// ---------- hair: one soft mass, ink only on the outside, a ragged edge of strands on the skin, fine strokes inside
+// a0..a1 = degrees round the skull (0 top, minus = back, plus = front), v = volume, e = hairline points [x toward the front / W, y / H]
+const rnd=s=>{let x=hash(s)+1;return()=>(x=(x*16807)%2147483647)/2147483647};
+const pl=(P,t)=>{const k=t*(P.length-1),i=Math.min(P.length-2,Math.floor(k)),f=k-i,g=q=>{const p0=P[Math.max(0,i-1)][q],p1=P[i][q],p2=P[i+1][q],p3=P[Math.min(P.length-1,i+2)][q];return .5*(2*p1+(p2-p0)*f+(2*p0-5*p1+4*p2-p3)*f*f+(3*p1-p0-3*p2+p3)*f*f*f)};return [g(0),g(1)]};
+const mane=(g,d,o)=>{const {W,H}=g,R=rnd(o.id||'h'),N=o.n||34,col=o.c||g.hc,out=[],inn=[],dk=hx(col,-.42),lt=hx(col,.28);
+ for(let i=0;i<=N;i++){const t=i/N,a=mix(o.a0,o.a1,t)*Math.PI/180,bp=o.curl?Math.abs(Math.sin(t*o.curl*Math.PI))*12:(o.ruff||2.5)*(R()**2)*1.5,v=(typeof o.v==='function'?o.v(t):o.v)*Math.sin(Math.min(1,Math.min(t,1-t)*6)*1.57)+bp;
+  out.push([d*Math.sin(a)*(W+v),-H*.49-Math.cos(a)*(H*.5+v)]);const q=pl(o.e,t);inn.push([d*q[0]*W,q[1]*H])}
+ const L=A=>A.map(p=>p.map(v=>v.toFixed(1)).join()).join('L');
+ S(`M${L(out)}L${L(inn.slice().reverse())}Z`,col,0);
+ // strands over the skin: each one leans the way the hair is combed
+ const ln=o.len||20,sl=(o.lean||0)*d;c.fillStyle=col;for(let i=0;i<=N*2;i++){const t=cl(.05+.95*i/(N*2)+(R()-.5)*.02),p=pl(o.e,t),a=mix(o.a0,o.a1,t)*Math.PI/180,ox=d*Math.sin(a)*W,oy=-H*.49-Math.cos(a)*H*.5,x=d*p[0]*W,y=p[1]*H;let ux=x-ox+sl*40,uy=y-oy;const D=Math.hypot(ux,uy)||1;ux/=D;uy/=D;const l=ln*(.35+R()*.9),w=5+R()*4;c.beginPath();c.moveTo(x-uy*w-ux*8,y+ux*w-uy*8);c.quadraticCurveTo(x+ux*l*.5+sl*3,y+uy*l*.5,x+ux*l+sl*7,y+uy*l);c.quadraticCurveTo(x+ux*l*.4,y+uy*l*.4,x+uy*w-ux*8,y-ux*w-uy*8);c.fill()}
+ // combed strokes
+ for(let i=0;i<(o.st||26);i++){const t=(i+.5)/(o.st||26)+(R()-.5)*.03,a=mix(o.a0,o.a1,cl(t))*Math.PI/180,p=pl(o.e,cl(t)),u0=.06+R()*.3,u1=.7+R()*.38,X0=d*Math.sin(a)*(W+2),Y0=-H*.49-Math.cos(a)*(H*.5+2),X1=d*p[0]*W,Y1=p[1]*H,x0=mix(X0,X1,u0),y0=mix(Y0,Y1,u0),x1=mix(X0,X1,u1),y1=mix(Y0,Y1,u1);c.globalAlpha=i%3?.55:.5;Ln(`M${x0},${y0} Q${(x0+x1)/2+d*(o.bend??10)},${(y0+y1)/2-4} ${x1},${y1}`,i%3?2.4:3,i%3?dk:lt);c.globalAlpha=1}
+ if(o.ink!==0)Ln(`M${L(out)}`,o.ink||4.8)};
+const loose=(d,L,col,w=3.2)=>{for(const p of L)Ln(`M${d*p[0]},${p[1]} Q${d*p[2]},${p[3]} ${d*p[4]},${p[5]}`,w,col)};
+const BK=(x=-.72,y0=-.74,y1=-.2)=>[[-.86,y1],[x-.04,y1-.08],[x+.05,(y0+y1)/2+.04],[x,(y0+y1)/2-.08],[x+.06,y0+.04],[x-.06,y0]];// patch behind the temple
 const HAIR={
- bald:(g,d)=>{const {W,H}=g;S(`M${-d*(W+2)},${-H*.68} C${-d*(W+22)},${-H*.56} ${-d*(W+14)},${-H*.34} ${-d*(W-10)},${-H*.28} L${-d*(W-34)},${-H*.36} C${-d*(W-30)},${-H*.5} ${-d*(W-30)},${-H*.6} ${-d*(W-20)},${-H*.68}Z`,g.hc,5.5);if(!g.hat)for(const q of [-10,6,22])Ln(`M${-d*q},${-H+3} q${-d*8},-18 ${-d*26},-16`,3.5,'#6f6a63')},
- sides:(g,d)=>{const {W,H}=g;S(`M${-d*(W+1)},${-H*.72} C${-d*(W+9)},${-H*.5} ${-d*(W+2)},${-H*.34} ${-d*(W-12)},${-H*.27} C${-d*(W-26)},${-H*.34} ${-d*(W-34)},${-H*.5} ${-d*(W-40)},${-H*.72}Z`,g.hc,5)},
- wave:(g,d)=>{const {W,H}=g;S(hairCap(g,d,.4,`C${d*W*.7},${-H*.8} ${d*W*.2},${-H*.84} ${-d*W*.1},${-H*.76}`),g.hc,6);Ln(`M${d*W*.7},${-H*.84} C${d*W*.3},${-H*.98} ${-d*W*.4},${-H*.96} ${-d*W*.74},${-H*.66}`,3.5,hx(g.hc,-.35))},
- part:(g,d)=>{const {W,H}=g;S(hairCap(g,d,.42,`C${d*W*.6},${-H*.72} ${d*W*.3},${-H*.86} ${d*W*.1},${-H*.9} C${-d*W*.1},${-H*.8} ${-d*W*.3},${-H*.74} ${-d*W*.42},${-H*.7}`),g.hc,6)},
- brush:(g,d)=>{const {W,H}=g;S(`M${-d*(W+3)},${-H*.36} C${-d*(W+14)},${-H*.84} ${-d*W*.84},${-H-22} ${-d*W*.3},${-H-24} L${d*W*.36},${-H-22} C${d*W*.8},${-H-16} ${d*(W+4)},${-H*.86} ${d*(W-5)},${-H*.66} L${d*W*.7},${-H*.82} ${d*W*.4},${-H*.79} ${d*W*.1},${-H*.83} ${-d*W*.2},${-H*.79} ${-d*W*.46},${-H*.82} L${-d*W*.56},${-H*.5} ${-d*W*.7},${-H*.38}Z`,g.hc,6)},
- bun:(g,d)=>{const {W,H}=g;S(El(-d*W*.8,-H*.92,44,40),g.hc,6);S(hairCap(g,d,.3,`C${d*W*.5},${-H*.84} ${d*W*.1},${-H*.8} ${-d*W*.3},${-H*.66}`),g.hc,6)}};
+ // Wilhelm: bald on top, a rough grey patch at the back, a few hairs combed over and fooling nobody
+ bald:(g,d)=>{mane(g,d,{id:'w',a0:-128,a1:-54,v:5,ruff:5,e:BK(-.62,-.82,-.2),len:20,st:20,n:22,bend:-6});if(!g.hat)loose(d,[[-88,-206,-20,-262,58,-238],[-92,-194,-20,-250,66,-226],[-84,-216,-24,-272,40,-250]],hx(g.hc,-.28),2.8)},
+ // short back and sides under a cap, each soldier different
+ sides:(g,d)=>{const k=g.cut||'short';
+  if(k==='curl')mane(g,d,{id:'c',a0:-132,a1:-42,v:13,curl:6,e:[[-.84,-.16],[-.66,-.26],[-.6,-.4],[-.5,-.52],[-.42,-.64],[-.3,-.72]],len:15,st:16,bend:14});
+  else if(k==='bowl')mane(g,d,{id:'b',a0:-116,a1:58,v:7,e:[[-.9,-.3],[-.62,-.34],[-.5,-.5],[-.1,-.64],[.4,-.64],[.86,-.66]],len:24,st:30,bend:3});
+  else if(k==='slick')mane(g,d,{id:'s',a0:-122,a1:-40,v:3,ruff:1,e:[[-.88,-.24],[-.7,-.3],[-.5,-.44],[-.56,-.56],[-.34,-.7],[-.2,-.78]],len:12,st:16,bend:-10});
+  else if(k==='mop')mane(g,d,{id:'m',a0:-122,a1:66,v:11,ruff:6,e:[[-.96,-.24],[-.66,-.28],[-.46,-.46],[-.1,-.56],[.36,-.58],[.84,-.6]],len:34,st:30,lean:.5});
+  else mane(g,d,{id:'z'+g.W,a0:-124,a1:-48,v:5,ruff:3,e:[[-.84,-.2],[-.52,-.24],[-.5,-.4],[-.62,-.5],[-.46,-.66],[-.4,-.74]],len:13,st:18})},
+ // mayor: parted on the side and combed over with a lot of pomade
+ wave:(g,d)=>{const {W,H}=g;mane(g,d,{id:'y1',a0:-124,a1:-22,v:8,ruff:1,e:[[-.92,-.22],[-.56,-.26],[-.58,-.46],[-.52,-.66],[-.4,-.8],[-.34,-.94]],len:16,st:18,bend:-8});mane(g,d,{id:'y2',a0:-26,a1:60,v:t=>10+14*Math.sin(cl(t*1.1)*3.14),ruff:1,e:[[-.36,-.9],[-.22,-.78],[.1,-.72],[.48,-.74],[.8,-.76]],len:14,st:22,lean:.35,bend:14})},
+ // treasurer: thin hair, parted in the middle
+ part:(g,d)=>{mane(g,d,{id:'t',a0:-122,a1:68,v:6,e:[[-.94,-.24],[-.66,-.3],[-.6,-.5],[-.3,-.72],[.08,-.9],[.44,-.74],[.9,-.58]],len:18,st:30,bend:0});Ln(`M${d*g.W*.08},${-g.H*.9} L${d*g.W*.04},${-g.H-4}`,4,hx(g.hc,-.5))},
+ // police officer: brush cut, every hair stands up
+ brush:(g,d)=>{const {W,H}=g;mane(g,d,{id:'p',a0:-124,a1:62,v:10,ruff:7,e:[[-.9,-.22],[-.56,-.26],[-.6,-.5],[-.5,-.74],[0,-.8],[.5,-.79],[.86,-.72]],len:13,st:40,n:46,bend:0})},
+ // lady: hair put up, a few curls let go
+ bun:(g,d)=>{const {W,H}=g;at(-d*W*.72,-H*.98,()=>{S(El(0,0,46,42),g.hc,5.5);for(let i=0;i<4;i++){c.globalAlpha=.6;Ln(`M${-34+i*7},${10-i*9} Q0,${-34+i*9} ${34-i*5},${6-i*4}`,2.6,hx(g.hc,i%2?.28:-.42));c.globalAlpha=1}});mane(g,d,{id:'l',a0:-126,a1:64,v:12,ruff:4,e:[[-.94,-.2],[-.66,-.26],[-.58,-.44],[-.3,-.6],[.2,-.68],[.56,-.66],[.88,-.58]],len:20,st:34,lean:-.5,bend:-16});loose(d,[[-W*.66,-H*.28,-W*.86,-H*.16,-W*.6,-H*.1],[-W*.72,-H*.3,-W*.98,-H*.14,-W*.76,-H*.06]],g.hc,5)}};
 const MUST={droop:(y,w,c1)=>`M0,-9 C-16,-20 -42,-16 -56,4 C-68,22 -70,46 -82,62 C-62,64 -46,46 -34,32 C-22,24 -8,22 0,18 C8,22 22,24 34,32 C46,46 62,64 82,62 C70,46 68,22 56,4 C42,-16 16,-20 0,-9Z`,walrus:()=>`M0,-14 C-30,-26 -74,-14 -84,18 C-90,40 -78,52 -66,50 C-50,42 -34,42 0,40 C34,42 50,42 66,50 C78,52 90,40 84,18 C74,-14 30,-26 0,-14Z`,handle:()=>`M0,-8 C-18,-18 -42,-12 -56,2 C-70,14 -86,8 -84,-14 C-104,10 -88,34 -60,28 C-36,24 -18,18 0,12 C18,18 36,24 60,28 C88,34 104,10 84,-14 C86,8 70,14 56,2 C42,-12 18,-18 0,-8Z`};
 
 const head=(g,n,t,q,f,tk)=>{const {W,H,sk}=g,yw=cl(q.yaw,-1,1),d=yw<0?-1:1,fx=d*Math.pow(Math.abs(yw),.55)*W*(g.lead?.37:.44),hp=q.hp||0,ey=-H*(g.lead?.5:.43)+hp*16+(g.hat?6:0),op=Math.max(0,tk?tk.o*(tk.loud||1):f.mo),jy=(g.chin||4)+op*(g.lead?10:5),dk=hx(sk,-.26),L=g.lead;
- if(g.hair==='bun')HAIR.bun(g,d);
- if(L)at(-d*(W-6),-H*.4-hp*5,()=>{S(El(0,0,25,33,-d*.12),sk,6);S(El(-d*2,2,11,17,-d*.12),hx(sk,-.13),0)});
- S(headPath(g,jy,yw),sk,6.5,{in:()=>{const r=c.createLinearGradient(-d*W,0,-d*W*.35,0);r.addColorStop(0,'rgba(120,50,30,.2)');r.addColorStop(1,'rgba(120,50,30,0)');c.fillStyle=r;c.fillRect(-300,-400,600,500);const r2=c.createLinearGradient(0,jy,0,jy-50);r2.addColorStop(0,'rgba(120,50,30,.2)');r2.addColorStop(1,'rgba(120,50,30,0)');c.fillStyle=r2;c.fillRect(-300,-400,600,500)}});
+  S(headPath(g,jy,yw),sk,6.5,{in:()=>{const r=c.createLinearGradient(-d*W,0,-d*W*.35,0);r.addColorStop(0,'rgba(120,50,30,.2)');r.addColorStop(1,'rgba(120,50,30,0)');c.fillStyle=r;c.fillRect(-300,-400,600,500);const r2=c.createLinearGradient(0,jy,0,jy-50);r2.addColorStop(0,'rgba(120,50,30,.2)');r2.addColorStop(1,'rgba(120,50,30,0)');c.fillStyle=r2;c.fillRect(-300,-400,600,500)}});
  if(f.ch>.05){c.globalAlpha=.4*f.ch;c.fillStyle='#e0523f';for(const s of [-1,1])c.fill(El(fx+s*W*.42,ey+H*.15,22,13));c.globalAlpha=1}
- if(g.hair!=='bun')HAIR[g.hair](g,d);
+ HAIR[g.hair](g,d);
+ if(L)at(-d*(W-16),-H*.36-hp*5,()=>{S(El(0,0,25,33,-d*.12),sk,6);S(El(-d*2,2,11,17,-d*.12),hx(sk,-.13),0)});
  const bl=q.nb?0:(()=>{const h=hash(n),per=3.1+h%17/10,z=(t+h%31/9)%per;return z<.12?1:0})(),u=Math.max(f.u,bl),gx=q.gx,gy=q.gy;
  if(L){// white eyes cut by a flat heavy lid, big nose
   const e=W*.37,rx0=W*.27,ry=W*.27*f.es;
@@ -99,7 +124,7 @@ const head=(g,n,t,q,f,tk)=>{const {W,H,sk}=g,yw=cl(q.yaw,-1,1),d=yw<0?-1:1,fx=d*
  {const v=tk||{o:f.mo,w:1,r:f.mo>.5?.6:0,t:0,g:.2,loud:1},my=L?ey+H*.335+(g.must?10:0):ey+H*.19,X=fx+d*(L?8:5),w=W*(L?.2:.155)*f.mw*(tk?mix(1,v.w,.6):1),o=Math.max(0,v.o)*(tk?v.loud:1)*(L?27:23)*(tk&&v.loud>1?1.25:1),tw=f.tw*5;
   if(o<3)Ln(`M${X-w},${my+tw-f.sm*5} Q${X},${my+f.sm*(tk?7:12)} ${X+w},${my-tw-f.sm*5}`,5.5);
   else{const p=new Path2D(`M${X-w},${my-2} Q${X},${my-o*mix(.3,1,v.r)} ${X+w},${my-2} C${X+w},${my+o*1.5} ${X-w},${my+o*1.5} ${X-w},${my-2}Z`);S(p,'#7a1f24',0);if(v.loud>1||v.t>.9){c.save();c.clip(p);c.fillStyle='#fff';c.fillRect(X-w,my-o,w*2,o*1.15);c.restore()}Ln(p,5)}
-  if(g.must){const sc=W/116*(L?.84:.62);at(fx+d*(L?11:7),L?ey+62*g.nose+18-op*3:ey+H*.125-op*2,()=>S(MUST[g.must](),g.mc,6/sc),d*.03,sc,sc*(1-.15*Math.max(0,f.sm)))}}
+  if(g.must){const sc=W/116*(L?.84:.62);at(fx+d*(L?11:7),L?ey+62*g.nose+18-op*3:ey+H*.125-op*2,()=>S(MUST[g.must](),g.mc,5.5/sc,{in:()=>{const R=rnd('mu');for(const z of [-1,1])for(let i=0;i<9;i++){const x=6+i*8.5,y=-12+i*i*.25+R()*6;c.globalAlpha=.55;Ln(`M${z*x},${y} q${z*9},${12+R()*6} ${z*(12+i*1.2)},${26+i*3}`,2.4,hx(g.mc,i%3?-.4:.35));c.globalAlpha=1}}}),d*.03,sc,sc*(1-.15*Math.max(0,f.sm)))}}
  if(g.hat&&!q.nohat)at(0,g.hy||0,()=>HAT[g.hat]({...g,W:W*1.01},yw,d*Math.abs(yw)*W*.34),0,g.hs,1)};
 // ---------- block bodies: y from -T (shoulders) to 0 (ground)
 const block=(g,T,lo=1,fl=0)=>{const b=g.b,w=b*(.93+.07*(1-lo))+fl;return `M${-b*.9},${-T} L${b*.9},${-T} C${b*.95},${-T*.6} ${b},${-T*.3} ${w*1.06},${-T*(1-lo)} L${-w*1.06},${-T*(1-lo)} C${-b},${-T*.3} ${-b*.95},${-T*.6} ${-b*.9},${-T}Z`};

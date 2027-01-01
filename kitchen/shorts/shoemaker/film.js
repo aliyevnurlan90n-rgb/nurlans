@@ -13,7 +13,7 @@ const sal=(n,yw=.4)=>{const g=CH[n];return [-g.W*(.93-.1*Math.abs(yw)),-g.len-g.
 const attn=n=>({A:rest(n,-1,8,0,'flat'),B:rest(n,1,-8,0,'flat'),hp:-.15});
 // marching or walking: hands swing against the feet
 const swing=(n,x,S0,dir,a=52)=>{const g=CH[n],p=Math.cos((x*dir/S0)*6.283)*a*dir,y=-g.len+34+(g.arm[0]+g.arm[1])*.95;return {A:[-g.sh-4-p,y-Math.abs(p)*.22,'fist',null,1],B:[g.sh+4+p,y-Math.abs(p)*.22,'fist',null,-1]}};
-const backHead=(x,y,s)=>at(x,y,()=>{const g=CH.so;S('M-92,320 L-82,-14 L82,-14 L92,320Z','#4a6fa8',7);S(RR(-62,-22,124,40,10),'#c8443c',6);S(headPath(g,2,0),g.sk,7);S(`M${-g.W-2},-176 C${-g.W-4},-90 -96,-44 -60,-40 L60,-40 C96,-44 ${g.W+4},-90 ${g.W+2},-176Z`,g.hc,6);at(0,g.hy,()=>HAT.krat(g,0,900),0,g.hs,1)},0,s);
+const backHead=(x,y,s)=>at(x,y,()=>{const g=CH.so;S('M-92,320 L-82,-14 L82,-14 L92,320Z','#4a6fa8',7);S(RR(-62,-22,124,40,10),'#c8443c',6);S(headPath(g,2,0),g.sk,7);mane(g,1,{id:'bk',a0:-118,a1:118,v:12,curl:13,e:[[-.84,-.3],[-.6,-.14],[-.3,-.1],[0,-.14],[.3,-.1],[.6,-.14],[.84,-.3]],len:16,st:40});at(0,g.hy,()=>HAT.krat(g,0,900),0,g.hs,1)},0,s);
 const chairB=(x,y)=>{S(RR(x-104,y-330,208,350,26),'#6e4526',7.5);S(RR(x-78,y-302,156,200,18),'#8d5f3a',6)};
 
 // ---- police room: officer left, soldier right, desk between us and them
