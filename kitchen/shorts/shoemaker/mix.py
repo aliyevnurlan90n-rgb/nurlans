@@ -7,8 +7,11 @@ OC=dict(e1=(15.18,17.95),e2=(18.14,18.95),e3=(19.3,20.94),e4=(20.98,22.02),e5=(2
 def T(x):
     # 'c4+.5' = half a second into shot c4.  'e6@24.84' = a moment on the own clock of the office and the square
     if '@' in x:a,b=x.split('@');p,q=OC[a];return AT[a]+(float(b)-p)/(q-p)*LEN[a]
-    a,_,b=x.partition('+');w,s=J['WARP'].get(a,(0,1));return AT[a]+((float(b)-w)/s if b and float(b) else 0)
-FX='''a1+.02 f_foley-fabric-slide .4;a1+.16 g_impactWood_heavy_001 1;a1+.16 f_impact-deep-firm .6;a1+.17 g_handleCoins .9;a1+.19 g_impactTin_medium_001 .35;a1+.3 g_porcelain-2 .45 .4;a1+.52 g_handleCoins .5;a1+.72 g_handleCoins .25
+    a,_,b=x.partition('+');w,s=J['WARP'].get(a,(0,1));u=(float(b)-w)/s if b and float(b) else 0;L=J['RET'].get(a)
+    if L and u>L[-1][1]:u+=L[-1][0]-L[-1][1]
+    elif L:u=float(np.interp(u,[q[1] for q in L],[q[0] for q in L]))
+    return AT[a]+u
+FX='''a1+.02 f_foley-fabric-slide .4;a1+.16 g_impactWood_heavy_001 1;a1+.16 f_impact-deep-firm .4;a1+.17 g_handleCoins .4;a1+.19 g_impactTin_medium_001 .35;a1+.3 g_porcelain-2 .2 .4;a1+.52 g_handleCoins .2;a1+.72 g_handleCoins .12
 a3+.08 g_impactWood_heavy_002 1;a3+.08 f_impact-deep-firm .6;a4+.34 g_cloth1 .6;a4+.48 g_impactSoft_medium_001 .35;a5+.5 g_impactWood_medium_001 1;a5+.5 f_impact-deep-firm .45
 b1+.3 g_cloth2 .35;b1+.85 g_cloth1 .35;b1+1.3 g_cloth3 .35;b2+.1 f_props-shop-bell .25 .9;b2+2.06 g_cloth1 .6;b2+2.18 g_impactSoft_medium_001 .3;b4+.02 g_cloth2 .7;b4+.05 g_handleSmallLeather .4
 c1+.52 g_impactSoft_heavy_001 1;c1+.54 g_impactSoft_heavy_002 .7;c1+.57 g_cloth1 .6;c1+.97 g_impactSoft_medium_001 .5

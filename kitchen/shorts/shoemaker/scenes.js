@@ -216,3 +216,4 @@ NEW.i8=u=>shot(kf(u,[0,0],[.1,88,1.3]),-70,1.06,k=>{put('park','sky',k,.5);put('
  const x=108+v;dog(u,{x,y:250,s:.9,f:1,w:x*1.15,yaw:.85,gx:.5,gy:-.2,hr:-.1,lid:.34,br:3,hat:1,nb:1,tail:-.1,wag:.12})});
 
 for(const k in WARP){const f=NEW[k],[a,s]=WARP[k];NEW[k]=u=>f(a+u*s)}
+for(const k in RET){const f=NEW[k];NEW[k]=u=>f(ret(k,u))}
