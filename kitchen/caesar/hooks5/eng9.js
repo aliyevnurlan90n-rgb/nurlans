@@ -116,7 +116,7 @@ const VG=document.createElement('canvas');VG.width=1920;VG.height=1080;{const v=
 let SH=[],FA=[],LAST=null;// shots [mark or time, function(t,u)], blur windows [time, frames]
 const one=(t,i)=>{T=t;POS={};c.setTransform(KS,0,0,KS,0,0);c.globalAlpha=1;c.globalCompositeOperation='source-over';c.fillStyle='#1a120c';c.fillRect(0,0,1920,1080);const a=SH[i][0],b=i+1<SH.length?SH[i+1][0]:TL.dur;SH[i][1](t,t-a,(t-a)/(b-a));c.setTransform(KS,0,0,KS,0,0);for(const g of TG)card(t,...g);caps(t);if(LAST)LAST(t)};
 function frame(t){t=Math.min(t,TL.dur-.001);let i=0;while(i<SH.length-1&&t>=SH[i+1][0]-1e-4)i++;const f=FA.some(([a,n])=>t>a&&t<a+n/30);if(!f){c=main;one(t,i)}else{const N=5;main.setTransform(KS,0,0,KS,0,0);for(let j=0;j<N;j++){c=oc;one(cl(t+(j/N-.5)*.28/30,SH[i][0],TL.dur),i);main.globalAlpha=1/(j+1);main.drawImage(off,0,0)}main.globalAlpha=1;c=main}main.setTransform(KS,0,0,KS,0,0);main.drawImage(VG,0,0)}
-const OFF0=3;{const f0=frame;frame=t=>f0(t-OFF0)}
+const OFF0=5;{const f0=frame;frame=t=>f0(t-OFF0)}
 const film=(L)=>{SH=L.map(([m,f])=>[typeof m==='string'?T_(m):m,f]).sort((a,b)=>a[0]-b[0])};let READY;const go=()=>READY=boot().then(()=>{for(const n in ROOMS9)lad(n,mkRoom(ROOMS9[n]),[0,-30,1920,1140],2)});
 const bench=(x,y,w,h=60)=>{shape(()=>c.rect(x,y,w,26),'#a8713f',5);shape(()=>c.rect(x+14,y+26,w-28,h),'#7a4f2d',5);for(let i=1;i<w/150;i++)line(()=>{c.moveTo(x+i*150,y+26);c.lineTo(x+i*150,y+26+h)},4,'#4a2f1a')};
 const swing=(t,a=1)=>Math.sin(t*9)*a;const paperIn=(n='note',s=.8,x=-60,y=-130)=>()=>D(n,x,y,s);

@@ -19,7 +19,7 @@ const IT={// name: [w,h,draw]
  bath:[250,120,()=>{shape(()=>{c.moveTo(-125,-55);c.lineTo(125,-55);c.bezierCurveTo(115,60,70,58,0,58);c.bezierCurveTo(-70,58,-115,60,-125,-55)},'#e9eef0',8);for(let i=0;i<7;i++)shape(()=>c.arc(-96+i*32,-62-(i%2)*10,20,0,7),'#fff',5)}],
  cloth:[190,70,()=>{shape(()=>{c.moveTo(-100,34);c.bezierCurveTo(-112,4,-84,-6,-70,-16);c.bezierCurveTo(-56,-40,-26,-30,-14,-38);c.bezierCurveTo(8,-52,34,-34,46,-26);c.bezierCurveTo(66,-26,76,-6,92,0);c.bezierCurveTo(112,10,108,28,98,34);c.closePath()},'#f4f1ea',6);line(()=>{c.moveTo(-66,-8);c.quadraticCurveTo(-30,8,-34,32);c.moveTo(-10,-30);c.quadraticCurveTo(14,-2,2,32);c.moveTo(44,-18);c.quadraticCurveTo(56,8,48,32)},4,'#b9b2a2');line(()=>{c.moveTo(-92,20);c.quadraticCurveTo(-30,-2,10,8);c.quadraticCurveTo(50,18,94,12)},8,'#8a1f2c')}]};
 // [time, what, from x, from y, flight time]
-const SP8=[[12.95,'cloth',830,760,.5]];{const a=(t,n,x,y,f=.62)=>SP8.push([t,n,x,y,f]);
+const SP8=[[16.99,'cloth',PX-170,930,.3]];{const a=(t,n,x,y,f=.62)=>SP8.push([t,n,x,y,f]);
  a(17.2,'pot',1180,548,.5);a(17.42,'pic',905,300,.55);a(17.62,'pot',1290,548,.5);a(17.8,'table',1235,655,.5);a(18.0,'chair',1600,690,.5);a(18.2,'col',-140,500,.7);a(18.4,'bath',-180,640,.66);a(18.6,'wheel',-100,800);a(18.75,'sheep',-130,620);a(18.95,'horse',-240,560,.7);
  let i=0;for(let t=19.15;t<21.5;t+=.1){const L=i%2;a(t,i===17?'horse':i===11?'sheep':'sol',L?-120:980+(i*137)%760,L?480+(i*71)%240:-190,L?.6:.5);i++}
  a(19.8,'gen',-160,330,.85);a(21.75,'dad',820,800,.55);SP8.sort((p,q)=>p[0]-q[0])}
@@ -56,3 +56,9 @@ const bed9=(t,o={})=>{const big=o.big||0,sh=o.sh||0,wob=(a,s)=>Math.sin(t*a+s)*s
  c.restore();line(path,7);
  // a red blanket folded back on top
  shape(()=>{c.moveTo(192,806);c.quadraticCurveTo(206,746,236,728);c.lineTo(280,748);c.quadraticCurveTo(252,800,262,905);c.lineTo(206,902);c.quadraticCurveTo(188,850,192,806)},gL(190,0,280,0,[0,'#8a2230'],[.5,'#b8323c'],[1,'#8f2431']),6);line(()=>{c.moveTo(226,762);c.quadraticCurveTo(208,820,226,900)},5,'#e3b740')};
+
+// tiny Caesar with his father's red hair under the crown (instead of his own hair)
+{const o=OLD.jb;OLD.jb2=()=>{const z=o(),cr=openCrown(),a=cr.indexOf('<path d="M306,470'),b=cr.indexOf(EAR);if(a<0||b<0)throw Error('crown');const mid=cr.slice(a,b);if(!z[1].includes(mid))throw Error('hair');return[z[0],z[1].replace(mid,HAIRS.quiff('#a8521f')),z[2],z[3]]}}
+per=function(n,t,p){if(n==='jb'&&WEAR){const W=WEAR,k=SP.jb_s;if(W.w)SP.jb_s=SP.jb2_s;p={...p,face:W.n?bigNose:p.face,mid:W.t?toga9:p.mid};try{per9('jb',t,p)}finally{SP.jb_s=k}}else per9(n,t,p)};
+// the father's clothes are much too big for him
+const toga9=()=>{shape(()=>{c.moveTo(392,812);c.bezierCurveTo(330,900,250,1180,150,1376);c.bezierCurveTo(200,1420,300,1384,360,1404);c.bezierCurveTo(430,1424,520,1384,590,1406);c.bezierCurveTo(680,1424,760,1400,812,1372);c.bezierCurveTo(700,1180,630,900,566,812);c.closePath()},gL(0,812,0,1400,[0,'#fbf8f0'],[1,'#d6cfc4']),12);for(const q of [[430,860,340,1120,300,1370],[470,880,440,1150,440,1390],[520,870,570,1140,590,1390],[548,850,660,1120,712,1380]])line(()=>{c.moveTo(q[0],q[1]);c.quadraticCurveTo(...q.slice(2))},8,'#b9b2a2');line(()=>{c.moveTo(556,822);c.bezierCurveTo(480,1000,330,1180,196,1330)},20,'#8a1f2c')};

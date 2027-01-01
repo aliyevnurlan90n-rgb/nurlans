@@ -2,21 +2,21 @@
 import sys,os,json,re,numpy as np,soundfile as sf
 from kokoro_onnx import Kokoro
 D,O=sys.argv[1:3];os.makedirs(O,exist_ok=True);K=None;H=os.path.dirname(os.path.abspath(__file__))
-V=dict(GR='bf_isabella*1.06',NB='am_puck*.95',GE='bm_george*1.08',JB='bm_lewis*1.42',JK='bm_lewis*1.3',JC='bm_lewis',TE='am_echo',TO='am_echo*.86',NA='am_michael',MW='bf_isabella',FA='bm_daniel',MO='bf_emma',VN='af_heart',BA='af_sky*1.25',KC='af_sky*1.12',SO='am_puck',PE='af_sky*1.5',TM='am_puck*1.35',DO='bm_fable',SA='bm_george',SB='bm_lewis',SC='bm_daniel*.92',KJ='bm_lewis*1.05',PH='bm_fable*.92')
+V=dict(GR='bf_isabella*1.06',NB='am_puck*.95',GE='bm_george*1.08',JB='bm_lewis*1.42',JK='bm_lewis*1.3',JC='bm_lewis',TE='am_echo',TO='am_echo*.86',NA='am_michael',MW='bf_isabella',FA='bm_daniel',MO='bf_emma',VN='af_heart',BA='af_sky*1.25',KC='af_sky*1.12',SO='am_puck',PE='af_sky*1.5',TM='am_puck*1.35',DO='bm_fable*1.02',SA='bm_george',SB='bm_lewis',SC='bm_daniel*.92',KJ='bm_lewis*1.05',PH='bm_fable*.92')
 S='''=9
--2.8 p1 GR 1.1 Push!
--1.95 p2 MO 1.05 I AM PUSHING!
-.75 g1 GR 1.1 Aww! It's a boy!
+-4.7 p1 DO 1.08 Mrs. Caesar, push! Please, push!
+-2.1 p2 MO 1.05 I AM PUSHING!
+.75 g1 DO 1.1 It's a boy!
 2.0 f1 FA 1.1 My son!
-3.1 g2 GR 1.05 And look! He has his father's nose!
+3.1 g2 DO 1.05 And look! He has his father's nose!
 7.2 f2 FA .9 Yes. He does.
-8.9 g3 GR 1.05 And his father's hair!
-11.3 g6 GR 1.05 And his father's clothes!
-14.1 f3 FA .95 Can I hab it back?
-15.5 j1 JB 1.0 No.
-16.3 g4 GR 1.05 And his father's HOUSE!
+8.9 g3 DO 1.05 And his father's hair!
+11.92 g6 DO 1.28 And his father's clothes!
+14.45 f3 FA .95 Can I hab it back?
+16.0 j1 JB 1.0 No.
+16.75 g4 DO 1.05 And his father's HOUSE!
 20.1 o1 GE 1.15 HE HAS MY ARMY!
-22.7 g5 GR 1.05 Aww! He wants ROME!
+22.7 g5 DO 1.05 Aww! He wants ROME!
 25.1 m1 MO .85 Julius.
 27.0 m2 MO .95 Give Daddy his nose back.
 29.1 j2 JB 1.0 No.
@@ -50,7 +50,9 @@ for b in S.split('=')[1:]:
         for q in x.split():
             if c and (len(c)+len(q)>22 or c[-1] in '.!?,'):P.append(c);c=q
             else:c=(c+' '+q).strip()
-        P.append(c);tot=sum(map(len,P));o=[]
+        P.append(c)
+        if i=='p1':P=['Mrs. Caesar, push!','Please, push!']
+        tot=sum(map(len,P));o=[]
         for q in P:o.append([round(k/tot,3),q,1 if re.search(r"[A-Z]{3}",q) else 0]);k+=len(q)
         if a>float(l.split()[0])+.01:print(n,i,'late',round(a-float(l.split()[0]),2))
         L.append(dict(id=i,w=w,a=round(a,3),b=round(a+d,3),x=x,p=o,m=[round(v/mx,2) for v in lv]));t=a+d+.08
