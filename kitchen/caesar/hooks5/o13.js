@@ -226,7 +226,7 @@ const siege=t=>{const u=t-81.1,a=E3((t-81.95)/.7),b=E3((t-82.1)/.7),T0=EZ.b(cl((
  for(let i=0;i<7;i++){const x=1215+i*72;mini(t,i,x+(1-b)*900,812,.15,1)}
  act('mar',t,{x:1420,y:1000,s:.66,f:1,look:t<81.85?[900,520]:t<82.5?[1150,960]:t<82.9?[1680,960]:[960,540],mod:q=>{q.sw=t>81.9?1:0}},[[60,{far:[740,500,-20,0,'p',-1.4],near:N0}],[81.85,{far:[720,620,-10,0,'o',-1]},.15],[82.2,{bd:-20,sy:.93,far:F0},.25],[83.14,{sy:1.1,bd:24,near:[240,500,-20,0,'o',-2],far:[740,500,-20,0,'o',-1]},.1],[83.5,{sy:1,bd:0},.3,'e'],[84.3,{sy:.9},.4,'s']]);desk(1420,880,.64);
  for(let i=0;i<6;i++){const L=i<3,x=L?1085+i*92:1560+(i-3)*96;mini(t,i+1,L?x-(1-a)*700:x+(1-a)*700,1012+(i%2)*26,.22,L?0:1)}
- tower(t,mix(700,1128,T0),1000,.74)})};
+ tower(t,mix(440,1128,T0),1000,.74)})};
 const ask2=t=>cam(620,590,1.2,()=>{room7(t,{tl:t<85.5?[300,900]:[1060,700],kl:[1060,760],T:[[60,{near:[330,640,-10,0,'o',-2],far:[700,620,-10,0,'o',-1],bd:-12,sy:.95}],[85.5,{bd:16,sy:1.02,far:[780,640,-20,0,'o',-.3]},.35],[86.7,{bd:-20,sy:.94,far:[690,640,-10,0,'o',-1]},.4,'s']]})});
 const slow=t=>{const k=IO((t-87.0)/1.3);cam(1060,mix(660,600,k),mix(1.5,2.15,k),()=>{klass('');per('jk',t,{x:1060,y:1010,s:.9,f:1,look:[1040,430],near:undefined})})};
 const grown=t=>cam(1060,600,2.15,()=>{D('field');night(.28);glow(1060,520,520,'255,190,120',.4);for(let i=0;i<7;i++)at(560+i*170,900,()=>D('bm'+i%3,0,0,.3));per('jm',t,{x:1060,y:1010,s:.9,f:1,look:[1040,430],far:[652,898,0]})});
@@ -267,3 +267,5 @@ film([
 ]);FA=[];LN.w1.p=[[0,'CAESAR!',1],[.32,'',0]];
 READY=boot().then(()=>{lad('room',mkBirth(),[0,-30,1920,1140],2);lad('roomF',mkRoom({...ROOMS9.villaP,frames:[],things:[]}),[0,-30,1920,1140],2);lad('class',mkClass(),[0,-30,1920,1140],2);lad('field',mkField(),[0,-30,1920,1140],2);bake()});
 }
+// softer edges, so a face at the side of the picture keeps its colour
+{const v=VG.getContext('2d');v.clearRect(0,0,1920,1080);const g=v.createRadialGradient(960,530,760,960,540,1220);g.addColorStop(0,'rgba(40,18,4,0)');g.addColorStop(1,'rgba(30,12,4,.2)');v.fillStyle=g;v.fillRect(0,0,1920,1080)}
