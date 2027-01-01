@@ -2,7 +2,7 @@
 import sys,os,json,re,numpy as np,soundfile as sf
 from kokoro_onnx import Kokoro
 D,O=sys.argv[1:3];os.makedirs(O,exist_ok=True);H=os.path.dirname(os.path.abspath(__file__));K=Kokoro(D+'/k.onnx',D+'/voices.bin')
-V=dict(NA='am_michael',PO='am_onyx*.92',SO='am_puck*1.06',WI='bm_lewis*.96',MY='bm_fable*1.06',TR='bm_daniel*1.14')
+V=dict(NA='am_michael',PO='am_adam*.93',SO='am_puck*1.06',WI='bm_lewis*.96',MY='bm_fable*1.06',TR='bm_daniel*1.14')
 # id who speed text
 S='''p1 PO 1.1 You helped a man rob the town hall?
 s1 SO 1.0 Yes, sir.
@@ -67,5 +67,9 @@ def align(ph,y,r):
     return out,words
 R={}
 for l in S.split('\n'):
-    i,w,s,x=l.split(' ',3);y,r,ph=say(V[w],float(s),x);sf.write(f'{O}/{i}.wav',y,r);m,wd=align(ph,y,r);R[i]=dict(w=w,d=round(len(y)/r,3),x=x,m=m,wd=wd);print(i,R[i]['d'],ph)
+    i,w,s,x=l.split(' ',3)
+    # a lone 'Sit.' sounds like 'Zeta', so it is spoken after another sentence and cut out
+    if i=='w2':
+        y,r,_=say('bm_lewis',.85,'Sit down. Sit.');ph='sˈɪt.';m=r//100;e=np.array([np.sqrt((y[k:k+m]**2).mean()) for k in range(0,len(y),m)]);e/=e.max();g=[j for j in range(0,len(e)-25) if (e[j:j+4]<.05).all()];y=y[g[-1]*m:];n=np.where(np.abs(y)>.008)[0];y=y[max(0,n[0]-600):n[-1]+1200]
+    else:y,r,ph=say(V[w],float(s),x);sf.write(f'{O}/{i}.wav',y,r);m,wd=align(ph,y,r);R[i]=dict(w=w,d=round(len(y)/r,3),x=x,m=m,wd=wd);print(i,R[i]['d'],ph)
 open(H+'/lines.js','w').write('const LN='+json.dumps(R,ensure_ascii=False)+';')
