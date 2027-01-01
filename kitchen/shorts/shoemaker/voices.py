@@ -71,5 +71,6 @@ for l in S.split('\n'):
     # a lone 'Sit.' sounds like 'Zeta', so it is spoken after another sentence and cut out
     if i=='w2':
         y,r,_=say('bm_lewis',.85,'Sit down. Sit.');ph='sˈɪt.';m=r//100;e=np.array([np.sqrt((y[k:k+m]**2).mean()) for k in range(0,len(y),m)]);e/=e.max();g=[j for j in range(0,len(e)-25) if (e[j:j+4]<.05).all()];y=y[g[-1]*m:];n=np.where(np.abs(y)>.008)[0];y=y[max(0,n[0]-600):n[-1]+1200]
-    else:y,r,ph=say(V[w],float(s),x);sf.write(f'{O}/{i}.wav',y,r);m,wd=align(ph,y,r);R[i]=dict(w=w,d=round(len(y)/r,3),x=x,m=m,wd=wd);print(i,R[i]['d'],ph)
+    else:y,r,ph=say(V[w],float(s),x)
+    sf.write(f'{O}/{i}.wav',y,r);m,wd=align(ph,y,r);R[i]=dict(w=w,d=round(len(y)/r,3),x=x,m=m,wd=wd);print(i,R[i]['d'],ph)
 open(H+'/lines.js','w').write('const LN='+json.dumps(R,ensure_ascii=False)+';')

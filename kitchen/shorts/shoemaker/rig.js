@@ -125,7 +125,7 @@ const per=(n,t,o)=>{const g=CH[n],q={...D0,...(o.q||{})},f=o.f||ex('neutral'),tk
  at(o.x,o.y,()=>{if(!o.noshadow){c.fillStyle='rgba(25,12,18,.22)';c.fill(El(q.hx*.5,4,g.he*1.35,17))}
   const br=Math.sin(t*2.3+hash(n))*.0045,bob=o.walk!=null?-Math.abs(Math.sin(o.walk/(o.S0||150)*6.283))*(o.bob??9):0,hipY=-leg+q.hy+bob,dir=sg(q.by);
   const foot=k=>{if(o.walk!=null){const z=stride(o.walk*dir,k?.5:0,o.S0||150,o.lift||26);return [z[0]*dir+(k?1:-1)*g.he*.16,z[1],z[2]*dir]}const z=k?q.fb:q.fa;return z||[(k?1:-1)*g.he*.5,0,0]};
-  const legD=k=>{const F=foot(k),x=q.hx+(k?1:-1)*g.he*.42*(o.walk!=null?.4:1),l=(leg-14)/2+(o.walk!=null?6:1.5),i=ik(x,hipY-6,F[0],F[1]-20,l,l,-dir),lw=g.lw||(g.he*.56),far=(k?1:-1)*dir>0,p=`M${x},${hipY-10} L${i.ex},${i.ey} L${i.x},${i.y}`,col=hx(TRS[g.body],far?-.22:0);Ln(p,lw+13);Ln(p,lw,col);
+  const legD=k=>{const F=foot(k),x=q.hx+(k?1:-1)*g.he*.42*(o.walk!=null?.4:1),l=(leg-14)/2+(o.walk!=null?6:1.5),i=ik(x,hipY-6,F[0],F[1]-20,l,l,-dir),lw=g.lw||(g.he*.56),far=(k?1:-1)*dir>0,p=`M${x},${hipY-10} L${i.ex},${i.ey} L${i.x},${i.y}`,col=hx(TRS[g.body],far?-.22:0);X.save();X.beginPath();X.rect(-2000,-4000,4000,4000+F[1]-9);X.clip();Ln(p,lw+13);Ln(p,lw,col);X.restore();
    at(i.x,i.y+20,()=>{const d=Math.abs(q.by)<.14?0:dir;S(d?`M${-d*26},-24 L${d*16},-26 C${d*24},-20 ${d*56},-22 ${d*58},-3 Q${d*58},3 ${d*50},3 L${-d*27},3 Q${-d*31},-8 ${-d*26},-24Z`:`M-25,-24 L25,-24 C34,-12 34,3 22,3 L-22,3 C-34,3 -34,-12 -25,-24Z`,'#201b1c',6.5);},F[2]||0)};
   const order=dir>0?[1,0]:[0,1];if(g.body!=='dress')for(const k of order)legD(k);
   c.save();c.translate(q.hx,hipY);c.rotate(q.lean);c.scale(2-(q.sq+br),q.sq+br);
