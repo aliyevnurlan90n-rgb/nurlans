@@ -8,18 +8,37 @@ S='''p1 PO 1.1 You helped a man rob the town hall?
 s1 SO 1.0 Yes, sir.
 p2 PO 1.12 WHY DIDN'T YOU STOP HIM?
 s2 SO 1.0 He told us not to.
-n1 NA 1.28 Germany. 1906. This is Wilhelm Voigt. A shoemaker.
-n2 NA 1.05 He wasn't a captain.
-n3 NA 1.14 But he knew where to buy the clothes.
-m1 MY 1.12 Has ANYONE checked if he's actually a captain?
+n1 NA 1.34 Germany. 1906. This is Wilhelm Voigt. A shoemaker.
+n2 NA 1.12 He wasn't a captain.
+n3 NA 1.22 But he knew where to buy the clothes.
+m1 MY 1.24 Has ANYONE checked if he's actually a captain?
 s3 SO 1.0 Sir, are you a captain?
 w1 WI .95 Yes.
 s4 SO .95 We've checked.
-n4 NA 1.05 Turns out, nobody was following Wilhelm.
+n6 NA 1.32 So he bought a secondhand uniform and tried something.
+w3 WI 1.0 Attention!
+w4 WI 1.0 Turn around.
+w5 WI 1.05 Stand on one leg.
+w6 WI 1.0 Oh. This is dangerous.
+w7 WI 1.05 Follow me!
+n7 NA 1.38 He took real soldiers to Köpenick, walked into the town hall,
+n8 NA 1.1 and arrested the mayor.
+w8 WI 1.0 You're under arrest.
+n9 NA 1.28 Then he ordered the treasurer to hand over the town's money.
+t1 TR 1.05 Wait. Are you robbing us?
+w9 WI 1.05 Of course not.
+wa WI 1.05 Here's a receipt.
+t2 TR .98 Oh, thank God.
+na NA 1.15 And the soldiers?
+nb NA 1.28 They were still guarding the place he'd just robbed.
+s5 SO 1.0 Nobody gets past us.
+nc NA 1.28 Ten days later, Wilhelm was caught.
+nd NA 1.28 In 1908, the Kaiser pardoned him.
+n4 NA 1.25 Turns out, nobody was following Wilhelm.
 n5 NA 1.0 They were following the hat.
 w2 WI .95 Sit.'''
 def say(v,s,x):
-    v,_,p=v.partition('*');p=float(p or 1);x=re.sub(r"\b[A-Z']{3,}\b",lambda m:m[0].lower(),x).replace('1906','Nineteen oh six').replace('Voigt','Foaked');x=x[0].upper()+x[1:]
+    v,_,p=v.partition('*');p=float(p or 1);x=re.sub(r"\b[A-Z']{3,}\b",lambda m:m[0].lower(),x).replace('1906','Nineteen oh six').replace('1908','Nineteen oh eight').replace('Köpenick','Curpenick').replace('Voigt','Foaked');x=x[0].upper()+x[1:]
     la='en-gb' if v[0]=='b' else 'en-us';ph=K.tokenizer.phonemize(x,la);y,r=K.create(ph,voice=v,speed=s/p,lang=la,is_phonemes=True,trim=False)
     if p!=1:y=np.interp(np.arange(0,len(y),p),np.arange(len(y)),y)
     e=np.where(np.abs(y)>.012)[0];return y[max(0,e[0]-240):e[-1]+1200],r,ph
