@@ -1,15 +1,15 @@
 // the whole film as one list: [shot, seconds]. Every shot counts its own time u from 0. Shots live in scenes.js
 const SH=[['a1',2.12],['a2',.72],['a3',.86],['a4',1.04],['a5',1.2],
- ['b1',1.9],['b2',3.27],['b3',.72],['b4',.35],['b5',.8],
+ ['b1',1.9],['b2',3.27],['b3',.72],['b4',.35],['b5',.7],
  ['c1',1.2],['c4',2.42],['c5',2.08],
  ['d2',2.1],['d3',2.85],
- ['e1',2.58],['e2',.36],['e3',1.58],['e4',.62],['e5',1.05],['e6',.95],
+ ['e1',2.58],['e2',.36],['e3',1.58],['e4',.62],['e5',1.05],['e6',.85],
  ['f1',1.92],['f2',2.52],['f3',1.2],['f4',1.2],['f5',1.75],
  ['g1',2.55],['g2',3.6],
- ['h1',1.05],['h2',1.8],['h3',1.2],['h4',.55],['h5',1.05],
- ['i1',2.4],['i2',1.58],['i3',.65],['i4',.5],['i5',.95],['i6',.62],['i7',.86],['i8',1.1]];
+ ['h1',1.05],['h2',1.72],['h3',1.2],['h4',.55],['h5',.98],
+ ['i1',2.4],['i2',1.58],['i3',.65],['i4',.5],['i5',.87],['i6',.62],['i7',.86],['i8',1.53]];
 // shots that run faster than real time: [start, speed]. Their keyframes stay as written
-const WARP={b2:[0,1],b3:[0,1.2],d3:[-.65,1],b5:[.08,1.15],f5:[0,1.22],g2:[.2,1],h3:[0,.56],h5:[.66,1],i8:[0,1.15]};
+const WARP={b2:[0,1],b3:[0,1.2],d3:[-.65,1],b5:[.08,1.15],f5:[0,1.22],g2:[.2,1],h3:[0,.56],h5:[.66,1],i8:[0,1.05]};
 // real voices are slower than the temporary ones: [time in this shot, time in the animation as it was drawn]
 const RET={a1:[[0,0],[.76,.76],[1.5,.88],[2.12,1.36]],a5:[[0,0],[.62,.5],[1.2,1.07]],b1:[[0,0],[1.9,1.33]],b2:[[0,0],[3.27,2.8]],c4:[[0,0],[1.15,.95],[2.42,2.22]],c5:[[0,0],[2.08,1.5]],d2:[[0,0],[2.1,1.62]],d3:[[0,0],[1.5,1.22],[2.85,2.7]],
  f1:[[0,0],[1.92,1.33]],f2:[[0,0],[.3,.3],[1.15,.44],[1.6,.85],[2.52,1.29]],f3:[[0,0],[1.2,.9]],f4:[[0,0],[1.2,1.2]],f5:[[0,0],[1.75,1.68]],g1:[[0,0],[2.55,1.78]],g2:[[0,0],[.5,.44],[2.05,1.7],[2.95,2.66],[3.6,3.35]],h1:[[0,0],[1.05,.76]],h3:[[0,0],[1.2,.95]]};
@@ -37,6 +37,6 @@ const chairB=(x,y)=>{S(RR(x-104,y-330,208,350,26),'#6e4526',7.5);S(RR(x-78,y-302
 
 const kf=(t,...K)=>{let v=K[0][1];for(let i=1;i<K.length;i++){const [a,b,d,e='s']=K[i];if(t<a)break;v=lp(v,b,EZ[e](cl((t-a)/d)))}return v};
 const now=T=>{let s=SH[0];for(const q of SH)if(T>=AT[q[0]]-1e-6)s=q;return [s,T-AT[s[0]]]};
-const frame=T=>{FT=T;if(cv.width!==1080){cv.width=1080;cv.height=1920}c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.fillStyle='#000';c.fillRect(0,0,1080,1920);const [s,u]=now(T);c.save();NEW[s[0]](u);c.restore();{const g=c.createRadialGradient(540,900,620,540,960,1240);g.addColorStop(0,'rgba(24,12,8,0)');g.addColorStop(1,'rgba(24,12,8,.4)');c.fillStyle=g;c.fillRect(0,0,1080,1920)}caption(T)};
+const frame=T=>{FT=T;if(cv.width!==1080){cv.width=1080;cv.height=1920}c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.fillStyle='#000';c.fillRect(0,0,1080,1920);const [s,u]=now(T);c.save();NEW[s[0]](u);c.restore();{const g=c.createRadialGradient(540,900,620,540,960,1240);g.addColorStop(0,'rgba(24,12,8,0)');g.addColorStop(1,'rgba(24,12,8,.4)');c.fillStyle=g;c.fillRect(0,0,1080,1920)}caption(T);if(typeof endcard!=='undefined')endcard(T-AT.i8)};
 const TL={end:FEND};
 const T_=q=>{const [a,b]=q.split('+');return AT[a]+ +(b||0)};// 'c4+.5' = half a second into shot c4

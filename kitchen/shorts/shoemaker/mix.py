@@ -23,12 +23,12 @@ h1+.02 f_foley-paper-touch .4
 i2@29.5 g_impactTin_medium_002 .35;i2@29.51 g_dropLeather .6;i3@30.07 g_impactSoft_heavy_001 .9;i3@30.1 g_impactSoft_heavy_002 .6;i3@30.32 g_cloth1 .7;i5@32.14 g_impactSoft_heavy_001 1;i5@32.14 f_impact-deep-soft .9;i5@32.16 g_impactSoft_heavy_003 .8;i6@33.9 g_dog-1 1 .5
 b5+.2 f_foley-fabric-slide .2 .2;g2+1.84 g_cloth1 .5;g2+1.4 g_handleCoins .2;g2+2.1 g_cloth2 .3;g2+2.3 g_handleCoins .2;g2+2.5 g_dog-1 .9 .2;g2+2.7 g_dog-1 1 .3;g2+2.88 g_cloth1 .4
 h2+.1 f_foley-paper-slide .5 .3;h2+.2 g_impactSoft_heavy_001 .8;h2+.56 g_cloth2 .5;h2+.94 g_impactTin_medium_002 .4;h2+1.12 g_cloth1 .7;h2+1.2 g_impactSoft_heavy_002 .7;h3+.09 f_foley-paper-slide .5 .25;h3+.29 f_foley-paper-slide .5 .25;h5+.86 g_impactWood_heavy_001 1;h5+.86 f_impact-deep-firm .6;h4+.1 f_foley-paper-touch .5
-i7@34.2 g_cloth1 .8;i7@34.22 g_cloth2 .7;i7@34.38 g_impactSoft_heavy_001 1;i7@34.4 g_impactSoft_heavy_002 .8'''.replace('\n',';')
+i8+.1 g_cloth2 .5;i8+.63 g_metalClick .5;i8+.9 g_metalClick .5;i8+.93 g_ding-1 .35;i7@34.2 g_cloth1 .8;i7@34.22 g_cloth2 .7;i7@34.38 g_impactSoft_heavy_001 1;i7@34.4 g_impactSoft_heavy_002 .8'''.replace('\n',';')
 sf2=lambda s,a,b,d,g,n:''.join(f';{s}+{x:.3f} {n}{i%3} {g}' for i,x in enumerate(np.arange(a,b,d)))
 fc,im='g_footstep_concrete_00','g_impactSoft_medium_00'
-FX+=sf2('b1',.05,1.6,.24,.35,fc)+sf2('b2',.95,1.7,.2,.25,fc)+sf2('d2',.03,1.0,.13,.5,im)+sf2('d2',.03,1.0,.26,.35,fc)+sf2('e3',.02,.33,.15,.35,'g_footstep_wood_00')+sf2('f5',1.3,2.1,.22,.3,'g_footstep_wood_00')+sf2('g2',.05,.55,.2,.3,fc)+sf2('g2',1.3,2.9,.22,.2,fc)+sf2('i8',.03,1.4,.27,.6,im)+sf2('i1',.03,2.0,.27,.5,im)+sf2('i2',.05,1.3,.27,.35,im)
+FX+=sf2('b1',.05,1.6,.24,.35,fc)+sf2('b2',.95,1.7,.2,.25,fc)+sf2('d2',.03,1.0,.13,.5,im)+sf2('d2',.03,1.0,.26,.35,fc)+sf2('e3',.02,.33,.15,.35,'g_footstep_wood_00')+sf2('f5',1.3,2.1,.22,.3,'g_footstep_wood_00')+sf2('g2',.05,.55,.2,.3,fc)+sf2('g2',1.3,2.9,.22,.2,fc)+sf2('i8',.03,1.58,.27,.6,im)+sf2('i1',.03,2.0,.27,.5,im)+sf2('i2',.05,1.3,.27,.35,im)
 # music: Investigations under talking, Marty carries the story, nothing under the punchlines
-MU='Investigations a1+0 a4+.02 0 .7;Marty_Gots_a_Plan a5+.5 b5+.1 0 1;Investigations c1+0 c4+.95 20 .7;Marty_Gots_a_Plan c5+1.4 d3+.45 24 1;Investigations e1+0 e3+.1 20 .65;Marty_Gots_a_Plan f1+0 f2+.05 40 .95;Marty_Gots_a_Plan f5+.1 g2+.62 48 .95;Marty_Gots_a_Plan h1+0 h2+.9 60 1;Marty_Gots_a_Plan h3+0 i3+.0 66 1;Marty_Gots_a_Plan i8+0 i8+1.3 0 1.25'
+MU='Investigations a1+0 a4+.02 0 .7;Marty_Gots_a_Plan a5+.5 b5+.1 0 1;Investigations c1+0 c4+.95 20 .7;Marty_Gots_a_Plan c5+1.4 d3+.45 24 1;Investigations e1+0 e3+.1 20 .65;Marty_Gots_a_Plan f1+0 f2+.05 40 .95;Marty_Gots_a_Plan f5+.1 g2+.62 48 .95;Marty_Gots_a_Plan h1+0 h2+.9 60 1;Marty_Gots_a_Plan h3+0 i3+.0 66 1;Marty_Gots_a_Plan i8+0 i8+1.6 0 1.25'
 C={}
 def S(n):
     if n not in C:
