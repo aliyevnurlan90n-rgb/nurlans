@@ -14,7 +14,7 @@ n3 NA 1.12 Respect included.
 w3 WI 1.0 Attention?
 w5 WI 1.1 Stand on one leg.
 w6 WI 1.16 Oh. This is dangerous.
-n7 NA 1.42 So he took ten real soldiers and arrested a mayor.
+n7 NA 1.38 So he took ten real soldiers and arrested a mayor.
 w8 WI 1.08 You're under arrest.
 m1 MY 1.44 Has ANYONE checked if he's actually a captain?
 s3 SO 1.05 Sir, are you a captain?
@@ -25,18 +25,18 @@ t1 TR 1.2 Wait. Are you robbing us?
 w9 WI 1.18 Of course not.
 wa WI 1.1 Here's a receipt.
 t2 TR 1.02 Oh, thank God.
-nb NA 1.42 Then the soldiers guarded the building he'd just robbed.
+nb NA 1.34 Then the soldiers guarded the building he'd just robbed.
 s5 SO 1.06 Nobody gets past us.
 s6 SO .98 Bad dog.
 s7 SO 1.05 Yes, sir!
-nc NA 1.34 Ten days later, he was caught.
-nd NA 1.34 The Kaiser laughed so hard, he pardoned him.
-n4 NA 1.42 Turns out, nobody was following Wilhelm.
+nc NA 1.3 Ten days later, Wilhelm was caught.
+nd NA 1.24 Two years later, the Kaiser pardoned him.
+n4 NA 1.34 Turns out, nobody was following Wilhelm.
 n5 NA 1.1 They were following the hat.
 w2 WI .95 Sit.'''
 def say(v,s,x):
     v,_,p=v.partition('*');p=float(p or 1);x=re.sub(r"\b[A-Z']{3,}\b",lambda m:m[0].lower(),x).replace('1906','Nineteen oh six').replace('1908','Nineteen oh eight').replace('Köpenick','Curpenick').replace('Voigt','Foaked');x=x[0].upper()+x[1:]
-    la='en-gb' if v[0]=='b' else 'en-us';ph=K.tokenizer.phonemize(x,la);y,r=K.create(ph,voice=v,speed=s/p,lang=la,is_phonemes=True,trim=False)
+    la='en-gb' if v[0]=='b' else 'en-us';ph=K.tokenizer.phonemize(x,la).replace('dʒˈɜːmə','ʤˈɜɹmə').replace('fˈoʊkt','fˈoːkt');y,r=K.create(ph,voice=v,speed=s/p,lang=la,is_phonemes=True,trim=False)
     if p!=1:y=np.interp(np.arange(0,len(y),p),np.arange(len(y)),y)
     e=np.where(np.abs(y)>.012)[0];return y[max(0,e[0]-240):e[-1]+1200],r,ph
 # mouth shapes: . closed rest, M pressed, F lip under teeth, A wide, E smile, O round, U small round, S narrow teeth, L tongue

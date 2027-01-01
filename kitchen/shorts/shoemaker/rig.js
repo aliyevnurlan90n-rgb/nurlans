@@ -35,7 +35,7 @@ const mk=o=>({W:130,H:260,leg:90,len:200,arm:[82,82],chin:0,b:92,sk:'#fbe3d3',..
 const WIL={lead:1,sk:'#f3d2b6',W:122,J:78,H:254,hair:'bald',hc:'#b5b0a8',nose:.95,must:'droop',mc:'#c9c4bb',bc:'#8d887f',old:1,len:194};
 // everybody has the same ball head and the same narrow body. People differ by hair, moustache, hat and clothes, never by a strange body
 const CH={wil:mk({...WIL,v:'WI',body:'apron'}),wci:mk({...WIL,v:'WI',body:'coat',cc:'#5f5b4e'}),wch:mk({...WIL,v:'WI',hat:'pick',hs:1.1,body:'coat',cc:'#5f5b4e'}),
- kai:mk({sk:'#f6d3ba',W:132,H:262,hair:'sides',cut:'slick',hc:'#9a7a52',must:'kai',ms:1.02,mc:'#33200f',hat:'pick',hs:1,len:214,b:100,body:'officer'}),cap:mk({...WIL,v:'WI',hat:'pick',hs:1.1,body:'officer'}),
+ kai:mk({sk:'#f6d3ba',W:132,H:262,hair:'sides',cut:'slick',hc:'#9a7a52',must:'kai',ms:.84,mc:'#33200f',hat:'pick',hs:1,len:214,b:100,body:'officer'}),cap:mk({...WIL,v:'WI',hat:'pick',hs:1.1,body:'officer'}),
  po:mk({v:'PO',sk:'#f6cfb6',hair:'brush',hc:'#4b2c20',must:'walrus',ms:1.3,mc:'#4b2c20',thick:1,len:206,b:98,body:'police'}),
  so:mk({cut:'curl',v:'SO',hair:'sides',hc:'#b9703a',hat:'krat',hs:1,body:'soldier'}),
  fat:mk({cut:'bowl',sk:'#f9dac8',W:134,H:264,hair:'sides',hc:'#5a3520',hat:'krat',hs:1,b:102,body:'soldier'}),
