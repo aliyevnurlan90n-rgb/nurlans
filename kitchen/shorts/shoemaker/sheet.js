@@ -1,0 +1,2 @@
+// node sheet.js <out dir> names..
+const{chromium}=require('playwright'),fs=require('fs');(async()=>{const b=await chromium.launch(),[O,...A]=process.argv.slice(2);fs.mkdirSync(O,{recursive:true});const p=await b.newPage();p.on('pageerror',e=>console.log('ERR',e.stack.slice(0,400)));await p.goto('file://'+__dirname+'/p.html');await p.evaluate(()=>READY);for(const n of A){const d=await p.evaluate(n=>{SHEETS[n]();return cv.toDataURL('image/png')},n);fs.writeFileSync(O+'/'+n+'.png',Buffer.from(d.split(',')[1],'base64'))}await b.close()})()
