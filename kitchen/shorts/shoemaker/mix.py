@@ -3,32 +3,28 @@ import json,os,re,subprocess,numpy as np,soundfile as sf
 from scipy.signal import resample_poly
 P=os.environ['P'];H=os.path.dirname(os.path.abspath(__file__));B=H+'/../../sfx/bank/';SR=48000;O=P+'/smm';os.makedirs(O,exist_ok=True)
 J=json.loads(subprocess.run(['node',H+'/tl.js'],capture_output=True,text=True,check=True).stdout);AT=J['AT'];SH=J['SH'];SAY=J['SAY'];DUR=J['end'];N=int(round(DUR*SR))
+OC=dict(e1=(15.18,17.95),e2=(18.14,18.95),e3=(19.3,20.94),e4=(20.98,22.02),e5=(22.1,23.55),e6=(23.9,25.4),i1=(25.95,28.28),i2=(28.3,29.97),i3=(30.0,31.0),i4=(31.15,31.88),i5=(31.75,33.05),i6=(32.95,34.3));LEN={s[0]:s[1] for s in SH}
 def T(x):
-    # 'h2+.5' = inside a shot. A bare number = the own clock of the old scenes
-    if x[0].isalpha():a,_,b=x.partition('+');return AT[a]+float(b or 0)
-    v=float(x)
-    for s in SH:
-        if len(s)>2 and s[2]-.07<=v<=s[3]+.09:return AT[s[0]]+(v-s[2])/(s[3]-s[2])*s[1]
-    return None
-FX='''.28 f_foley-fabric-slide .4;.45 g_impactWood_heavy_001 1;.45 f_impact-deep-firm .6;.47 g_handleCoins .8;.49 g_impactTin_medium_001 .35
-3.5 f_foley-fabric-touch .4;3.93 g_impactWood_heavy_002 1;3.93 f_impact-deep-firm .7;3.96 g_porcelain-2 .5 .4;5.84 g_cloth1 .6;5.97 g_impactSoft_medium_001 .35
-7.56 g_impactWood_medium_001 .75;8.16 g_impactWood_medium_002 .75;8.76 g_impactWood_medium_001 .75;9.69 g_impactWood_medium_003 .75
-10.9 g_cloth2 .4;11.26 g_cloth1 .4;12.12 f_props-shop-bell .35 .9;12.84 g_cloth1 .55
-g2+.12 g_cloth1 .6;g2+.18 g_impactSoft_heavy_001 .5
-g3+.55 g_impactSoft_heavy_001 1;g3+.57 g_impactSoft_heavy_002 .7;g3+.6 g_cloth1 .6;g3+.98 g_impactSoft_medium_001 .5
-h1+.68 g_cloth2 .6;h1+.72 g_impactSoft_heavy_002 .7;h1+1.1 g_impactSoft_medium_001 .6;h2+.85 g_cloth1 .6;h2+.9 f_foley-fabric-slide .4;h2+2.02 g_impactSoft_heavy_001 1;h2+2.02 f_impact-deep-soft .8
-i3+1.18 g_cloth2 .5;i3+2.28 g_porcelain-2 .7 .5;i3+2.28 g_impactSoft_medium_001 .6
-15.3 g_cloth3 .3;16.45 g_cloth2 .3;18.25 g_clock_tick-1 .35 .7;19.68 g_cloth1 .55;22.14 g_cloth3 .35;24.05 g_cloth4 .3;24.45 g_cloth2 .3;24.84 g_impactWood_medium_000 1;24.84 f_impact-deep-soft .7;24.97 f_foley-wood-slide .45 .6
-j1+.6 g_cloth1 .4;j3+.06 g_cloth2 .4;j4+.12 f_foley-fabric-touch .5;j4+.7 f_foley-fabric-slide .4;j5+.2 g_handleCoins .6;j5+.75 g_handleCoins .5;j5+1.4 f_foley-wood-slide .5 .4;j5+1.35 g_handleCoins .4
-k2+.5 g_handleCoins .35;k2+1.2 g_handleCoins .3;k3+.3 g_handleCoins .25;k3+.9 g_handleCoins .2
-l1+.52 f_foley-fabric-slide .6;l1+.9 g_impactSoft_heavy_001 .7;l2+.15 f_foley-fabric-slide .5 .25;l2+.45 f_foley-fabric-slide .5 .25;l2+.86 g_impactWood_heavy_001 1;l2+.86 f_impact-deep-firm .7;l3+.05 f_foley-wood-slide .4 .6;l3+.25 g_cloth1 .5;l3+.3 g_bird-1 .15 .5
-26.05 g_cloth1 .35;29.0 g_handleSmallLeather .4;29.5 g_impactTin_medium_002 .3;29.51 g_dropLeather .5;30.07 g_impactSoft_heavy_001 .9;30.1 g_impactSoft_heavy_002 .6;30.32 g_cloth1 .7;32.08 g_impactSoft_heavy_001 1;32.1 f_impact-deep-soft .8;32.11 g_impactSoft_heavy_003 .8;33.9 g_dog-1 .9 .5;32.75 g_bird-2 .15 .6'''.replace('\n',';')
-st=lambda a,b,d,g,n:''.join(f';{x:.3f} {n}{"012"[i%3]} {g}' for i,x in enumerate(np.arange(a,b,d)))
+    # 'c4+.5' = half a second into shot c4.  'e6@24.84' = a moment on the own clock of the office and the square
+    if '@' in x:a,b=x.split('@');p,q=OC[a];return AT[a]+(float(b)-p)/(q-p)*LEN[a]
+    a,_,b=x.partition('+');return AT[a]+float(b or 0)
+FX='''a1+.02 f_foley-fabric-slide .4;a1+.16 g_impactWood_heavy_001 1;a1+.16 f_impact-deep-firm .6;a1+.17 g_handleCoins .9;a1+.19 g_impactTin_medium_001 .35;a1+.3 g_porcelain-2 .45 .4;a1+.52 g_handleCoins .5;a1+.72 g_handleCoins .25
+a3+.08 g_impactWood_heavy_002 1;a3+.08 f_impact-deep-firm .6;a4+.34 g_cloth1 .6;a4+.48 g_impactSoft_medium_001 .35;a5+.5 g_impactWood_medium_001 1;a5+.5 f_impact-deep-firm .45
+b1+.3 g_cloth2 .35;b1+.85 g_cloth1 .35;b1+1.3 g_cloth3 .35;b2+.1 f_props-shop-bell .25 .9;b2+2.06 g_cloth1 .6;b2+2.18 g_impactSoft_medium_001 .3;b4+.02 g_cloth2 .7;b4+.05 g_handleSmallLeather .4
+c1+.52 g_impactSoft_heavy_001 1;c1+.54 g_impactSoft_heavy_002 .7;c1+.57 g_cloth1 .6;c1+.97 g_impactSoft_medium_001 .5
+c3+.55 g_cloth2 .6;c3+.59 g_impactSoft_heavy_002 .8;c3+.85 g_impactSoft_medium_001 .5
+c4+.5 g_cloth1 .5;c4+.9 g_cloth4 .5;c4+1.1 g_cloth3 .5;c4+1.34 g_cloth2 .5;c4+1.5 g_impactSoft_medium_000 .6;c4+1.7 g_impactSoft_medium_001 .7;c4+1.86 g_impactSoft_heavy_003 .8;c4+2.02 g_impactSoft_heavy_002 .9;c4+2.17 g_impactSoft_heavy_001 1;c4+2.17 f_impact-deep-soft .8
+d3+.44 g_cloth2 .5;d3+1.74 g_impactSoft_medium_001 .4;d3+2.14 g_porcelain-2 .55 .4
+e1@15.3 g_cloth3 .3;e1@16.45 g_cloth2 .3;e3@19.7 g_cloth1 .5;e5@22.78 g_cloth3 .4;e6@24.84 g_impactWood_medium_000 1;e6@24.84 f_impact-deep-soft .7;e6@25.24 g_impactSoft_medium_001 .35
+f1+.05 f_mechanical-latch-heavy .6;f1+.16 g_creak1 .3 .4;f1+.5 g_handleCoins .5;f1+.8 g_impactSoft_medium_001 .5;f1+1.2 g_handleCoins .5;f3+.04 g_cloth2 .4;f4+.08 f_foley-paper-slide .7;f4+.62 f_foley-paper-touch .6;f5+.2 g_handleCoins .4;f5+.6 g_handleCoins .4;f5+1.02 g_handleCoins .6;f5+.98 f_foley-paper-slide .6 .3;f5+1.28 f_foley-wood-slide .35 .25
+g2+1.92 g_cloth1 .5;g2+2.24 g_cloth2 .35;g2+1.4 g_handleCoins .2;g2+2.5 g_handleCoins .2
+h1+.02 f_foley-paper-touch .4;h2+.14 f_foley-paper-slide .5 .3;h2+.28 g_impactSoft_heavy_001 .8;h3+.08 f_foley-paper-slide .5 .25;h3+.28 f_foley-paper-slide .5 .25;h3+.86 g_impactWood_heavy_001 1;h3+.86 f_impact-deep-firm .6;h4+.02 f_mechanical-lock-heavy .4 .5;h4+.2 g_cloth1 .4
+i2@29.5 g_impactTin_medium_002 .35;i2@29.51 g_dropLeather .6;i3@30.07 g_impactSoft_heavy_001 .9;i3@30.1 g_impactSoft_heavy_002 .6;i3@30.32 g_cloth1 .7;i5@32.14 g_impactSoft_heavy_001 1;i5@32.14 f_impact-deep-soft .9;i5@32.16 g_impactSoft_heavy_003 .8;i6@33.9 g_dog-1 1 .5'''.replace('\n',';')
 sf2=lambda s,a,b,d,g,n:''.join(f';{s}+{x:.3f} {n}{i%3} {g}' for i,x in enumerate(np.arange(a,b,d)))
-FX+=st(10.66,12.08,.164,.35,'g_footstep_concrete_00')+st(12.16,12.6,.15,.3,'g_footstep_wood_00')+st(19.2,19.72,.15,.35,'g_footstep_wood_00')+st(25.8,30.0,.258,.5,'g_impactSoft_medium_00')+st(25.82,30.0,.258,.3,'g_footstep_concrete_00')
-FX+=sf2('g1',.05,1.25,.22,.3,'g_footstep_concrete_00')+sf2('h4',.05,1.3,.2,.5,'g_impactSoft_medium_00')+sf2('i2',.05,1.45,.2,.45,'g_impactSoft_medium_00')+sf2('j5',.1,1.8,.24,.35,'g_footstep_wood_00')+sf2('k2',.3,2.0,.3,.2,'g_footstep_concrete_00')+sf2('l3',.1,.9,.25,.35,'g_footstep_concrete_00')+''.join(f';i1+{x:.2f} g_impactTin_medium_00{i%3} .22' for i,x in enumerate(np.arange(.1,1.4,.16)))
-# music: Marty carries the story, Investigations sits under the talking, silence for the punchlines
-MU='Investigations a+0 a3+.05 0 .75;Marty_Gots_a_Plan b+0 g3+.25 0 1;Marty_Gots_a_Plan g4+0 h1+0 16 .8;Investigations h1+.55 h3+.1 20 .75;Marty_Gots_a_Plan h4+0 i3+1.2 24 1;Investigations e+0 e4+.1 20 .7;Marty_Gots_a_Plan j1+0 j2+.05 40 .95;Investigations j2+.6 j5+0 4 .7;Marty_Gots_a_Plan j5+.1 k3+.05 48 1;Marty_Gots_a_Plan l1+0 f4+0 60 1;Marty_Gots_a_Plan f5+.15 f6+.55 48 .9'
+fc,im='g_footstep_concrete_00','g_impactSoft_medium_00'
+FX+=sf2('b1',.05,1.6,.24,.35,fc)+sf2('b2',.95,1.7,.2,.25,fc)+sf2('c6',.03,.9,.18,.55,im)+sf2('c6',.03,.9,.18,.35,fc)+sf2('d2',.03,1.0,.13,.5,im)+sf2('d2',.03,1.0,.26,.35,fc)+sf2('e3',.02,.33,.15,.35,'g_footstep_wood_00')+sf2('f5',1.3,2.1,.22,.3,'g_footstep_wood_00')+sf2('g2',.05,.55,.2,.3,fc)+sf2('g2',1.3,2.9,.22,.2,fc)+sf2('h4',.05,.7,.22,.35,fc)+sf2('i1',.03,2.0,.27,.5,im)+sf2('i2',.05,1.3,.27,.35,im)+''.join(f';d1+{x:.2f} g_impactTin_medium_00{i%3} .2' for i,x in enumerate(np.arange(.05,1.15,.15)))
+# music: Investigations under talking, Marty carries the story, nothing under the punchlines
+MU='Investigations a1+0 a4+.02 0 .7;Marty_Gots_a_Plan a5+.5 c1+.3 0 1;Investigations c2+0 c4+1.0 20 .7;Marty_Gots_a_Plan c6+0 d3+.45 24 1;Investigations e1+0 e3+.1 20 .65;Marty_Gots_a_Plan f1+0 f2+.05 40 .95;Marty_Gots_a_Plan f5+.1 g2+.72 48 .95;Marty_Gots_a_Plan h1+0 i3+.0 60 1'
 C={}
 def S(n):
     if n not in C:
@@ -43,7 +39,8 @@ for q in MU.split(';'):
     n,a,b,o,g=q.split();a,b,g=T(a),T(b),float(g);r=subprocess.run(['ffmpeg','-v','error','-stream_loop','2','-ss',o,'-t',str(b-a+4),'-i',f'{P}/mus_{n}.mp3','-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout
     x=np.frombuffer(r,np.float32).astype(float);x=x[int(np.argmax(np.abs(x)>.02)):][:int((b-a)*SR)];x=x*.055*g/np.sqrt((x**2).mean());f=int(.18*SR);e=int(.02*SR);x[:e]*=np.linspace(0,1,e);x[-f:]*=np.linspace(1,0,f);i=int(a*SR);x=x[:N-i];M[i:i+len(x)]+=x
 for l,a in SAY:
-    x,r=sf.read(f"{P}/smv/{l}.wav");g=np.gcd(r,SR);x=resample_poly(x,SR//g,r//g);q=np.abs(x);x=np.tanh(x*(.115/np.sqrt((x[q>.05*q.max()]**2).mean()))*1.4)/1.4*(1.2 if l=='p2' else 1);i=int(float(a)*SR);x=x[:N-i];V[i:i+len(x)]+=x;d[max(0,i-2400):i+len(x)]=.5
+    x,r=sf.read(f"{P}/smv/{l}.wav");g=np.gcd(r,SR);x=resample_poly(x,SR//g,r//g);q=np.abs(x);x=np.tanh(x*(.115/np.sqrt((x[q>.05*q.max()]**2).mean()))*1.4)/1.4*(1.2 if l in('p1','p2') else 1);i=int(float(a)*SR);x=x[:N-i];V[i:i+len(x)]+=x;d[max(0,i-2400):i+len(x)]=.5
+rg=np.random.default_rng(3).normal(size=N);air=np.convolve(rg,np.ones(90)/90,'same')*.006;A+=air
 z=9600;c=np.cumsum(np.pad(d,(z//2,z//2),'edge'));d=((c[z:]-c[:-z])/z)[:N];M*=d;A*=.65+.35*d
 for n,x in(('mix',V+M+A),('nomusic',V+A)):sf.write(f'{O}/{n}.wav',np.tanh(x*2.9)*.84,SR)
 print('sound ok',DUR)

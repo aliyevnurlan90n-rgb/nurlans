@@ -21,7 +21,7 @@ const mir=(pts,f)=>f(pts);
 // ---------- expressions: u upper lid (0 open,1 shut) l lower lid, br brow lift, ba brow angle (+ angry), b2 one brow up, sm smile, mw mouth width, mo mouth open, es eye size, ps pupil size
 const E0={u:.16,l:0,br:0,ba:0,b2:0,sm:.1,mw:1,mo:0,es:1,ps:1,ch:0,sw:0,tw:0};
 const EX={neutral:{},confident:{u:.34,l:.12,br:5,ba:.25,b2:7,sm:.75,mw:1.15},suspicious:{u:.5,l:.34,br:-4,ba:.55,b2:16,sm:-.25,mw:.75,tw:.5},confused:{u:.05,l:0,br:8,ba:-.35,b2:20,sm:-.35,mw:.7,tw:-.7},shocked:{u:-.1,br:24,ba:-.3,sm:-.3,mw:.8,mo:.75,es:1.18,ps:.55},angry:{u:.22,l:.16,br:-10,ba:1.25,sm:-.85,mw:1.1,ps:.85},nervous:{u:0,l:.1,br:10,ba:-.9,sm:-.35,mw:1.2,ps:.7,tw:.35},embarrassed:{u:.3,l:.2,br:8,ba:-.75,sm:.35,mw:1.25,ch:1,tw:.5},relieved:{u:1,l:.1,br:12,ba:-.55,sm:.95,mw:1.2},deadpan:{u:.46,l:0,br:-3,ba:0,sm:-.06,mw:.9},
- furious:{u:.06,l:.2,br:-10,ba:1.5,sm:-1,mw:1.3,es:1.17,ps:.62},sincere:{u:-.02,l:0,br:12,ba:-.25,sm:.5,mw:.95,es:1.06},proud:{u:.12,l:.2,br:13,ba:-.1,sm:1,mw:1.2},tired:{u:.52,l:.1,br:2,ba:-.45,sm:-.3,mw:.95},sly:{u:.42,l:.24,br:0,ba:.3,b2:15,sm:.8,mw:.95,tw:.7},shut:{u:1,br:-2,ba:.1,sm:-.5,mw:1},despair:{u:.95,br:8,ba:-1,sm:-.9,mw:1.1},blank:{u:.08,br:6,sm:0,mw:.7}};
+ furious:{u:.06,l:.2,br:-10,ba:1.5,sm:-1,mw:1.3,es:1.17,ps:.62},sincere:{u:-.02,l:0,br:12,ba:-.25,sm:.5,mw:.95,es:1.06},proud:{u:.12,l:.2,br:13,ba:-.1,sm:1,mw:1.2},tired:{u:.52,l:.1,br:2,ba:-.45,sm:-.3,mw:.95},sly:{u:.42,l:.24,br:0,ba:.3,b2:15,sm:.8,mw:.95,tw:.7},shut:{u:1,br:-2,ba:.1,sm:-.5,mw:1},despair:{u:.95,br:8,ba:-1,sm:-.9,mw:1.1},blank:{u:.08,br:6,sm:0,mw:.7},disbelief:{u:.1,br:14,ba:.5,b2:14,sm:-.6,mw:.8,es:1.1},regret:{u:.5,br:6,ba:-.9,sm:-.7,mw:.8}};
 const ex=n=>({...E0,...EX[n]});
 const face=(t,L)=>{let q=ex(L[0][1]);for(let i=1;i<L.length;i++){const [a,n,d=.18]=L[i];if(t<a)break;const k=EZ.b(cl((t-a)/d)),z=ex(n);for(const p in z)q[p]=mix(q[p],z[p],k)}return q};
 // ---------- mouth shapes for speech
@@ -41,6 +41,11 @@ const CH={wil:mk({...WIL,v:'WI',body:'apron'}),wci:mk({...WIL,v:'WI',body:'coat'
  thin:mk({cut:'slick',sk:'#fbe6d6',W:125,H:256,hair:'sides',hc:'#2c2120',hat:'krat',hs:1,len:214,b:84,body:'soldier'}),
  sho:mk({cut:'mop',sk:'#f1cdb0',W:127,H:254,hair:'sides',hc:'#6b3c1e',hat:'krat',hs:1,len:172,b:88,body:'soldier'}),
  mus:mk({sk:'#f3d0b4',hair:'sides',hc:'#2a1a14',must:'handle',mc:'#2a1a14',hat:'krat',hs:1,body:'soldier'}),
+ k6:mk({cut:'short',sk:'#f6d5bd',hair:'sides',hc:'#8a5a2c',must:'walrus',mc:'#8a5a2c',ms:.8,hat:'krat',hs:1,body:'soldier'}),
+ k7:mk({cut:'mop',W:132,hair:'sides',hc:'#c9a253',hat:'krat',hs:1,len:206,body:'soldier'}),
+ k8:mk({cut:'slick',sk:'#eec6a6',hair:'sides',hc:'#3b2a22',must:'handle',mc:'#3b2a22',hat:'krat',hs:1,len:190,body:'soldier'}),
+ k9:mk({cut:'curl',sk:'#f8dcca',W:126,hair:'sides',hc:'#35251f',hat:'krat',hs:1,len:182,body:'soldier'}),
+ ka:mk({cut:'bowl',hair:'sides',hc:'#a8632f',hat:'krat',hs:1,len:210,body:'soldier'}),
  may:mk({v:'MY',sk:'#fadccb',W:132,H:262,hair:'wave',hc:'#7d4d27',b:98,body:'mayor'}),
  tre:mk({v:'TR',W:125,H:254,hair:'part',hc:'#55453a',gl:1,len:190,b:84,body:'clerk'}),
  off:mk({sk:'#f9dcc6',hair:'sides',hc:'#b98f4a',must:'handle',mc:'#b98f4a',hat:'pick',hs:1,len:206,body:'officer'}),
@@ -134,7 +139,9 @@ const block=(g,T,lo=1)=>{const b=g.b,y=-T*(1-lo),w=b*(lo<1?1:.94),h=s=>`${s*b*.8
 const soft=(g,T,d)=>{const b=g.b,r=c.createLinearGradient(-d*b*1.05,0,-d*b*.3,0);r.addColorStop(0,'rgba(20,8,20,.2)');r.addColorStop(1,'rgba(20,8,20,0)');c.fillStyle=r;c.fillRect(-300,-T-20,600,T+40);const q=c.createLinearGradient(0,-T+24,0,-T+84);q.addColorStop(0,'rgba(20,8,20,.26)');q.addColorStop(1,'rgba(20,8,20,0)');c.fillStyle=q;c.fillRect(-300,-T,600,90)};
 const fold=(p,w=2.4)=>Ln(p,w,'rgba(20,10,8,.42)');
 const band=(g,T,y,h,col,lw=5)=>{c.save();c.clip(P2(block(g,T,.8)));S(`M${-g.b-9},${y-3} Q0,${y+10} ${g.b+9},${y-3} L${g.b+9},${y+h-3} Q0,${y+h+10} ${-g.b-9},${y+h-3}Z`,col,lw);c.restore()};
-const lower=(g,T,d,col)=>{if(g.up>.02){const b=g.b,h=T*.3;for(const s of [-g.us,g.us]){const u=s===g.us?g.up:0;at(s*(b*.47+u*8),-u*66,()=>{S(`M${-b*.46},${-h} L${b*.46},${-h} L${b*.46},0 L${-b*.46},0Z`,col,6);S(`M${-b*.48},-15 Q0,-12 ${b*.48},-15 L${b*.5},2 L${-b*.5},2Z`,'#1d1816',5)},u*.16*-s)}return}S(block(g,T),col,6,{in:()=>soft(g,T,d)});Ln(`M${d*6},${-T*.2} L${d*7},-4`,4)};
+const legs=(g,T,d,col)=>{const b=g.b,L=g.lg,dr=L.drop;for(const k of d>0?[0,1]:[1,0]){const s=k?1:-1,f=L.F[k],hx_=s*b*.34*(1-.35*L.ft),hy=-T*mix(.3,.14,L.ft),n_=L.ft>.5?Math.hypot(f[0]-hx_,f[1]-dr-16-hy)/2+1.6:L.n,i=ik(hx_,hy,f[0],f[1]-dr-16,n_,n_,L.kd?L.kd*s:-d),p=`M${hx_},${hy} L${i.ex},${i.ey} L${i.x},${i.y}`,w=b*mix(.66,.5,L.ft);Ln(p,w+11);Ln(p,w,col);
+ at(i.x,i.y+16,()=>S(`M${-b*.36},-17 Q0,-20 ${b*.36},-17 L${b*.38+(d>0?9:0)},2 L${-b*.38-(d<0?9:0)},2Z`,'#1d1816',5),f[2]||0)}};
+const lower=(g,T,d,col)=>{if(g.lg){g.lg.col=col;if(g.lg.ft<.3)legs(g,T,d,col);return}S(block(g,T),col,6,{in:()=>soft(g,T,d)});Ln(`M${d*6},${-T*.2} L${d*7},-4`,4)};
 const collar=(g,T,col)=>S(`M${-g.b*.56},${-T+6} Q0,${-T+58} ${g.b*.56},${-T+6} L${g.b*.62},${-T+21} Q0,${-T+84} ${-g.b*.62},${-T+21}Z`,col,5);
 // open jacket: shirt, tie, two lapels
 const lapel=(g,T,x,col,deep=.46)=>{const b=g.b,y=-T*deep;S(`M${x-b*.34},${-T+4} L${x+b*.34},${-T+4} L${x+2},${y}Z`,'#f1ede2',4.5);return ()=>{for(const s of [-1,1])S(`M${x+s*b*.22},${-T+8} L${x+s*b*.5},${-T+14} L${x+s*b*.52},${-T*.77} L${x+s*b*.38},${-T*.74} L${x+2},${y+4} C${x+s*b*.1},${-T*.62} ${x+s*b*.2},${-T*.8} ${x+s*b*.22},${-T+8}Z`,col,4.5)}};
@@ -157,17 +164,18 @@ const rest=(n,k,dx=0,dy=0,h='rel')=>{const g=CH[n];return [k*(g.b*.9)+dx,-g.len+
 const per=(n,t,o)=>{const g=CH[n],q={...D0,...(o.q||{})},f=o.f||ex('neutral'),tk=o.mute?null:g.v?talk(g.v,t):null,d=sg(q.by),b=g.b,T=Math.max(60,g.leg+g.len-q.hy),sit=q.fa&&q.hy>50;
  at(o.x,o.y,()=>{if(q.fall)c.translate(0,0);if(!o.noshadow){c.fillStyle='rgba(25,12,18,.22)';c.fill(El(sit?d*18:-d*14,3,b*1.25+(sit?16:0),12))}
   // walking: the block rocks from one foot corner to the other, so the standing corner never slides
-  const ph=o.walk!=null?o.walk/(o.S0||150)*6.283:null,rk=ph!=null?Math.sin(ph)*.062:0,pv=rk>0?b*.9:-b*.9,hop=ph!=null?-Math.abs(Math.cos(ph))*5:0,br=Math.sin(t*2.3+hash(n))*.0045;
+  const ph=o.walk!=null?o.walk/(o.S0||150)*6.283:null,rk=ph!=null?Math.sin(ph)*.02:0,pv=rk>0?b*.9:-b*.9,hop=ph!=null?-Math.abs(Math.sin(ph))*6:0,br=Math.sin(t*2.3+hash(n))*.0045;
   const shoe=(x,y,w,r=0)=>at(x,y,()=>S(`M${-w},-15 Q0,-12 ${w},-15 L${w+3},2 L${-w-3},2Z`,'#1d1816',5),r);
   if(q.fall){const px=sg(q.fall)*b;c.translate(px,0);c.rotate(q.fall);c.translate(-px,0)}
   c.save();c.translate(pv,hop);c.rotate(rk);c.translate(-pv,0);c.translate(0,0);c.rotate(q.lean*.62);c.scale(2-(q.sq+br),q.sq+br);
   const M0=c.getTransform();
   const back=q.lean*.62+rk,cs=Math.cos(-back),sn=Math.sin(-back);
-  const arm=k=>{const h0=k?q.B:q.A,h=!h0[0]&&!h0[1]?rest(n,k?1:-1):h0,X=q.hx+h[0],Y=-g.leg+q.hy*(h[1]>-60&&!sit?1:1)+h[1],tx=X*cs-Y*sn,ty=X*sn+Y*cs,sx=(k?1:-1)*b*.72,sy=-T+72,D=Math.hypot(tx-sx,ty-sy)||1,hang=Math.abs(tx-sx)<50&&ty>sy,bo=(hang?(k?1:-1)*20:(h[4]||1)*(h[2]==='flat'?84:Math.sqrt(Math.max(260,9800-D*D/4))*.72)),nx=-(ty-sy)/D,ny=(tx-sx)/D,w=hang?-1:1,ex_=(sx+tx)/2+nx*bo*w*(hang?1:1),ey_=(sy+ty)/2+ny*bo*w,hr=h[3]==null?Math.atan2(ty-ey_,tx-ex_):h[3]-back,p=`M${sx},${sy} Q${ex_},${ey_} ${tx},${ty}`;
-   Ln(p,8.4,'#1b1a22');const pr=k?o.pB:o.pA;if(pr){at(tx,ty,()=>pr(t),hr);Ln(`M${mix(ex_,tx,.86)},${mix(ey_,ty,.86)} L${tx},${ty}`,8.4,'#1b1a22')}};
+  const arm=k=>{if(k&&o.noB)return;const h0=k?q.B:q.A,h=!h0[0]&&!h0[1]?rest(n,k?1:-1):h0,X=q.hx+h[0],Y=-g.leg+q.hy*(h[1]>-60&&!sit?1:1)+h[1],tx=X*cs-Y*sn,ty=X*sn+Y*cs,sx=(k?1:-1)*b*.72,sy=-T+72,D=Math.hypot(tx-sx,ty-sy)||1,hang=Math.abs(tx-sx)<50&&ty>sy,bo=(hang?(k?1:-1)*20:(h[4]||1)*(h[2]==='flat'?84:Math.sqrt(Math.max(260,9800-D*D/4))*.72)),nx=-(ty-sy)/D,ny=(tx-sx)/D,w=hang?-1:1,ex_=(sx+tx)/2+nx*bo*w*(hang?1:1),ey_=(sy+ty)/2+ny*bo*w,hr=h[3]==null?Math.atan2(ty-ey_,tx-ex_):h[3]-back,p=`M${sx},${sy} Q${ex_},${ey_} ${tx},${ty}`;
+   Ln(p,8.4,'#1b1a22');if(h[2]==='thumb')at(tx,ty,()=>{S(RR(-15,-50,17,42,8),g.sk,5);S(RR(-23,-20,42,38,13),g.sk,5.5);Ln('M2,-8 h13 M2,2 h14 M2,11 h12',3.2)},-back,1.15);const pr=k?o.pB:o.pA;if(pr){at(tx,ty,()=>pr(t),hr);Ln(`M${mix(ex_,tx,.86)},${mix(ey_,ty,.86)} L${tx},${ty}`,8.4,'#1b1a22')}};
   for(const k of [0,1])if((k?q.bz:q.az)<=0)arm(k);
-  BODY[g.body]({...g,up:q.up||0,us:q.us||1,back:q.back>.5},q.by,T,d);
-  if(g.body!=='dress'){const w=b*.46;if(sit)for(const s of [-1,1])at(s*b*.5+d*12,0,()=>{S(El(0,-11,w*.62,18),'#1d1816',5.5);Ln(`M${-w*.34},-7 Q0,1 ${w*.34},-7`,2.6,'#5a4a48')});else if(!(q.up>.02))for(const s of [-d,d])shoe(s*b*.5,0,w)}
+  const dr=q.drop||0,ft=q.ft||0,S0=o.S0||150,wk=o.walk!=null,up=q.up||0,us=q.us||1,foot=s=>{if(wk){const z=stride(o.walk,s>0?0:.5,S0,o.lift||30);return [z[0]+s*b*.1,z[1],z[2]*.8]}const U=s===us?up:0;return [mix(s*b*.5+us*up*-b*.34*(s===us?0:1)+s*U*26,d*(s===d?150:112),ft),mix(-U*44,s===d?-4:14,ft),mix(U*s*.5,-d*1.2,ft)]},lg=wk||up>.02||dr>1?{F:[foot(-1),foot(1)],drop:dr,ft,n:mix(wk?51:54,66,ft),kd:up>.02||(dr>1&&ft<.3)?-1:0}:null;
+  c.translate(0,dr);const G={...g,lg,back:q.back>.5};BODY[g.body](G,q.by,T,d);if(lg&&ft>=.3)legs(G,T,d,lg.col);
+  if(g.body!=='dress'){const w=b*.46;if(sit)for(const s of [-1,1])at(s*b*.5+d*12,0,()=>{S(El(0,-11,w*.62,18),'#1d1816',5.5);Ln(`M${-w*.34},-7 Q0,1 ${w*.34},-7`,2.6,'#5a4a48')});else if(!lg)for(const s of [-d,d])shoe(s*b*.5,0,w)}
   for(const k of [0,1])if((k?q.bz:q.az)===1)arm(k);
   const hq=o.hq||q;at((q.hd||0)+q.by*9,-T+(g.lead?24:32),()=>head(g,n,t,hq,f,tk),(hq.hr||0)-q.lean*.3-rk*.6);
   for(const k of [0,1])if((k?q.bz:q.az)>=2)arm(k);

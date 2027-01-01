@@ -160,3 +160,6 @@ Reference numbers for a head 260 high. Working code: `kitchen/shorts/shoemaker/r
 - Ink line about 1.4% of the head width. Arms: thin dark line lying against the body.
 - Soft dark painted edge inside every shape, calm colours, soft dark picture corners.
 - Hair: one soft mass round the back and top, ragged strand edge on the skin, sideburn, a few combed lines.
+
+- LEGS (rig.js `legs`): short, with hip, knee and foot. Walking = `walk` distance + `S0`, the standing foot never slides. `up` = one leg raised. Sitting = `drop` + `ft:1`: knees bend, the body lands, both legs lie forward. Never just squash a person to make them sit.
+- Shorts: one fact and one joke per shot, captions one short phrase, only the key word yellow, no caption before the word is spoken.
