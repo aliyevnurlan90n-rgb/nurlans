@@ -9,30 +9,30 @@ s1 SO 1.05 Yes, sir.
 p2 PO .95 WHY?!
 s2 SO 1.02 He outranked me.
 n1 NA 1.12 He was a shoemaker.
-n2 NA 1.34 Germany, 1906. Wilhelm Voigt bought a used army uniform.
+n2 NA 1.42 Germany, 1906. Wilhelm Voigt bought a used army uniform.
 n3 NA 1.12 Respect included.
 w3 WI 1.0 Attention?
 w5 WI 1.1 Stand on one leg.
-w6 WI 1.08 Oh. This is dangerous.
-n7 NA 1.34 So he took ten real soldiers and arrested a mayor.
+w6 WI 1.16 Oh. This is dangerous.
+n7 NA 1.42 So he took ten real soldiers and arrested a mayor.
 w8 WI 1.08 You're under arrest.
-m1 MY 1.32 Has ANYONE checked if he's actually a captain?
+m1 MY 1.44 Has ANYONE checked if he's actually a captain?
 s3 SO 1.05 Sir, are you a captain?
 w1 WI .95 Yes.
 s4 SO .97 We've checked.
-n9 NA 1.28 Then he emptied the town treasury.
-t1 TR 1.12 Wait. Are you robbing us?
-w9 WI 1.1 Of course not.
+n9 NA 1.36 Then he emptied the town treasury.
+t1 TR 1.2 Wait. Are you robbing us?
+w9 WI 1.18 Of course not.
 wa WI 1.1 Here's a receipt.
 t2 TR 1.02 Oh, thank God.
-nb NA 1.34 Then the soldiers guarded the building he'd just robbed.
+nb NA 1.42 Then the soldiers guarded the building he'd just robbed.
 s5 SO 1.06 Nobody gets past us.
 s6 SO .98 Bad dog.
 s7 SO 1.05 Yes, sir!
 nc NA 1.34 Ten days later, he was caught.
-nd NA 1.26 The Kaiser laughed so hard, he pardoned him.
-n4 NA 1.27 Turns out, nobody was following Wilhelm.
-n5 NA 1.05 They were following the hat.
+nd NA 1.34 The Kaiser laughed so hard, he pardoned him.
+n4 NA 1.42 Turns out, nobody was following Wilhelm.
+n5 NA 1.1 They were following the hat.
 w2 WI .95 Sit.'''
 def say(v,s,x):
     v,_,p=v.partition('*');p=float(p or 1);x=re.sub(r"\b[A-Z']{3,}\b",lambda m:m[0].lower(),x).replace('1906','Nineteen oh six').replace('1908','Nineteen oh eight').replace('Köpenick','Curpenick').replace('Voigt','Foaked');x=x[0].upper()+x[1:]

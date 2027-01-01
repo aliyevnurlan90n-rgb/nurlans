@@ -7,7 +7,7 @@ OC=dict(e1=(15.18,17.95),e2=(18.14,18.95),e3=(19.3,20.94),e4=(20.98,22.02),e5=(2
 def T(x):
     # 'c4+.5' = half a second into shot c4.  'e6@24.84' = a moment on the own clock of the office and the square
     if '@' in x:a,b=x.split('@');p,q=OC[a];return AT[a]+(float(b)-p)/(q-p)*LEN[a]
-    a,_,b=x.partition('+');return AT[a]+float(b or 0)
+    a,_,b=x.partition('+');w,s=J['WARP'].get(a,(0,1));return AT[a]+((float(b)-w)/s if b and float(b) else 0)
 FX='''a1+.02 f_foley-fabric-slide .4;a1+.16 g_impactWood_heavy_001 1;a1+.16 f_impact-deep-firm .6;a1+.17 g_handleCoins .9;a1+.19 g_impactTin_medium_001 .35;a1+.3 g_porcelain-2 .45 .4;a1+.52 g_handleCoins .5;a1+.72 g_handleCoins .25
 a3+.08 g_impactWood_heavy_002 1;a3+.08 f_impact-deep-firm .6;a4+.34 g_cloth1 .6;a4+.48 g_impactSoft_medium_001 .35;a5+.5 g_impactWood_medium_001 1;a5+.5 f_impact-deep-firm .45
 b1+.3 g_cloth2 .35;b1+.85 g_cloth1 .35;b1+1.3 g_cloth3 .35;b2+.1 f_props-shop-bell .25 .9;b2+2.06 g_cloth1 .6;b2+2.18 g_impactSoft_medium_001 .3;b4+.02 g_cloth2 .7;b4+.05 g_handleSmallLeather .4
@@ -23,9 +23,9 @@ h2+.1 f_foley-paper-slide .5 .3;h2+.2 g_impactSoft_heavy_001 .8;h2+.56 g_cloth2 
 i7@34.2 g_cloth1 .8;i7@34.22 g_cloth2 .7;i7@34.38 g_impactSoft_heavy_001 1;i7@34.4 g_impactSoft_heavy_002 .8'''.replace('\n',';')
 sf2=lambda s,a,b,d,g,n:''.join(f';{s}+{x:.3f} {n}{i%3} {g}' for i,x in enumerate(np.arange(a,b,d)))
 fc,im='g_footstep_concrete_00','g_impactSoft_medium_00'
-FX+=sf2('b1',.05,1.6,.24,.35,fc)+sf2('b2',.95,1.7,.2,.25,fc)+sf2('d2',.03,1.0,.13,.5,im)+sf2('d2',.03,1.0,.26,.35,fc)+sf2('e3',.02,.33,.15,.35,'g_footstep_wood_00')+sf2('f5',1.3,2.1,.22,.3,'g_footstep_wood_00')+sf2('g2',.05,.55,.2,.3,fc)+sf2('g2',1.3,2.9,.22,.2,fc)+sf2('i8',.03,1.4,.27,.6,im)+sf2('i1',.03,2.0,.27,.5,im)+sf2('i2',.05,1.3,.27,.35,im)+''.join(f';d1+{x:.2f} g_impactTin_medium_00{i%3} .2' for i,x in enumerate(np.arange(.05,1.15,.15)))
+FX+=sf2('b1',.05,1.6,.24,.35,fc)+sf2('b2',.95,1.7,.2,.25,fc)+sf2('d2',.03,1.0,.13,.5,im)+sf2('d2',.03,1.0,.26,.35,fc)+sf2('e3',.02,.33,.15,.35,'g_footstep_wood_00')+sf2('f5',1.3,2.1,.22,.3,'g_footstep_wood_00')+sf2('g2',.05,.55,.2,.3,fc)+sf2('g2',1.3,2.9,.22,.2,fc)+sf2('i8',.03,1.4,.27,.6,im)+sf2('i1',.03,2.0,.27,.5,im)+sf2('i2',.05,1.3,.27,.35,im)
 # music: Investigations under talking, Marty carries the story, nothing under the punchlines
-MU='Investigations a1+0 a4+.02 0 .7;Marty_Gots_a_Plan a5+.5 b5+.1 0 1;Investigations c1+0 c4+.95 20 .7;Marty_Gots_a_Plan c5+1.4 d3+.45 24 1;Investigations e1+0 e3+.1 20 .65;Marty_Gots_a_Plan f1+0 f2+.05 40 .95;Marty_Gots_a_Plan f5+.1 g2+.62 48 .95;Marty_Gots_a_Plan h1+0 h2+.9 60 1;Marty_Gots_a_Plan h4+0 i3+.0 66 1;Marty_Gots_a_Plan i8+0 i8+1.4 0 1.25'
+MU='Investigations a1+0 a4+.02 0 .7;Marty_Gots_a_Plan a5+.5 b5+.1 0 1;Investigations c1+0 c4+.95 20 .7;Marty_Gots_a_Plan c5+1.4 d3+.45 24 1;Investigations e1+0 e3+.1 20 .65;Marty_Gots_a_Plan f1+0 f2+.05 40 .95;Marty_Gots_a_Plan f5+.1 g2+.62 48 .95;Marty_Gots_a_Plan h1+0 h2+.9 60 1;Marty_Gots_a_Plan h4+0 i3+.0 66 1;Marty_Gots_a_Plan i8+0 i8+1.3 0 1.25'
 C={}
 def S(n):
     if n not in C:

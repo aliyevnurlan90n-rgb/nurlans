@@ -14,9 +14,9 @@ const police=(u,cam,o={})=>{put('police','back',cam);lamp(u,o.lamp??hit(u,SLAM,.
  const fl=o.slam?cl(u/SLAM)**2:1,j=o.slam?thud(u,SLAM,70,.36):o.bang!=null?thud(u,o.bang,60,.34):0,w=o.slam?SLAM:o.bang??9;
  at(mix(-50,58,fl),DK+4-(1-fl)*330+thud(u,w+.01,30,.22),()=>sack(1),(1-fl)*-.35+hit(u,w,.05));at(mix(-46,-92,fl),DK-2-(1-fl)*500+thud(u,w+.03,50,.28),()=>pick(.72,.3),(1-fl)*-.5+hit(u,w,.08,.4));
  at(-440,DK+5+j,()=>coffee(1.05),j*-.004);at(182,DK+26+j*1.25,()=>coffee(.9),j*.005);if(o.slam)coins(u);else for(const [x,y,i] of [[-10,30,1],[126,20,0],[150,36,2],[-172,34,1]])at(x,DK+y,()=>S(El(0,0,19,7),i?'#e0b040':'#d3d6d8',4.5))};
-NEW.a1=u=>{const z=kf(u,[0,1.2],[.02,1.26,1.4]);shot(hit(u,SLAM,16,.35),-318+hit(u,SLAM+.01,24,.35),z,k=>police(u,k,{slam:1,
+NEW.a1=u=>shot(kf(u,[0,-118],[.5,-4,.42])+hit(u,SLAM,16,.35),kf(u,[0,-352],[.5,-322,.42])+hit(u,SLAM+.01,26,.35),kf(u,[0,1.86],[.5,1.3,.42]),k=>police(u,k,{slam:1,
  po:[[0,{nb:1,yaw:.5,by:.3,gx:.7,gy:.1,lean:-.02,hy:-10,A:[70,-330,'rel',null,-1],B:[206,-350,'rel',null,1],az:1}],[.01,{A:[120,-76,'rel',null,1],B:[250,-82,'rel',null,-1],lean:.2,hy:22},SLAM-.01,'i'],[.34,{lean:.15,hy:8,A:[-118,-62,'rel',null,1]},.2],[.5,{B:[196,-170,'rel',null,-1],hr:.05},.16,'b'],[.86,{B:[150,-262,'rel',null,-1],A:[-160,-250,'rel',null,1],hr:-.04,lean:.1},.16,'b']],pof:[[0,'furious']],
- so:[[0,{yaw:-.5,by:-.35,gx:-.5,gy:-.05,...attn('so')}]],sof:[[0,'neutral'],[.9,'sincere',.2]]}))};
+ so:[[0,{yaw:-.5,by:-.35,gx:-.5,gy:-.05,...attn('so')}]],sof:[[0,'neutral'],[.9,'sincere',.2]]}));
 const POL={po:[[0,{nb:1,yaw:.5,by:.3,gx:.7,lean:.1}]],pof:[[0,'angry']]};
 NEW.a2=u=>shot(252,-366,2.05,k=>police(u,k,{...POL,lamp:0,so:[[0,{yaw:-.5,by:-.35,gx:-.5,...attn('so')}],[.05,{hp:.35},.1],[.18,{hp:-.1},.14]],sof:[[0,'sincere']]}));
 NEW.a3=u=>shot(-236+hit(u,.1,7),-372+hit(u,.1,9),kf(u,[0,3.1],[.02,3.3,.5]),k=>police(u,k,{noso:1,lamp:0,bang:.08,po:[[0,{nb:1,yaw:.4,by:.3,gx:.4,hp:0,lean:0}],[.03,{lean:.1,hp:-.1,hr:-.05},.1,'b']],pof:[[0,'furious']]}));
@@ -79,7 +79,7 @@ NEW.c5=u=>shot(0,-235,kf(u,[0,1.58],[.3,1.68,1.0]),k=>{put('yard','back',{x:0,y:
 // ==== 4 the takeover
 NEW.d1=u=>shot(kf(u,[0,-70],[.05,-40,1.2]),kf(u,[0,-600],[.05,-470,1.2]),1.12,k=>{put('map','back');const q=mix(.2,.86,sm(u/1.2)),[x,y,a]=railAt(q);at(x,y-4,()=>train(u),a,1.05);label('BERLIN',-310,-1090,92);label('KÖPENICK',140,-470,92)});
 const TEN=['cap','so','fat','mus','thin','k6','sho','k7','k8','k9','ka'];
-NEW.d2=u=>shot(-85,-200,kf(u,[0,.95],[.02,1.03,1.1]),k=>{put('hall','back',k);const s=.62;
+NEW.d2=u=>shot(-85,-200,kf(u,[0,1.0],[.02,1.16,1.6]),k=>{put('hall','back',k);const s=.62;
  TEN.map((n,i)=>{const r=i?Math.ceil(i/2):0,b=i?(i%2):0,v=-120+u*430-(i?r*132+(b?0:40):0),p=cl(v/120);return [n,Math.min(0,v),mix(b?92:150,-22,p),p,v]}).sort((a,b)=>a[2]-b[2]).forEach(([n,x,y,p,v])=>{if(p>=1)return;per(n,u,{x,y,s:mix(s,s*.88,p),walk:v/s,S0:170,lift:34,noshadow:p>.3,q:{...D0,...(n==='cap'?TALL:{}),yaw:mix(.6,.1,p),by:mix(.6,.1,p),gx:.4,hp:-.25,...swing(n,v/s,170,1,48)},f:ex(n==='cap'?'confident':n==='so'?'proud':'deadpan')});if(p>0){c.save();c.beginPath();c.rect(-153,-480,306,446);c.clip();c.fillStyle=`rgba(45,31,28,${p*.9})`;c.fillRect(-153,-480,306,446);c.restore()}})});
 const TT={e2:18.02,e3:19.12,e4:20.95,e5:22.1,e6:23.75};
 const DX=560;const mayorTop=(t,K,F)=>{c.save();c.beginPath();c.rect(X0,Y0,WW,DK+4-Y0);c.clip();act('may',t,{x:DX,y:20,noshadow:1},K,F);c.restore()};
@@ -211,3 +211,5 @@ NEW.i8=u=>shot(kf(u,[0,0],[.1,88,1.3]),-70,1.06,k=>{put('park','sky',k,.5);put('
  SQ.slice().reverse().forEach(([n],i)=>{const s=.72,x=150-i*128+v;per(n,u,{x,y:118+(i%2)*12,s,walk:x/s,S0:170,lift:36,q:{...D0,nb:1,yaw:.6,by:.6,gx:.5,hp:-.3,...swing(n,x/s,170,1,54)},f:ex(n==='so'?'proud':'deadpan')})});
  act('wil',u,{x:-335,y:300,s:1.1},[[0,{nb:1,yaw:.5,by:.3,gx:.8,...BENT,lean:0}],[.72,{gx:0},.1],[.82,{yaw:.02,gy:0},.18]],[[0,'shocked'],[.5,'blank',.15],[.95,'regret',.2]]);
  const x=108+v;dog(u,{x,y:250,s:.9,f:1,w:x*1.15,yaw:.85,gx:.5,gy:-.2,hr:-.1,lid:.34,br:3,hat:1,nb:1,tail:-.1,wag:.12})});
+
+for(const k in WARP){const f=NEW[k],[a,s]=WARP[k];NEW[k]=u=>f(a+u*s)}
