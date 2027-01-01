@@ -55,7 +55,7 @@ for b in S.split('=')[1:]:
             else:c=(c+' '+q).strip()
         P.append(c)
         if i=='p1':P=['Mrs. Caesar, push!','Please, push!']
-        tot=sum(map(len,P));o=[]
+        tot=sum(map(len,P));o=[];k=0
         for q in P:o.append([round(k/tot,3),q,1 if re.search(r"[A-Z]{3}",q) else 0]);k+=len(q)
         if a>float(l.split()[0])+.01:print(n,i,'late',round(a-float(l.split()[0]),2))
         Q=[]
@@ -69,14 +69,8 @@ for b in S.split('=')[1:]:
                 if c and len(P)-k0<n_-1 and len(c)+len(q)/2>left/(n_-len(P)+k0):P.append(c);left-=len(c);c=q
                 else:c=(c+' '+q).strip()
             P.append(c)
-        tot=sum(map(len,P));o=[]
+        tot=sum(map(len,P));o=[];k=0
         for q in P:o.append([round(k/tot,3),q,1 if re.search(r"[A-Z]{3}",q) else 0]);k+=len(q)
         if a>float(l.split()[0])+.01:print(n,i,'late',round(a-float(l.split()[0]),2))
-        n_=max(1,-(-len(x)//24));W=x.split();P=[];c='';left=len(x)
-        for j,q in enumerate(W):
-            if c and len(P)<n_-1 and len(c)+len(q)/2>left/(n_-len(P)):P.append(c);left-=len(c);c=q
-            else:c=(c+' '+q).strip()
-        P.append(c);tot=sum(map(len,P));o=[];kk=0
-        for q in P:o.append([round(kk/tot,3),q,1 if re.search(r'[A-Z]{3}',q) else 0]);kk+=len(q)
         L.append(dict(id=i,w=w,a=round(a,3),b=round(a+d,3),x=x,p=o,m=[round(v/mx,2) for v in lv]));t=a+d+.08
     print(n,'ends',round(t,2),flush=True);open(f'{H}/tl/{n}.js','w').write('var TL='+json.dumps(dict(sc='h'+n,dur=60,L=L,M={},K=[]))+';')
