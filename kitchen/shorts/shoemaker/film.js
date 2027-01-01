@@ -1,18 +1,18 @@
 // the whole film as one list: [shot, seconds]. Every shot counts its own time u from 0. Shots live in scenes.js
 const SH=[['a1',1.5],['a2',.72],['a3',.66],['a4',1.18],['a5',1.15],
- ['b1',1.65],['b2',2.7],['b3',1.0],['b4',.5],
- ['c1',1.15],['c2',.45],['c3',1.05],['c4',2.4],['c5',1.62],['c6',.92],
- ['d1',1.2],['d2',1.05],['d3',2.32],
- ['e1',2.35],['e2',.42],['e3',1.1],['e4',.72],['e5',1.15],['e6',1.1],
- ['f1',1.45],['f2',1.42],['f3',.95],['f4',1.02],['f5',2.2],
- ['g1',2.1],['g2',2.98],
- ['h1',.75],['h2',.7],['h3',1.15],['h4',.75],
- ['i1',2.0],['i2',1.4],['i3',.85],['i4',.6],['i5',1.0],['i6',1.0]];
+ ['b1',1.45],['b2',2.9],['b3',.85],['b4',.45],['b5',1.15],
+ ['c1',1.3],['c4',2.35],['c5',1.6],
+ ['d1',1.1],['d2',1.0],['d3',2.3],
+ ['e1',2.35],['e2',.42],['e3',1.1],['e4',.72],['e5',1.1],['e6',1.05],
+ ['f1',1.4],['f2',1.4],['f3',.95],['f4',1.02],['f5',2.05],
+ ['g1',1.95],['g2',3.75],
+ ['h1',.72],['h2',2.0],['h4',1.42],['h3',1.2],
+ ['i1',2.0],['i2',1.4],['i3',.8],['i4',.58],['i5',.95],['i6',.72],['i7',.85],['i8',1.4]];
 const AT={};let FEND=0;for(const s of SH){AT[s[0]]=FEND;FEND+=s[1]}FEND=Math.round(FEND*30)/30;
 // who speaks when: [line, shot, seconds after the start of that shot]
-SAY=[['p1','a1',.05],['s1','a2',.03],['p2','a3',.05],['s2','a4',.06],['n1','a5',.04],['n2','b1',.03],['n3','b2',1.9],['w3','c1',.3],['w4','c3',.02],['w5','c4',.0],['w6','c5',.1],['w7','c6',.02],['n7','d1',.02],['w8','d3',.52],['m1','e1',.02],['s3','e3',.1],['w1','e4',.06],['s4','e5',.14],['n9','f1',.02],['t1','f2',.03],['w9','f3',.0],['wa','f4',.02],['t2','f5',.04],['nb','g1',.02],['s5','g2',.78],['nc','h1',.02],['nd','h3',-.02],['n4','i1',.0],['n5','i2',.04],['w2','i4',.05]].map(([l,s,o])=>[l,+(AT[s]+o).toFixed(3)]);
+SAY=[['p1','a1',.05],['s1','a2',.03],['p2','a3',.05],['s2','a4',.06],['n1','a5',.04],['n2','b1',.03],['n3','b2',2.02],['w3','c1',.3],['w5','c4',.0],['w6','c5',.1],['n7','d1',.02],['w8','d3',.52],['m1','e1',.02],['s3','e3',.1],['w1','e4',.06],['s4','e5',.14],['n9','f1',.02],['t1','f2',.03],['w9','f3',.0],['wa','f4',.02],['t2','f5',.04],['nb','g1',.02],['s5','g2',.66],['s6','g2',2.86],['nc','h1',.02],['nd','h4',.0],['n4','i1',.0],['n5','i2',.04],['w2','i4',.05],['s7','i7',.1]].map(([l,s,o])=>[l,+(AT[s]+o).toFixed(3)]);
 // captions: [first word, text, big]. *word* = yellow
-const CAP=[['p1',[[0,'YOU HELPED HIM',1],[3,'*ROB THE TOWN?!*',1]]],['s1',[[0,'Yes, sir.']]],['p2',[[0,'*WHY?!*',2]]],['s2',[[0,'He *outranked* me.']]],['n1',[[0,'He was a *shoemaker.*']]],['n2',[[0,'Germany, *1906.*'],[2,'Wilhelm Voigt'],[4,'discovered'],[5,'you could *buy authority.*']]],['n3',[[0,'*Secondhand.*']]],['w3',[[0,'Attention?']]],['w4',[[0,'Turn around.']]],['w5',[[0,'Stand on *one leg.*']]],['w6',[[0,'Oh.'],[1,'This is *dangerous.*']]],['w7',[[0,'Follow me!']]],['n7',[[0,'He took'],[2,'*ten actual soldiers*'],[5,'to Köpenick'],[7,'and *arrested the mayor.*']]],['w8',[[0,"You're under arrest."]]],['m1',[[0,'Has *ANYONE* checked'],[3,"if he's actually a captain?"]]],['s3',[[0,'Sir, are you a captain?']]],['w1',[[0,'Yes.']]],['s4',[[0,"We've *checked.*"]]],['n9',[[0,'Then he emptied'],[3,'the town *treasury.*']]],['t1',[[0,'Wait.'],[1,'Are you *robbing* us?']]],['w9',[[0,'Of course not.']]],['wa',[[0,"Here's a *receipt.*"]]],['t2',[[0,'Oh, thank God.']]],['nb',[[0,'And the soldiers'],[2,'stayed behind'],[4,'to guard the building'],[7,"he'd *just robbed.*"]]],['s5',[[0,'Nobody gets past us.']]],['nc',[[0,'Ten days later,'],[3,'he was *caught.*']]],['nd',[[0,'In *1908,*'],[3,'the Kaiser *pardoned* him.']]],['n4',[[0,'Turns out,'],[2,'nobody was following'],[5,'Wilhelm.']]],['n5',[[0,'They were following'],[3,'*the hat.*']]],['w2',[[0,'Sit.']]]];
+const CAP=[['p1',[[0,'YOU HELPED HIM',1],[3,'*ROB THE TOWN?!*',1]]],['s1',[[0,'Yes, sir.']]],['p2',[[0,'*WHY?!*',2]]],['s2',[[0,'He *outranked* me.']]],['n1',[[0,'He was a *shoemaker.*']]],['n2',[[0,'Germany, *1906.*'],[2,'Wilhelm Voigt'],[4,'bought a used'],[7,'*army uniform.*']]],['n3',[[0,'*Respect* included.']]],['w3',[[0,'Attention?']]],['w5',[[0,'Stand on *one leg.*']]],['w6',[[0,'Oh.'],[1,'This is *dangerous.*']]],['n7',[[0,'So he took'],[3,'*ten real soldiers*'],[6,'and *arrested a mayor.*']]],['w8',[[0,"You're under arrest."]]],['m1',[[0,'Has *ANYONE* checked'],[3,"if he's actually a captain?"]]],['s3',[[0,'Sir, are you a captain?']]],['w1',[[0,'Yes.']]],['s4',[[0,"We've *checked.*"]]],['n9',[[0,'Then he emptied'],[3,'the town *treasury.*']]],['t1',[[0,'Wait.'],[1,'Are you *robbing* us?']]],['w9',[[0,'Of course not.']]],['wa',[[0,"Here's a *receipt.*"]]],['t2',[[0,'Oh, thank God.']]],['nb',[[0,'Then the soldiers'],[3,'guarded the building'],[6,"he'd *just robbed.*"]]],['s5',[[0,'Nobody gets past us.']]],['nc',[[0,'Ten days later,'],[3,'he was *caught.*']]],['nd',[[0,'The Kaiser *laughed* so hard,'],[5,'he *pardoned* him.']]],['s6',[[0,'Bad dog.']]],['s7',[[0,'*YES, SIR!*',1]]],['n4',[[0,'Turns out,'],[2,'nobody was following'],[5,'Wilhelm.']]],['n5',[[0,'They were following'],[3,'*the hat.*']]],['w2',[[0,'Sit.']]]];
 const CUT=[...Object.values(AT),FEND];
 const caption=t=>{for(const [id,P] of CAP){const a=SAY.find(q=>q[0]===id)[1],l=LN[id];for(let i=0;i<P.length;i++){const s=a+(l.wd[P[i][0]]||0)-.02,e=i+1<P.length?a+l.wd[P[i+1][0]]-.02:Math.min(a+l.d+.3,...CUT.filter(q=>q>a+l.d-.05));if(t<s||t>=e||SAY.some(z=>z[1]>a&&t>=z[1]-.02))continue;
  const big=P[i][2]||0,z=[82,104,190][big];c.font=`700 ${z}px Talk`;c.textAlign='left';c.lineJoin='round';const seg=P[i][1].split('*').map((w,j)=>[w,j%2]).filter(q=>q[0]),w=seg.reduce((x,q)=>x+c.measureText(q[0]).width,0);

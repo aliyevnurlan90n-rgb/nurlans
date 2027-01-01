@@ -19,9 +19,9 @@ const RR=(x,y,w,h,r=8)=>{const p=new Path2D();p.roundRect(x,y,w,h,r);return p};
 const mir=(pts,f)=>f(pts);
 
 // ---------- expressions: u upper lid (0 open,1 shut) l lower lid, br brow lift, ba brow angle (+ angry), b2 one brow up, sm smile, mw mouth width, mo mouth open, es eye size, ps pupil size
-const E0={u:.16,l:0,br:0,ba:0,b2:0,sm:.1,mw:1,mo:0,es:1,ps:1,ch:0,sw:0,tw:0};
+const E0={ha:0,u:.16,l:0,br:0,ba:0,b2:0,sm:.1,mw:1,mo:0,es:1,ps:1,ch:0,sw:0,tw:0};
 const EX={neutral:{},confident:{u:.34,l:.12,br:5,ba:.25,b2:7,sm:.75,mw:1.15},suspicious:{u:.5,l:.34,br:-4,ba:.55,b2:16,sm:-.25,mw:.75,tw:.5},confused:{u:.05,l:0,br:8,ba:-.35,b2:20,sm:-.35,mw:.7,tw:-.7},shocked:{u:-.1,br:24,ba:-.3,sm:-.3,mw:.8,mo:.75,es:1.18,ps:.55},angry:{u:.22,l:.16,br:-10,ba:1.25,sm:-.85,mw:1.1,ps:.85},nervous:{u:0,l:.1,br:10,ba:-.9,sm:-.35,mw:1.2,ps:.7,tw:.35},embarrassed:{u:.3,l:.2,br:8,ba:-.75,sm:.35,mw:1.25,ch:1,tw:.5},relieved:{u:1,l:.1,br:12,ba:-.55,sm:.95,mw:1.2},deadpan:{u:.46,l:0,br:-3,ba:0,sm:-.06,mw:.9},
- furious:{u:.06,l:.2,br:-10,ba:1.5,sm:-1,mw:1.3,es:1.17,ps:.62},sincere:{u:-.02,l:0,br:12,ba:-.25,sm:.5,mw:.95,es:1.06},proud:{u:.12,l:.2,br:13,ba:-.1,sm:1,mw:1.2},tired:{u:.52,l:.1,br:2,ba:-.45,sm:-.3,mw:.95},sly:{u:.42,l:.24,br:0,ba:.3,b2:15,sm:.8,mw:.95,tw:.7},shut:{u:1,br:-2,ba:.1,sm:-.5,mw:1},despair:{u:.95,br:8,ba:-1,sm:-.9,mw:1.1},blank:{u:.08,br:6,sm:0,mw:.7},disbelief:{u:.1,br:14,ba:.5,b2:14,sm:-.6,mw:.8,es:1.1},regret:{u:.5,br:6,ba:-.9,sm:-.7,mw:.8}};
+ furious:{u:.06,l:.2,br:-10,ba:1.5,sm:-1,mw:1.3,es:1.17,ps:.62},sincere:{u:-.02,l:0,br:12,ba:-.25,sm:.5,mw:.95,es:1.06},proud:{u:.12,l:.2,br:13,ba:-.1,sm:1,mw:1.2},tired:{u:.52,l:.1,br:2,ba:-.45,sm:-.3,mw:.95},sly:{u:.42,l:.24,br:0,ba:.3,b2:15,sm:.8,mw:.95,tw:.7},shut:{u:1,br:-2,ba:.1,sm:-.5,mw:1},despair:{u:.95,br:8,ba:-1,sm:-.9,mw:1.1},blank:{u:.08,br:6,sm:0,mw:.7},disbelief:{u:.1,br:14,ba:.5,b2:14,sm:-.6,mw:.8,es:1.1},laugh:{u:1,br:10,ba:-.3,sm:1,mw:1.5,mo:.95,ha:1},regret:{u:.5,br:6,ba:-.9,sm:-.7,mw:.8}};
 const ex=n=>({...E0,...EX[n]});
 const face=(t,L)=>{let q=ex(L[0][1]);for(let i=1;i<L.length;i++){const [a,n,d=.18]=L[i];if(t<a)break;const k=EZ.b(cl((t-a)/d)),z=ex(n);for(const p in z)q[p]=mix(q[p],z[p],k)}return q};
 // ---------- mouth shapes for speech
@@ -34,7 +34,8 @@ const said=(i,w=0)=>{const a=SAY.find(q=>q[0]===i)[1];return a+(LN[i].wd[w]||0)}
 const mk=o=>({W:130,H:260,leg:90,len:200,arm:[82,82],chin:0,b:92,sk:'#fbe3d3',...o,sh:o.b||88,wa:o.b||88,he:o.b||88});
 const WIL={lead:1,sk:'#f3d2b6',W:122,J:78,H:254,hair:'bald',hc:'#b5b0a8',nose:.95,must:'droop',mc:'#c9c4bb',bc:'#8d887f',old:1,len:194};
 // everybody has the same ball head and the same narrow body. People differ by hair, moustache, hat and clothes, never by a strange body
-const CH={wil:mk({...WIL,v:'WI',body:'apron'}),wci:mk({...WIL,v:'WI',body:'coat',cc:'#5f5b4e'}),cap:mk({...WIL,v:'WI',hat:'pick',hs:1.1,body:'officer'}),
+const CH={wil:mk({...WIL,v:'WI',body:'apron'}),wci:mk({...WIL,v:'WI',body:'coat',cc:'#5f5b4e'}),wch:mk({...WIL,v:'WI',hat:'pick',hs:1.1,body:'coat',cc:'#5f5b4e'}),
+ kai:mk({sk:'#f6d3ba',W:132,H:262,hair:'sides',cut:'slick',hc:'#9a7a52',must:'kai',ms:1.02,mc:'#33200f',hat:'pick',hs:1,len:214,b:100,body:'officer'}),cap:mk({...WIL,v:'WI',hat:'pick',hs:1.1,body:'officer'}),
  po:mk({v:'PO',sk:'#f6cfb6',hair:'brush',hc:'#4b2c20',must:'walrus',ms:1.3,mc:'#4b2c20',thick:1,len:206,b:98,body:'police'}),
  so:mk({cut:'curl',v:'SO',hair:'sides',hc:'#b9703a',hat:'krat',hs:1,body:'soldier'}),
  fat:mk({cut:'bowl',sk:'#f9dac8',W:134,H:264,hair:'sides',hc:'#5a3520',hat:'krat',hs:1,b:102,body:'soldier'}),
@@ -101,7 +102,7 @@ const HAIR={
  brush:(g,d)=>{const {W,H}=g;mane(g,d,{id:'p',a0:-124,a1:62,v:10,ruff:7,e:[[-.9,-.22],[-.56,-.26],[-.6,-.5],[-.5,-.74],[0,-.8],[.5,-.79],[.86,-.72]],len:13,st:40,n:46,bend:0})},
  // lady: hair put up, a few curls let go
  bun:(g,d)=>{const {W,H}=g;at(-d*W*.72,-H*.98,()=>{S(El(0,0,46,42),g.hc,5.5);for(let i=0;i<4;i++){c.globalAlpha=.6;Ln(`M${-34+i*7},${10-i*9} Q0,${-34+i*9} ${34-i*5},${6-i*4}`,2.6,hx(g.hc,i%2?.28:-.42));c.globalAlpha=1}});mane(g,d,{id:'l',a0:-126,a1:64,v:12,ruff:4,e:[[-.94,-.2],[-.66,-.26],[-.58,-.44],[-.3,-.6],[.2,-.68],[.56,-.66],[.88,-.58]],len:20,st:34,lean:-.5,bend:-16});loose(d,[[-W*.66,-H*.28,-W*.86,-H*.16,-W*.6,-H*.1],[-W*.72,-H*.3,-W*.98,-H*.14,-W*.76,-H*.06]],g.hc,5)}};
-const MUST={droop:(y,w,c1)=>`M0,-9 C-16,-20 -42,-16 -56,4 C-68,22 -70,46 -82,62 C-62,64 -46,46 -34,32 C-22,24 -8,22 0,18 C8,22 22,24 34,32 C46,46 62,64 82,62 C70,46 68,22 56,4 C42,-16 16,-20 0,-9Z`,walrus:()=>`M0,-14 C-30,-26 -74,-14 -84,18 C-90,40 -78,52 -66,50 C-50,42 -34,42 0,40 C34,42 50,42 66,50 C78,52 90,40 84,18 C74,-14 30,-26 0,-14Z`,handle:()=>`M0,-8 C-18,-18 -42,-12 -56,2 C-70,14 -86,8 -84,-14 C-104,10 -88,34 -60,28 C-36,24 -18,18 0,12 C18,18 36,24 60,28 C88,34 104,10 84,-14 C86,8 70,14 56,2 C42,-12 18,-18 0,-8Z`};
+const MUST={kai:()=>`M0,-6 C-18,-18 -40,-12 -58,-4 C-78,-2 -98,-40 -104,-112 C-136,-40 -116,32 -64,28 C-38,26 -18,20 0,12 C18,20 38,26 64,28 C116,32 136,-40 104,-112 C98,-40 78,-2 58,-4 C40,-12 18,-18 0,-6Z`,droop:(y,w,c1)=>`M0,-9 C-16,-20 -42,-16 -56,4 C-68,22 -70,46 -82,62 C-62,64 -46,46 -34,32 C-22,24 -8,22 0,18 C8,22 22,24 34,32 C46,46 62,64 82,62 C70,46 68,22 56,4 C42,-16 16,-20 0,-9Z`,walrus:()=>`M0,-14 C-30,-26 -74,-14 -84,18 C-90,40 -78,52 -66,50 C-50,42 -34,42 0,40 C34,42 50,42 66,50 C78,52 90,40 84,18 C74,-14 30,-26 0,-14Z`,handle:()=>`M0,-8 C-18,-18 -42,-12 -56,2 C-70,14 -86,8 -84,-14 C-104,10 -88,34 -60,28 C-36,24 -18,18 0,12 C18,18 36,24 60,28 C88,34 104,10 84,-14 C86,8 70,14 56,2 C42,-12 18,-18 0,-8Z`};
 
 const head=(g,n,t,q,f,tk)=>{const {W,H,sk}=g,yw=cl(q.yaw,-1,1),d=yw<0?-1:1,fx=d*Math.pow(Math.abs(yw),.55)*W*(g.lead?.37:.5),hp=q.hp||0,ey=-H*(g.lead?.455:.335)+hp*16+(g.lead&&g.hat?4:0),op=Math.max(0,tk?tk.o*(tk.loud||1):f.mo),jy=(g.chin||4)+op*(g.lead?10:5),dk=hx(sk,-.26),L=g.lead;
   S(headPath(g,jy,yw),sk,6.5,{in:()=>{const r=c.createLinearGradient(-d*W,0,-d*W*.35,0);r.addColorStop(0,'rgba(120,60,40,.13)');r.addColorStop(1,'rgba(120,50,30,0)');c.fillStyle=r;c.fillRect(-300,-400,600,500);const r2=c.createLinearGradient(0,jy,0,jy-50);r2.addColorStop(0,'rgba(120,60,40,.13)');r2.addColorStop(1,'rgba(120,50,30,0)');c.fillStyle=r2;c.fillRect(-300,-400,600,500)}});
@@ -122,14 +123,14 @@ const head=(g,n,t,q,f,tk)=>{const {W,H,sk}=g,yw=cl(q.yaw,-1,1),d=yw<0?-1:1,fx=d*
  else{const e=W*.27,wh=cl((f.es-1.07)/.09);
   for(const s of [-1,1]){const far=s*d>0?Math.abs(yw):0,x=fx+s*e*(1-.12*far),x1=x+gx*7,y1=ey+gy*6;
    if(wh>.05){const r=27*wh;S(El(x,ey,r,r*1.05),'#fffefa',5);S(El(x+gx*6,ey+gy*6,7.5),INK,0)}
-   else if(u>.85)Ln(`M${x-15},${ey} Q${x},${ey+8} ${x+15},${ey}`,6);
-   else S(El(x1,y1,8.6,9),INK,0);
+   else if(u>.85)Ln(f.ha>.5?`M${x-22},${ey+8} Q${x},${ey-22} ${x+22},${ey+8}`:`M${x-16},${ey} Q${x},${ey+8} ${x+16},${ey}`,7);
+   else S(El(x1,y1,10.4,11),INK,0);
    if(g.lash)Ln(`M${x1+s*9},${y1-9} l${s*11},-8 M${x1+s*11},${y1-2} l${s*12},-3`,4);
-   const a=Math.max(u>.3&&u<.85?.85:0,cl(Math.max(Math.abs(f.ba)*1.6,f.br/11,f.b2/12)-.25));if(a>.05){const w=(g.thick?25:20)*a,y=ey-22-(g.thick?9:0)-wh*17-Math.max(0,f.br)*.7-(s*d<0?f.b2*.7:0)+(f.ba>.8&&!g.thick?8:0),z=s*f.ba*9*(g.thick?1.15:1);Ln(`M${x-w},${y+z} Q${x},${y-2} ${x+w},${y-z}`,g.thick?15:8.5)}
+   const a=Math.max(u>.3&&u<.85?.85:0,cl(Math.max(Math.abs(f.ba)*1.6,f.br/11,f.b2/12)-.25));if(a>.05){const w=(g.thick?25:20)*a,y=ey-22-(g.thick?9:0)-wh*17-Math.max(0,f.br)*.7-(s*d<0?f.b2*.7:0)+(f.ba>.8&&!g.thick?8:0),z=s*f.ba*9*(g.thick?1.15:1);Ln(`M${x-w},${y+z} Q${x},${y-2} ${x+w},${y-z}`,g.thick?15:10)}
    if(g.gl)Ln(El(x,ey,29,30),4.5,'#7a5c24')}
   if(g.gl)Ln(`M${fx-e*.1-5},${ey-4} L${fx-e*.1+9},${ey-4}`,4.5,'#7a5c24')}
  // small mouth, pushed to the front
- {const v=tk||{o:f.mo,w:1,r:f.mo>.5?.6:0,t:0,g:.2,loud:1},my=L?ey+H*.3+(g.must?10:0):ey+H*(g.must?.2:.155),X=fx+d*(L?8:5),w=W*(L?.2:.155)*f.mw*(tk?mix(1,v.w,.6):1),o=Math.max(0,v.o)*(tk?v.loud:1)*(L?27:23)*(tk&&v.loud>1?1.25:1),tw=f.tw*5;
+ {const v=tk||{o:f.mo,w:1,r:f.mo>.5?.6:0,t:0,g:.2,loud:1},my=L?ey+H*.3+(g.must?10:0):ey+H*(g.must?.2:.155),X=fx+d*(L?8:5),w=W*(L?.2:.18)*f.mw*(tk?mix(1,v.w,.6):1),o=Math.max(0,v.o)*(tk?v.loud:1)*(L?27:23)*(tk&&v.loud>1?1.25:1),tw=f.tw*5;
   if(o<3)Ln(`M${X-w},${my+tw-f.sm*5} Q${X},${my+f.sm*(tk?7:12)} ${X+w},${my-tw-f.sm*5}`,5.5);
   else{const p=new Path2D(`M${X-w},${my-2} Q${X},${my-o*mix(.3,1,v.r)} ${X+w},${my-2} C${X+w},${my+o*1.5} ${X-w},${my+o*1.5} ${X-w},${my-2}Z`);S(p,'#7a1f24',0);if(v.loud>1||v.t>.9){c.save();c.clip(p);c.fillStyle='#fff';c.fillRect(X-w,my-o,w*2,o*1.15);c.restore()}Ln(p,5)}
   if(g.must){const sc=W/116*(L?.78:.62)*(g.ms||1);at(fx+d*(L?11:7),L?ey+62*g.nose+18-op*3:ey+H*.118*(g.ms?1.12:1)-op*2,()=>S(MUST[g.must](),g.mc,5.5/sc,{in:()=>{const R=rnd('mu');for(const z of [-1,1])for(let i=0;i<9;i++){const x=6+i*8.5,y=-12+i*i*.25+R()*6;c.globalAlpha=.55;Ln(`M${z*x},${y} q${z*9},${12+R()*6} ${z*(12+i*1.2)},${26+i*3}`,2.4,hx(g.mc,i%3?-.4:.35));c.globalAlpha=1}}}),d*.03,sc,sc*(1-.15*Math.max(0,f.sm)))}}

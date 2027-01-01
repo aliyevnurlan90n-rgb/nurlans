@@ -9,14 +9,12 @@ s1 SO 1.05 Yes, sir.
 p2 PO .95 WHY?!
 s2 SO 1.02 He outranked me.
 n1 NA 1.12 He was a shoemaker.
-n2 NA 1.34 Germany, 1906. Wilhelm Voigt discovered you could buy authority.
-n3 NA 1.1 Secondhand.
+n2 NA 1.34 Germany, 1906. Wilhelm Voigt bought a used army uniform.
+n3 NA 1.12 Respect included.
 w3 WI 1.0 Attention?
-w4 WI 1.05 Turn around.
 w5 WI 1.1 Stand on one leg.
 w6 WI 1.08 Oh. This is dangerous.
-w7 WI 1.08 Follow me!
-n7 NA 1.36 He took ten actual soldiers to Köpenick and arrested the mayor.
+n7 NA 1.34 So he took ten real soldiers and arrested a mayor.
 w8 WI 1.08 You're under arrest.
 m1 MY 1.32 Has ANYONE checked if he's actually a captain?
 s3 SO 1.05 Sir, are you a captain?
@@ -27,10 +25,12 @@ t1 TR 1.12 Wait. Are you robbing us?
 w9 WI 1.1 Of course not.
 wa WI 1.1 Here's a receipt.
 t2 TR 1.02 Oh, thank God.
-nb NA 1.36 And the soldiers stayed behind to guard the building he'd just robbed.
+nb NA 1.34 Then the soldiers guarded the building he'd just robbed.
 s5 SO 1.06 Nobody gets past us.
+s6 SO .98 Bad dog.
+s7 SO 1.05 Yes, sir!
 nc NA 1.34 Ten days later, he was caught.
-nd NA 1.34 In 1908, the Kaiser pardoned him.
+nd NA 1.26 The Kaiser laughed so hard, he pardoned him.
 n4 NA 1.27 Turns out, nobody was following Wilhelm.
 n5 NA 1.05 They were following the hat.
 w2 WI .95 Sit.'''
