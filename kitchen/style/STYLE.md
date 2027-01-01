@@ -148,3 +148,15 @@ Pictures
 - Sitting people keep the USUAL short body and tiny feet, resting on the seat. Never long legs (user's correction).
 - An angry camera shake is one short jolt that dies out, never a whole line long.
 - A name card must be gone before the next scene starts.
+
+## BODY RULES, measured (user's correction: "check the body type, height, everything"). Use for EVERY video, Shorts too
+Reference numbers for a head 260 high. Working code: `kitchen/shorts/shoemaker/rig.js`.
+- One body for everybody. No fat, thin or box people: differences of a few percent only. People differ by hair, moustache, hat and clothes.
+- Head = round ball, 260 x 260. It covers the top 30 of the body.
+- Body from ground to shoulders 290, so the part you see is about as tall as the head. Small sloping shoulders (0.3 of the head width), 0.7 of the head width at the ground.
+- Coat ends at 0.8, then a short strip of trousers and a flat black shoe strip (15).
+- Face sits LOW: eyes at one third of the head from the bottom, two small round dots (radius 9), small mouth just under them. Brow lines carry the feeling.
+- Only the hero gets a real face. Everybody else, also an angry officer, has dots, brows and a moustache. White eyes only for a shock or a scream.
+- Ink line about 1.4% of the head width. Arms: thin dark line lying against the body.
+- Soft dark painted edge inside every shape, calm colours, soft dark picture corners.
+- Hair: one soft mass round the back and top, ragged strand edge on the skin, sideburn, a few combed lines.
