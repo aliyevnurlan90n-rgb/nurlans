@@ -1,5 +1,5 @@
 // "He has his father's nose": the father loses his nose, then his hair; tiny Caesar wears both
-const bigNose=()=>{shape(()=>{c.moveTo(562,430);c.bezierCurveTo(556,462,500,470,500,520);c.bezierCurveTo(500,574,566,580,590,566);c.bezierCurveTo(622,580,682,566,680,514);c.bezierCurveTo(678,470,610,466,592,430);c.bezierCurveTo(584,424,570,424,562,430)},'#e58a6c',7);al(.45,()=>shape(()=>c.ellipse(548,494,15,22,.5,0,7),'#fff',0));shape(()=>c.ellipse(560,556,14,8,.2,0,7),INK,0);shape(()=>c.ellipse(622,555,14,8,-.2,0,7),INK,0)};
+let bigNose=()=>{shape(()=>{c.moveTo(562,430);c.bezierCurveTo(556,462,500,470,500,520);c.bezierCurveTo(500,574,566,580,590,566);c.bezierCurveTo(622,580,682,566,680,514);c.bezierCurveTo(678,470,610,466,592,430);c.bezierCurveTo(584,424,570,424,562,430)},'#e58a6c',7);al(.45,()=>shape(()=>c.ellipse(548,494,15,22,.5,0,7),'#fff',0));shape(()=>c.ellipse(560,556,14,8,.2,0,7),INK,0);shape(()=>c.ellipse(622,555,14,8,-.2,0,7),INK,0)};
 NOSE.bn=bigNose;NOSE.no=()=>{};
 const DAD={b:'toga',stripe:'#8a1f2c',hc:'#a8521f',sk:'#f0c4a0',n:'no',F:{lid:.35,ms:.3},m:[575,606,34],bw:14};
 addP('da1',{...DAD,hair:'quiff',n:'bn'});addP('da2',{...DAD,hair:'quiff'});addP('da3',{...DAD,hair:'none'});
