@@ -18,7 +18,8 @@ const CAPS=[];for(const [id,t0] of SAY){const l=LN[id],s=(DX[id]||l.x).split(' '
 {const first=i=>Math.min(...CAPS.filter(q=>q.id===i).map(q=>q.a));CAPS.forEach((q,i)=>{if(['b7','b8'].includes(q.id)){q.b=ST.b9-.5;return}const le=ST[q.id]+LN[q.id].d;for(const t of Object.values(AT))if(t>=le-.06&&t<q.b)q.b=t;for(const [l,t] of SAY)if(t>q.a+.02&&l!==q.id&&t+.01<q.b)q.b=t+.01})}
 const caption=t=>{for(const q of CAPS)if(t>=q.a&&t<q.b){const na=LN[q.id].w==='NA',z=/^[^a-z]{6,}$/.test(q.x)?74:58,re=HI[q.id],W0=q.x.split(' ');c.font=`700 ${z}px Talk`;c.textAlign='left';c.lineJoin='round';const sp=c.measureText(' ').width,ws=W0.map(x=>c.measureText(x).width),W=ws.reduce((x,y)=>x+y+sp,-sp),px=q.id==='b7'?430:q.id==='b8'?1180:960,py=q.id==='b7'||q.id==='b8'?980:1018;
  at(px,py,()=>{const m=Math.min(1,1760/W);c.scale(m,m);for(const p of [0,1]){let x=-W/2;W0.forEach((s,i)=>{if(p){const y=re?re.test(s):/^[“"]?[A-Z]{4,}[.?!,]*$/.test(s)&&s.length>3||/^19\d\d/.test(s);c.fillStyle=y?'#ffd84d':'#fff';c.fillText(s,x,0)}else{c.strokeStyle='#120c0a';c.lineWidth=z*.27;c.strokeText(s,x,0)}x+=ws[i]+sp})}},0,.95+.05*EZ.o(cl((t-q.a)/.08)))}};
-const shot=(x,y,z,f,r=0)=>{c.save();c.translate(960,540);c.rotate(r);c.scale(z,z);c.translate(-x,-y);f();c.restore()};
+// small shakes at full size zoom in just enough to never show the edge of the picture
+const shot=(x,y,z,f,r=0)=>{if(Math.abs(z-1)<.01&&Math.abs(x-960)<45&&Math.abs(y-540)<45)z=Math.max(z,960/(960-Math.abs(x-960))+(x===960?0:.002),540/(540-Math.abs(y-540))+(y===540?0:.002));c.save();c.translate(960,540);c.rotate(r);c.scale(z,z);c.translate(-x,-y);f();c.restore()};
 const hit=(t,a,s=14,d=.32)=>{const u=t-a;return u<0||u>d?0:Math.sin(u*70)*s*(1-u/d)**2};
 const thud=(t,a,h=40,d=.3)=>{const u=(t-a)/d;return u<0||u>1?0:-Math.sin(u*Math.PI)*h};
 const kf=(t,...K)=>{let v=K[0][1];for(let i=1;i<K.length;i++){const [a,b,d,e='s']=K[i];if(t<a)break;v=lp(v,b,EZ[e](cl((t-a)/d)))}return v};
