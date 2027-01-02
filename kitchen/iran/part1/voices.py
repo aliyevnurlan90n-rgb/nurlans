@@ -82,12 +82,12 @@ ng NA 1.2 Britain and Russia needed the railway. So they threw out the king, and
 i1 SH 1.02 So, I'm the boss?
 nh NA 1.14 Remember him. He's going to run away. Twice.
 ni NA 1.18 After the war, Russia forgot to leave. So America asked nicely.
-i2 AM .95 OUT.
+i2 AM .95 Get OUT.
 i3 IR .92 America. VERY nice.
 nj NA 1.2 But Britain still had the oil. Some years, the British government made more from it than Iran did.
 i4 BR 1.0 Sorry. That's mine too.
 nk NA 1.18 So in 1951, parliament voted. The oil is ours. And Iran chose a leader who wasn't going to ask nicely.
-nl NA 1.16 Mohammad Mossadegh. He was brilliant, he was honest, and he really did run the country from his bed. In pyjamas.
+nl NA 1.14 Mohammad Mossadegh. He was brilliant, he was honest, and he really did run the country from his bed. In pyjamas.
 j1 BR 1.12 Stand up and say that!
 j2 MO .9 No. You lie down and hear it.
 j3 BR 1.05 I have WARSHIPS.
@@ -103,7 +103,7 @@ no NA 1.12 But Britain wanted him gone. And it couldn't do it alone. So it calle
 k5 TR .88 Oh no.
 k6 IR .85 Nineteen fifty-three.'''
 def say(v,s,x):
-    v,_,p=v.partition('*');p=float(p or 1);x=re.sub(r"\b[A-Z']{3,}\b",lambda m:m[0].lower(),x).replace('1901','nineteen oh one').replace('1907','nineteen oh seven').replace('1951','nineteen fifty-one').replace('Mossadegh','Mosadek');x=x[0].upper()+x[1:]
+    v,_,p=v.partition('*');p=float(p or 1);x=re.sub(r"\b[A-Z']{3,}\b",lambda m:m[0].lower(),x).replace('1901','nineteen oh one').replace('1907','nineteen oh seven').replace('1951','nineteen fifty-one').replace('Mossadegh','Mosaddeck');x=x[0].upper()+x[1:]
     la='en-gb' if v[0]=='b' else 'en-us';ph=K.tokenizer.phonemize(x,la);y,r=K.create(ph,voice=v,speed=s/p,lang=la,is_phonemes=True,trim=False)
     if p!=1:y=np.interp(np.arange(0,len(y),p),np.arange(len(y)),y)
     e=np.where(np.abs(y)>.012)[0];return y[max(0,e[0]-240):e[-1]+1200],r,ph
