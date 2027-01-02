@@ -1,0 +1,3 @@
+#!/bin/bash
+# stills sheet: st.sh name cols times...
+N=$1;C=$2;shift 2;OUT=$P/st_$N node r.js 1 stills "$@" && montage $(ls $P/st_$N/*.jpg) -tile ${C}x -geometry 620x+3+3 $P/sm/$N.jpg
